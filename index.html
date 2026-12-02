@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAILY BRIEF — Stay Ahead</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header class="topbar">
+            <a href="#" class="brand">DAILY<span>BRIEF</span><i>.</i></a>
+
+            <div class="edition">
+                <span class="live-dot"></span>
+                DAILY EDITION
+                <span class="edition-date" id="currentDate"></span>
+            </div>
+
+            <div class="top-right">
+                <div class="avatar">DB</div>
+            </div>
+        </header>
+
+        <div class="layout">
+
+            <aside class="sidebar">
+                <div class="side-label">YOUR DASHBOARD</div>
+
+                <button class="nav-item active" data-category="All">
+                    <span>⌂</span> Overview
+                </button>
+
+                <div class="side-label category-label">CATEGORIES</div>
+
+                <button class="nav-item" data-category="National"><span>🇮🇳</span> National</button>
+                <button class="nav-item" data-category="States"><span>📍</span> States</button>
+                <button class="nav-item" data-category="International"><span>🌍</span> International</button>
+                <button class="nav-item" data-category="Business"><span>📈</span> Business</button>
+                <button class="nav-item" data-category="Technology"><span>🚀</span> Technology</button>
+                <button class="nav-item" data-category="Sports"><span>🏆</span> Sports</button>
+                <button class="nav-item" data-category="Environment"><span>🌱</span> Environment</button>
+                <button class="nav-item" data-category="Society"><span>🎭</span> Society & Culture</button>
+
+                <div class="sidebar-bottom">
+                    <div class="mini-card">
+                        <span class="mini-icon">⚡</span>
+                        <strong>Stay informed.</strong>
+                        <p>A little reading every day goes a long way.</p>
+                    </div>
+                    <span class="version">DAILY BRIEF v1.0</span>
+                </div>
+            </aside>
+
+            <main class="main-content">
+
+                <section class="welcome">
+                    <div>
+                        <div class="eyebrow">THURSDAY EDITION · INDIA</div>
+                        <h1>Your daily <span>intelligence.</span></h1>
+                        <p>Stay curious. Stay informed. Stay ahead of the curve.</p>
+                    </div>
+
+                    <div class="welcome-badge">
+                        <span>⚡</span>
+                        <div>
+                            <strong>YOUR DAILY BRIEF</strong>
+                            <small>8 categories · 80 stories target</small>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-icon blue">◈</span>
+                        <div class="stat-label">TOTAL STORIES</div>
+                        <div class="stat-value" id="totalStories">0</div>
+                        <div class="stat-foot">In today's edition</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-icon purple">✦</span>
+                        <div class="stat-label">READ STORIES</div>
+                        <div class="stat-value" id="readCount">0</div>
+                        <div class="stat-foot">Keep your momentum</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-icon green">◉</span>
+                        <div class="stat-label">COMPLETION</div>
+                        <div class="stat-value" id="progressPercent">0%</div>
+                        <div class="progress-track">
+                            <div class="progress-fill" id="progressBar"></div>
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class="content-toolbar">
+                    <div>
+                        <div class="eyebrow">THE LATEST UPDATES</div>
+                        <h2 id="sectionTitle">Today's briefing <span class="title-dot">.</span></h2>
+                    </div>
+
+                    <input type="search" id="searchInput" placeholder="⌕  Search stories...">
+                </section>
+
+                <section class="news-grid" id="newsGrid"></section>
+
+                <div class="empty-state" id="emptyState" hidden>
+                    <div>🔎</div>
+                    <h3>No stories found</h3>
+                    <p>Try a different search or category.</p>
+                </div>
+
+                <footer class="footer">
+                    <span>DAILY<span class="footer-brand">BRIEF</span>.</span>
+                    <span>KNOW MORE. EVERY DAY.</span>
+                </footer>
+
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
