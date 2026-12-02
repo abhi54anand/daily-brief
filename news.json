@@ -1,6 +1,6 @@
 {
     "edition_date": "2026-12-03",
-    "generated_at": "2026-12-03T01:24:26.572239+05:30",
+    "generated_at": "2026-12-03T01:47:22.484572+05:30",
     "timezone": "Asia/Kolkata",
     "total_stories": 80,
     "target_stories": 80,
@@ -10,11 +10,18 @@
             "name": "National",
             "stories": [
                 {
-                    "id": "aee664da5d97",
-                    "headline": "Bill to expand India's parliament reaches upper house",
-                    "source": "DW.com",
-                    "published_at": "2026-12-03T00:14:50+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemFKUklGZjQ0d2hQR3Y4ZnhEUFhCMGQ2dGJoSUJWX2x5eWJBTUN5RTI3ZWltZzBydUJoa0IwSWxVbnhtNVBBbDg3Vmd6X2lfMWs5TjNicjVjTTBKazVWX0VwQ1p4YTQzalptUnRYbktzY0Y1TlUyMm95SlFuRzRSa1hnaHctOUZtUmFZSnJ0cENDSl9FRVFuQi1ZZjF0Y0FSS1NjSm9qT1piTU0?oc=5"
+                    "id": "0fb72535d8b8",
+                    "headline": "RBI proposes to double wilful default threshold to Rs 50 lakh",
+                    "source": "The Economic Times",
+                    "published_at": "2026-12-03T01:34:31+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeVAtRUliZEF4RGRqc0NvNjJIN2dOS2hhSF9YdmxSdG9qZ0QyOVZBT2kwNi15eVBLS19mZ3JqWlBmZzFmUWJJT0drYjhQT3U2YUlaZ3dwY2FGLU82QlhpWVhvWlJITGxBcF9HSjIwSzFYV2ZxREdjWG9VZjdacDM1ZXd0MTBSUnFhdkJwVUZyT29GUENrMHdLdGxpbnhlaGxiYUFzSkZXOWFwQ3RRTWNNZmlUWlRqZHZVVEU1ZEtyaEx0eEdUVG1Db3ZUaTdWMWJB0gHWAUFVX3lxTFBBbXV4eHNIcnZWSFJlN2dsVjlXdHVnRkkzM1FqbTBsakowMlY2UTNCTGNIb0ZjTDByYTE3WXFmdmlqQXpuWUhlR1QzMXVzRVNlV056SDAyMFA1bXVNZngyREFldGRHbk9yNk5RanNIbThoQ1kyNUtab2dhUVJmY2RadXgxY2pQNEhiVE5FMlAwYW1faWlyeEdqZ0xfNFRqeFJPQ2cySnRycXFtbktUbU1LbGdzcWFtWUM3emlIYWlSWk4xNEJJRG5pdWxhbERpVU5WZHlJc0E?oc=5"
+                },
+                {
+                    "id": "e4296f30d5d9",
+                    "headline": "Kiren Rijiju accuses Rahul Gandhi of opposing \"anything positive\", appeals to MPs to support Delimitation Bill",
+                    "source": "ANI News",
+                    "published_at": "2026-12-03T01:32:00+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUkpJZ2taelJnN3ZEbElfcF93UERnclBoYlNfTGgtUDhkeWFkYkRVUUpEZDdWRUx5enZ2WXY4LV9fUkpHZ2xQX2ZIRERMMnkzZkJTWjNCSzJhelhsX3Nwb1lLaFoxWWhYamZoWkMzLUZ6UTM4WFJRUmdBQnVKOXZyODBCMHR4QlJzYkh3Y0JEcXQwaHIzNFZFQlVyd1JxY08wOUxtSlZjS0NZQjlLUW5XVlZlM1VmaG93dWlxM0JheXVFZXlxZTRIS1EyRnlQNmZHVGJwMXVyM056aktjMzUtU2dfbU9qWElrYXFXaWtZRlR1QUFyZVlKTm9TWQ?oc=5"
                 },
                 {
                     "id": "e83c6883ac36",
@@ -22,6 +29,13 @@
                     "source": "TaxGuru",
                     "published_at": "2026-12-02T23:28:17+05:30",
                     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2NPS3k0ZXlETHNfXzhiSUdPNzBya19raXVzVHBhYlNCMEk2UnRRbWo3ZDdRSWJhWmh2VDNialZCRlViTWprbzlFT2dyNFJzYXBjTUN3S0VtSEpPN0NBSFdXT1FJWGdXR1NpNGdSei0tUU52d2dya25aU1BwZGFSbTdMUzYzRmhXaF9BcDJqaUtCMU5XakVN?oc=5"
+                },
+                {
+                    "id": "cb7c764a049b",
+                    "headline": "Half of India’s population deserves fair representation in Parliament: Sudha Murty",
+                    "source": "The Shillong Times",
+                    "published_at": "2026-12-02T22:02:29+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlA3YnByMFQ1ck1yV05ialUta2xCZ3N1bEtKVWpSVmZFSDdOOFdDTWJXSWVQN1Y3R3Jzcm9RMlQyZWxpTnp0VUdvbGRhaTBXVE1LSjJKay0tZUlzR2dWbE9UcGhxNVhfeHhZaDlmdXloZTN1R1ZuTUxKQVl6YmUwdlo5eWp5eGthaXU3ekZwQndGMHZnazQtaWZxVGJ4UTlwNE1UaDlEQzBONVluc2JubUdCdGtLemxuZF9wMDZn?oc=5"
                 },
                 {
                     "id": "81ee0c3c11c6",
@@ -36,13 +50,6 @@
                     "source": "Outlook India",
                     "published_at": "2026-12-02T21:31:11+05:30",
                     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjhWU1FsSDJveUNNR1o0ejEzZGxCNENGei1ScjNMLUtXQUc5dTczT3VjanZLRHo0Z0w0aWhhSVhpT2xEb0xFZVMwSnM3Rl80T1RnYWttV2pJdklrSDdGSy1BQTQ5MU9mNWtLUEVfdFlkUTZuYWVBbzZVSVBwdlZiS01hSmNVWmY5UnhTODh1Y0xMbGVqVTQ0amNVWFY1NGFTZXNxazBwSjVfYndVYWNUYkRfUFZuOGpBbV9LYzhPSTMtVC1NeWk00gHUAUFVX3lxTFBpVkR5bFhVUXI0ZnVpVWlXbWxUMjV0RzdadGJvWWZ1TWJfRndWV1lJTmU0LVkwNEU0U2NEamtuektEZ2l4eUtsRjg3YXdNdGtPb19zMnRXZUVPLXpXbTdIWnFMbUpSdW9XZFFOV2l5X3N2bWhwNDZYWFh6MjhnR2VwU1o4TnF6RE01c1ZORklvVFY4c2hxWlVDaENQb3VvUF9abklYY0ZUVkw0elJzNjVSZHk5TjZYWmZPYzdmUjl4S2JMWHZtd2JqTUFlczNOSDM0OFY3?oc=5"
-                },
-                {
-                    "id": "c9e2332a020e",
-                    "headline": "Half of India’s population deserves fair representation in Parliament: Sudha Murty",
-                    "source": "Social News XYZ",
-                    "published_at": "2026-12-02T21:17:54+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmNGb1hVcFpRM0hFS2JWcHVWVk5lWDlLME1sZjVvRE9UOTJXTWRzb0ZZVWpnMk5NQmVBWjl1QVVIZjZQcHVmekxuNVRMNEpxM1Z1c0ZyQUM3aXFmT3l6QzgzS0ZON0pwaGJYWE1ZTFo0XzFKemoxS01PNWZ6NWwyNHh1SE9CTHo2X2NBd1J1QXYtM0Jfb1VDQ3pJbGZhNU1mQ2Jibkp1THBZRHZwd3FobVMtLXNVNGw5T2Yw0gG7AUFVX3lxTE9mY0ZvWFVwWlEzSEVLYlZwdVZWTmVYOUswTWxmNW9ET1Q5MldNZHNvRllVamcyTk1CZUFaOXVBVUhmNlBwdWZ6TG41VEw0SnEzVnVzRnJBQzdpcWZPeXpDODNLRk43SnBoYlhYTVlMWjRfMUp6ajFLTU81Zno1bDI0eHVIT0JMejZfY0F3UnVBdi0zQl9vVUNDeklsZmE1TWZDYmJuSnVMcFlEdnB3cWhtUy0tc1U0bDlPZjA?oc=5"
                 },
                 {
                     "id": "922aa91610b0",
@@ -71,13 +78,6 @@
                     "source": "DW.com",
                     "published_at": "2026-12-02T20:23:03+05:30",
                     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUJIUnBvemlXTFJmcnhUckxzX09NWkxGNVo3QnFRSmpkWDRCdHRIek45LXYtal9sWllEbzBHdGhJTDVrbFdKalVzZ0g3X0RiWm83aW1pRDIzWUVzV25OSjY3ZGJ5SmdWdUdUZDgteDlpcDA1RW1NYzVndXlabEVIMm5YZ3NsYkJXNGdjR0RZY0c2SkRlNXRpaEQyQ3I1UdIBngFBVV95cUxQRTgzQjVZdHRMRDFNSDgtN0lxWU1waDNPWVFEOGlXVnNjeERpX3BKRkNuZkR6bFJqVXZ3MWw2eVBjY25Mbmp0RFNuMkxqcmd6OVdVdExEbXBZa3QteHZRRmFSMEQ3OGxHMTNNbVpUQURuMzRQd3NxNkZRc1A3eVBVUERXT2hVaXRJbm9DMEJaNVhyUGRqWGlfUGxLX2c2dw?oc=5"
-                },
-                {
-                    "id": "d374eb9411b8",
-                    "headline": "\"Nation will judge\": Union Minister Kiren Rijiju hits back at Oppn over \"traitors\" barb on women's quota",
-                    "source": "ANI News",
-                    "published_at": "2026-12-02T20:05:00+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN0Z3ZS1LYVBtZUJTcWJENFRVZ056LW1YdmhzRlNJZTlDLTJxMk8xcEhldzd6M1duU3hKWW5HUVVteG90VXBEaHpINjVrUHpLUkFncGRaTmN2bzdZZ0tiN1dpTmI1RjFabDRLbjlPeEJCMjI1VnhheFBwbFRZZVA1c2tYQk8zTWpkRGtNN2R2cFh1djVMUXM4YUw4dVk5RkE4SVpsTTg4eHV2cVJZX0s1NjVTQW45VEtaa0VGbVVtOG1CeF9jRmQ5TU9kSGN1ZDBTWlVfcU9vYzdyZWpDd2pUNDdCRERBUlJGUG9DNFF3cw?oc=5"
                 }
             ]
         },
@@ -85,6 +85,13 @@
             "id": "states",
             "name": "States",
             "stories": [
+                {
+                    "id": "3c12c54a3baf",
+                    "headline": "Tamil Nadu: CM launches cashless health insurance scheme for senior citizens",
+                    "source": "News On AIR",
+                    "published_at": "2026-12-03T01:29:32+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU0x5c2pmNUNLdk1hMHNKWFR3cHJERmF1ZjFFbk1lbFdEVm44dVdsRjdpQmNsb3NpMko3d0VxR3I4dWtHbFM1Nk1HRV9lTUl2TE9SSVpuYVVhSWFlWHBuZlFXMDY1YzV6TXR4ZW5sWm9leTVhcVczbnBQcHdwN3ZHRG55SzR3ME4tYXJVMkR5WUFOYkNFUFUwS3diel9UTVdwdG8w?oc=5"
+                },
                 {
                     "id": "404068a8ef63",
                     "headline": "Team India needs to stand up to build inclusive, sustainable & resilient infra",
@@ -100,25 +107,11 @@
                     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNREZZYXBVc0NsVGVKVU9obmNDcFF6Sl9GOFp6U29OYjV6VXlMaWd5WUs5c1k1RW05T3pyUXRWV2hrdmZ3WURhdE5acERnQk1tS2E2ZXBMMGtaQkotLTF3am1ueWVhcFpHTnY1NFlBbWdtTHdma0RKQmpwR1F2R1dwOVpqcjVKamJWQllJdllBdHRlTWhJUENUTFRRdzhOY2hQZGk2RlFIWmZXMWZl?oc=5"
                 },
                 {
-                    "id": "3c12c54a3baf",
-                    "headline": "Tamil Nadu: CM launches cashless health insurance scheme for senior citizens",
-                    "source": "News On AIR",
-                    "published_at": "2026-12-02T22:24:47+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU0x5c2pmNUNLdk1hMHNKWFR3cHJERmF1ZjFFbk1lbFdEVm44dVdsRjdpQmNsb3NpMko3d0VxR3I4dWtHbFM1Nk1HRV9lTUl2TE9SSVpuYVVhSWFlWHBuZlFXMDY1YzV6TXR4ZW5sWm9leTVhcVczbnBQcHdwN3ZHRG55SzR3ME4tYXJVMkR5WUFOYkNFUFUwS3diel9UTVdwdG8w?oc=5"
-                },
-                {
-                    "id": "81ee0c3c11c6",
-                    "headline": "Delimitation Bill: What Happens After Parliament Passes It?",
-                    "source": "Mathrubhumi English",
-                    "published_at": "2026-12-02T21:52:16+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVm9OdHQ4RFVVZFYxa3k0X2NYOEdESVRuUGlhd2c5YnVEaGNaOUdvRk9sWlRkYTNsXzBHN1JteDBmYmxKdFoxVnFNTE9CMWZMS2lqVGM1OThWUlM3aHJUenZ3bDBGS01TazBSVFFGck1lam1UTHpCZmF2RE1XYlBsUVFfMURyOThKV3FiNXU4WE16emQ0cHpuV1M2SEpnZUFTODBUekY5NXJzcldYUFHSAa4BQVVfeXFMTlZvTnR0OERVVWRWMWt5NF9jWDhHRElUblBpYXdnOWJ1RGhjWjlHb0ZPbFpUZGEzbF8wRzdSbXgwZmJsSnRaMVZxTUxPQjFmTEtpalRjNTk4VlJTN2hyVHp2d2wwRktNU2swUlRRRnJNZWptVEx6QmZhdkRNV2JQbFFRXzFEcjk4SldxYjV1OFhNenpkNHB6bldTNkhKZ2VBUzgwVHpGOTVyc3JXWFBR?oc=5"
-                },
-                {
-                    "id": "be7ab5cbe722",
-                    "headline": "Sanskrit as India's National Language? Constitutional Facts and the Debate Over One Nation, One Rule",
-                    "source": "IBG News",
-                    "published_at": "2026-12-02T21:50:27+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWFFZzdCUGlZR2lwUG9CVTl5ZjBkSGItR2lHV2VJLUZjUklhLW8zQk1yczZDeEM0Vzk4NDg3eURWQnZlX29WT0M1a3FyT19RV3ZEd1U3R2xaTXJPY0l0T3Rsc3o4Q1dWVXF2V1JxQmdhZ1UwaEJPRWpza1RVYllMbFp5M0R5Vk1DRk5oZ2stT20xN0t2TkdZcUxHczJrTm9LZ2s0T3VESXNZbXVvcHZQa2xDa191NGpvckpadzNNbVRvTy1zN2puNw?oc=5"
+                    "id": "84a3f96e28b7",
+                    "headline": "NEWS RECEIVED FROM HARYANA STATE UNDER THE LEADERSHIP OF C.M.SH.NAYAB SINGH SAINI AND OTHER NEWS",
+                    "source": ":: India News Calling ::",
+                    "published_at": "2026-12-02T21:31:25+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaHJVMUcta3pKVk5FN1JWMXZmaHpnM0VYY0hGeWRhQy1vRU94bHZRdkpRa1RzbmxhZDhnVFEzUEVKdW9qa1hqNm94RTNBb00tOUVUYUVCRk1HcFM3TmFOX0xmMktIUWU1NmVFME9uaUpmcE1LT0lTTnV2NlVGV21MQWJGR00ydlVfSlFXWTZlR1RjQ0o1RWs0eF9GZDNtUFlRRlBNMmtOQkJsTS1RVGs2RHVRYV9OdkJpU1djeUdKR3N0LTNDUXBTYVIzWlpLWEVaUHRmeFQxaHFXQklWRXNUOVFkbkRWdk10eV9PcQ?oc=5"
                 },
                 {
                     "id": "f9c5b0f9575b",
@@ -154,6 +147,13 @@
                     "source": "The Hans India",
                     "published_at": "2026-12-02T20:35:23+05:30",
                     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ1FsdDZ3WTdyVGlNU2tlUGlUcnhqbzRyTGFUZkpZZy1RQlJ3ZUNGTVpyRzNpamJvNmhpSTY5VVpabmtyQjYyNXl6VkhCZ2dFVjluQ2dlVE1SeEFhREdFejhaOGh5YndYSm1OU1VkRDQwMDY2Q1VfY0NJX2pqRVdFNnZCeDhhTy1Oc1c0SjktUUs5R1lXNHEwdkt4V0VTeWNjUEthSExJalhEZ3B6aTJpSE5DQ0V2Uk1SZTBFcjc0UzlUY03SAcMBQVVfeXFMTkNRbHQ2d1k3clRpTVNrZVBpVHJ4am80ckxhVGZKWWctUUJSd2VDRk1ackczaWpibzZoaUk2OVVaWm5rckI2MjV5elZIQmdnRVY5bkNnZVRNUnhBYURHRXo4WjhoeWJ3WEptTlNVZEQ0MDA2NkNVX2NDSV9qakVXRTZ2Qng4YU8tTnNXNEo5LVFLOUdZVzRxMHZLeFdFU3ljY1BLYUhMSWpYRGdwemkyaUhOQ0NFdlJNUmUwRXI3NFM5VGNN?oc=5"
+                },
+                {
+                    "id": "2ad70bb87d48",
+                    "headline": "Keralam CM announces lifelong care mission for persons with disabilities",
+                    "source": "ET Government",
+                    "published_at": "2026-12-02T20:30:00+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdmZFSFhpM1E0NHFUTkhZUG92OWt5cC1jUU03VzRVeHNfUjRqbE55VU9EWWVqTjJBVnptOVN4LXc4cGxsM1B2YWRnVTZ2TFNtbkZHWG4yOG9IWnJDMXVKdmpWZHltZ2ptRnFWSk1vcDFBSDFiQTMxZ1RXcFNscW50M21rRXp3cnNfX2EyWHNHNmtLUFVnZUZ3Q0hKT0NEcjI4V1NzcmloT0lmZnA2WGxKX0NqeGJSdDYwdmg0Yjd5X3hKLXI1dFFlQ0Qyd3Z5MkdPWF9sQnQzU1NIc3doOXhJ0gHkAUFVX3lxTE9Ec3NqU1NaRTF6cldFVUNOZlJmYlhHdjM2NTN3Q1E0czFRT3E5OFNERzJMYXVEU3dCSEY0d0F0ZFlnSmZzMTFrQnRodURUa2V1ZTVnbi0zeVlFeHVORXpyaXBEWmpSTzNSRV9lZFdUaktqeEg3Sy12U0pPX1VIMml0WUZCTkhUVjBvd3NwNVZ2UEYxdnJJMmVNd1RYTGh4YXdWM18wRjlqRWJySTdQU2JxbUh0ZzZzbFJFbVhua294WXF1VmxFUlZhdFpMbTl3VmlPX0NzWFd6ekVwb3VnQmN5N3VSZg?oc=5"
                 }
             ]
         },
@@ -167,6 +167,13 @@
                     "source": "Kuwait Times",
                     "published_at": "2026-12-03T01:10:59+05:30",
                     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWlVLS25sU0NqZWxUcEVBcjFkMkxIYVBPWXVxdWdJQW5PX08tcTFkeHVaNnFQY1hYUlhsRDR5VTM0SnR5YWk4Ynl2cEFiTmNjTFBQYVhGb21jX3VTaW5ReTZwVmU0UlJ1WnBoQlhhT2JENEZlZGVaYXdXRGg2cXY4UjJpWnh3ekthcTVQN1hlMnd3UUZsckJIYUlaYzNEQTRBc0xLbE05amJSQm1aU1lEb1NRVjg0UHUwTTJxMlNma280TUxB0gHIAUFVX3lxTE5xenVYc0ZnZ3FyaEROUVpiTWV3cVMzdWlxZ0Y5N095WkZPREdaM01kLWY4bTlmMzd1ODZFNGRhRm5NeGVlZlB0RFRPTlFWT3hkX3ZXMnZvb2J1N2JMSFdKMXBONFNHcTZWLVRBa2hxcFFPbGo0YWlMcV9uYWt3U0xWTF9iSDVwcGVBUk5ubVYtNV9kam9XbTVNcjM0dHlTVjVPVzZsMm4wWC1qcXp5Q0J3a0x3MEIyTEZpSnRqTGtzY1lOcHNFVW1o?oc=5"
+                },
+                {
+                    "id": "f26bbe616f88",
+                    "headline": "Haber Global: Ilham Aliyev gave a lesson in diplomacy during his visit to the USA",
+                    "source": "Baku.ws",
+                    "published_at": "2026-12-03T01:07:00+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0VuWU0xcU0wWHV5cXM1Q05GdE5KbFNHMUpZMjBCWkFCWG9WdEFlcFBEclc0Q05aU0ltRW5WTS1nM1BoeEJzbXV0T2NnWFFyWWZWeTZiSEpxRnBMZFVaWno1VVo4OWJrMEU5dFdkUWhWNHJmbUhDX0RDLWFhQll5Zzd6SlFMWlh1OUlxWDR6Q0NZWkg2R1ozalFRcWYzd0ZFNHhQa25YbmEwN0RY?oc=5"
                 },
                 {
                     "id": "6911ce8dd6b7",
@@ -190,32 +197,18 @@
                     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FSW1PS2dHZWMwYTFNZE5uMDE0N294QVdPM3pDdEtySXNKZHRiT3RFZzhNRXNrc3B1ZDgxTmFuWnQtbkZNcDUzWlI2R0laRlFUXzJEMDhpZWp3MGN5WVE0dVc1c3FIcGlwRGMtNmNtRzlxMlJSSE9F?oc=5"
                 },
                 {
+                    "id": "71a619956913",
+                    "headline": "Justice Without a Homeland: The Rohingya and the Geopolitics of the Bay of Bengal",
+                    "source": "The New Nation",
+                    "published_at": "2026-12-02T23:37:30+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00WU1CaTJzSXVucl9CSWNiTklBZFVKeC1PNHp0MjR3TGpBZ3VEY3BBQVpoeHczcFRlWDdMZzQ2QVFjd1dNVVNyUmNyREV2dk0?oc=5"
+                },
+                {
                     "id": "032702a555da",
                     "headline": "When tariff policy becomes a political instrument",
                     "source": "The Financial Express",
                     "published_at": "2026-12-02T23:31:21+05:30",
                     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMjZxbzRCUUVRYzZRNTZEbWZtQVYtMVBJNEJwbTd4d25NYi1idzdyalA0SFZ0MUFvdFJwRERjWkNzNm5RWnd2R3BQNkZxZ2hyRlNZWFdPNW5wRElKV190dnNNb3RpZXNQN01BLXpKUjBUM3UzTVY5RERfVHpVbTNiNmdHX3BBT1hYaFpfSno3MGE5bnZzMGRJV3dORTc0SzhoelZFSVlNaEtER3FkcFhxYXpsMHFUZ9IBwgFBVV95cUxPWU5IOUM4SGNFRjJwYVMtZWdIdHF2TjVqY01jejZlM1lxSEtBa256RlZoSnpLaC1ZQlVTMmZsVy04VmdpN1VTZGJzUXhDNXlvSjVQMkp6QjdqamFyTlhQWkdmeUhkZUt3cFVFb3FXNzlmaldNUUNRZ2p3MVFHR0VWSnRySVRVRkhKTnJzODBmN3BYMzBXdGVIRDhreHpHWGhFbW9ERTBhMDJNTHVoNmcxTW55bDFUUzd0VVlpeGhFcWtXQQ?oc=5"
-                },
-                {
-                    "id": "697c1e21f222",
-                    "headline": "Star Wars: Shadows of Maul Trade Paperback Arrives",
-                    "source": "Wisevoter",
-                    "published_at": "2026-12-02T23:18:27+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHVrUFRoampQakVNWDhPVEdXTVJpYUc3NkhhZXNCVlpqSTRDVTNlbERyQUtCQkZWZFNZUHBVWVNwWGtJQ0l5VW9UaVdWWFVtZHRHbXR1T01lcjAzM09MMndQajFueFpmeklBcUo1Ujhlcm5hdFN0cTZlSWlORHAtX1NUSjVycHM?oc=5"
-                },
-                {
-                    "id": "69fa25c322b6",
-                    "headline": "'Break the blockade': Iranian calls grow as diplomacy stalls, prices soar - Region - World",
-                    "source": "Ahram Online",
-                    "published_at": "2026-12-02T23:15:36+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QWFNiTnZSWVF3Nll6VGRMX1dja0dzUV8yeFRBNkpTUVhtS0t5YXA4cksySV9PZTExS2F6OTZQdTF4NXNjLWFtT2ctaFd5bWJXMjhLOW1rSjI?oc=5"
-                },
-                {
-                    "id": "4324a2dbd769",
-                    "headline": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
-                    "source": "Reuters",
-                    "published_at": "2026-12-02T23:07:28+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5"
                 },
                 {
                     "id": "bfde391f984e",
@@ -225,11 +218,18 @@
                     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUUxRRjZlNkxTZElHa01JcFNZTnlIVGJkWnhEakRibjNKNnlUdURQMnN3b0NxcWJtUjlQOUV2NnZ3a25meHc3ZWdJNldMbWQ1YlY1akIxdF9vM0lMVks4bEo1WFdaOHNjXzZMdDkyWlhVenFNV1pyc3dtb0RaV0ZWZ1hqeXI1TWlaUUtNX211RE14YTNyUWhPc2thTWR6MkFXVTFCcTFyMVkya1NBNS1PY1NkZ1E0ZXJIQkNiNTRUb1BsWWdxU01UMVlXRGJfb1RY0gHQAUFVX3lxTE9RTFFGNmU2TFNkSUdrTUlwU1lOeUhUYmRaeERqRGJuM0o2eVR1RFAyc3dvQ3FxYm1SOVA5RXY2dndrbmZ4dzdlZ0k2V0xtZDViVjVqQjF0X28zSUxWSzhsSjVYV1o4c2NfNkx0OTJaWFV6cU1XWnJzd21vRFpXRlZnWGp5cjVNaVpRS01fbXVETXhhM3JRaE9za2FNZHoyQVdVMUJxMXIxWTJrU0E1LU9jU2RnUTRlckhCQ2I1NFRvUGxZZ3FTTVQxWVdEYl9vVFg?oc=5"
                 },
                 {
-                    "id": "2b9d734f46b0",
-                    "headline": "US-Iranian Conflict Heats the Caspian",
-                    "source": "Center for European Policy Analysis (CEPA)",
-                    "published_at": "2026-12-02T22:16:56+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiNzlpT2NxSC01R3V5TzFBMlFzbTNWNFFXR2swYWVRaWxJY2l6dGRYUUF0TktGQmtjMFM3V2loaWwwZ2owbmFnenN0MXdWLW9pTmhmVFI5OHMyYngtM1YyUTZCQTV1YlozVVJxSDc0UUk?oc=5"
+                    "id": "33127ad53545",
+                    "headline": "Putin's Army Strikes European Diplomatic Sites; German Embassy Bombed After UK Envoy's Home In Kyiv",
+                    "source": "The Times of India",
+                    "published_at": "2026-12-02T22:08:03+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNblJWcV9sQVltRUJRNHltb3BULUVqQ2plaDZ1Nk9ISXJia1ZmTm40VFZWYkJlOE9IYU03Ql80R2VQblA5a3JVVHFBSks2WEhZanJMX3pOUzliVFFSN2U3MThLRjVfNW45MTZRUjZaOWxjOGU4Tzl5X19laE9VX1JobTdkbzluV0NVa0lpN04tVGRpam1URnpRY3hKMkZ3dnE1OElKX1U2WHdlTmh4eXk4SEt2QmlpMUJjeXZ4SzNKM2NXS3pNTHlCOGY3eVlJa1ZRZGZWRGUyUlQzT0pXX3hubHlubU5KOGhLY2J6aEh1OGlVMDQwWmU3MXdDOTBXeXlLcWdsOVREV0XSAY4CQVVfeXFMTng4YTNCN3BsbkFwYXpCUGVsWkhObEJpN015TE1SN2ZGbFh0Nm9pMlVUMzZWS2s2UGh0bkxYbVBvSEVkaDdBSDlsTmttdzk3NHROWDRDSDNiS3Mxa3lGa1ZhOGs0SXdTR1ZkZHpEYmxRd2JpblQ1VmlxckZfU0w4TGpCOElmeGhBX1FZZVd6akVjRVlmZjRqbWNLRG5icDlvZFdSLUNMbVZOWlZ6S0ZBVjJDUTRVa2thM2NPdHZ1NVY2WWVZWHFoTEkxMEY5WVAxZzc0UU1IVVpJS21RR2hzNWduVElfdmp5SkY4UlVFWnlOWDl5UUxkcnhhZTYxZXJQWjFaTnlObDg2c3I3Smln?oc=5"
+                },
+                {
+                    "id": "57b6dcf07a94",
+                    "headline": "Avril Haines calls for rethinking the international order",
+                    "source": "Harvard Law School",
+                    "published_at": "2026-12-02T21:39:38+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVF6Rl9QQmpsd3NLSVRCUWotZmhLT2U1ajRPQTBWLWJGaWZ3VHlVWm13X1lDLUIwdGgxNVp5TW54U1pZVUZwUnd1TEx1S2Nua0ZUMTRtbEJkZXBHeUZDdlgwUTdLZnVlMU9PbFZ3ZUg4eW1IMVVGLTlwWmo3SnBfcmkzT0FFZzJSYnlCcDFNaEIwUQ?oc=5"
                 }
             ]
         },
@@ -238,11 +238,11 @@
             "name": "Business",
             "stories": [
                 {
-                    "id": "3591ff770db2",
+                    "id": "c2e1e1f1b044",
                     "headline": "Private capital formation rising on strong demand: CEA Anantha Nageswaran at ET India Ascends",
                     "source": "The Economic Times",
-                    "published_at": "2026-12-03T00:47:00+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxON19Qa0lrUi1mMFc5dlZUdmZ5MjY3eGF5cGowNFIxaF9MSE1JNTgxd043bHE2WnVMbkdTY1pnbWQtSVJURHRvQjFUMmloTFpqRmNhT0lHZGFzcHU1WkhuajRpejBJS08yYUFvc1p5Z09JeDlsdmNoSFd0eDBqSlljRUlxUXpLeUt3ZWFuQzh6QkFzRDlBRm4wcGxfNkFxZ1JENXJsa0lVVGU1c0dyM081MHhtRlZ6dFA5VXVobUxCdm9KRnA0ekV1RGxneWJVMW5rNTRrTE85eC1udnF4NjBRUkNqSDBXNWVLVk93ZHRpTVo2czN0SkU2aVUxaVFfQ3N1ZG1YMtIBhAJBVV95cUxON19Qa0lrUi1mMFc5dlZUdmZ5MjY3eGF5cGowNFIxaF9MSE1JNTgxd043bHE2WnVMbkdTY1pnbWQtSVJURHRvQjFUMmloTFpqRmNhT0lHZGFzcHU1WkhuajRpejBJS08yYUFvc1p5Z09JeDlsdmNoSFd0eDBqSlljRUlxUXpLeUt3ZWFuQzh6QkFzRDlBRm4wcGxfNkFxZ1JENXJsa0lVVGU1c0dyM081MHhtRlZ6dFA5VXVobUxCdm9KRnA0ekV1RGxneWJVMW5rNTRrTE85eC1udnF4NjBRUkNqSDBXNWVLVk93ZHRpTVo2czN0SkU2aVUxaVFfQ3N1ZG1YMg?oc=5"
+                    "published_at": "2026-12-03T00:47:13+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2F1ZFdnTzJTNzZCZ2pPa2pZLThyWHB3ZmpOdW04RlBCN1MtYTJSQ1REN1BveV8zUVI5RFdOcXNQTDNUc3hsT04wMl9lcFhUN05CRzU1bU9aWEF3UWlyUXhRdXRncGdXVkZjNFotZ0NXczBqNFNyOU5qaHdDMGIyamdZemE0VHRHeDBVckVMcWpIRjJHMEd2Wmd2X0NOMFZWZ08yMzgwN0ZhLUs2NW5RNm4tc3NDd3BSN05wRUVmelZYdV9NMlpsYXY4cXJxaS1jTUlEdVRTeUppWEdqeEozZzlOY1dJVkQ2aUtkRU1pWGU4SnY5MWxkMXJNQlFtV1HSAYQCQVVfeXFMTjdfUGtJa1ItZjBXOXZWVHZmeTI2N3hheXBqMDRSMWhfTEhNSTU4MXdON2xxNlp1TG5HU2NaZ21kLUlSVER0b0IxVDJpaExaakZjYU9JR2Rhc3B1NVpIbmo0aXowSUtPMmFBb3NaeWdPSXg5bHZjaEhXdHgwakpZY0VJcVF6S3lLd2VhbkM4ekJBc0Q5QUZuMHBsXzZBcWdSRDVybGtJVVRlNXNHcjNPNTB4bUZWenRQOVV1aG1MQnZvSkZwNHpFdURsZ3liVTFuazU0a0xPOXgtbnZxeDYwUVJDakgwVzVlS1ZPd2R0aU1aNnMzdEpFNmlVMWlRX0NzdWRtWDI?oc=5"
                 },
                 {
                     "id": "be7f851f4914",
@@ -301,11 +301,11 @@
                     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRNTGFySE96QVlRRVBjcDgzRzBPcF9iaTA5bFVzYXZCT0xnOVVKT0ptTkQyRnV0QmhYWXVVQldXZzdfdlNsR2xJcHJuTWdtT3BtNVNPcXA0ZjdPUzlNb1BucGhxbk5vLWIxX1JuTy14NlZXZXNiTlA0dTJlLXNEZVQ4eWx0ZWFNU2NPeVJQdDNtX1NILXFURlFJVWZ6NWpiSmc?oc=5"
                 },
                 {
-                    "id": "90ffd79c1842",
-                    "headline": "Deeper debt markets, not just bigger ones, key to support India's financing needs: RBI's Rohit Jain",
-                    "source": "cfo.economictimes.indiatimes.com",
-                    "published_at": "2026-12-02T19:56:15+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZzN3TTZUVVQ2eVg3d3lVdjhhOGw4cnJ0WTVPcEhJeGtDTmp2R2R2VTVGemR0VGUxWlUxUWtiSkRWOFZTelhDMzlsa08yMHZqdE9SRHZBVFJFZV84eUdJZU8xN2JJU25VRlhOWm1Qb1BhX2RadU1nSHJjWGc1dDFfamFnMEFmMFl5TzNhWUt2V19pN0RaMWNOUkoyYTVpOXB6b200b3BHWmlZRjdPdXZJTm1oamlNc21XUGIwWHFibERnUml1YmNBUzRGYjVSQjBWZnBPc19LWWZaeTNjSnYtb3VmYzN2SHpGYUlnaUZR0gHzAUFVX3lxTFBETjI2SGFqOXVxaGczYlBPMXdFSTdMcUtOMEc2TGNsdnpFT3NyUGN6bmRaSlBCOEJlX29CamJQZExCZUlCYkhHQ0RDMHUzdXZvUnlhZXZKSmhHaWwwRXpMMUIyaktxZTcwdlM2bEhFSFBuVzViXzB6SUF3VENWdmlBNUdnemVxbmkxZzd5Y3NJVVZ2aUpmbUJFd0FXT3EyUmx1blpsWGNMNEpISzU0M3A1ZGZyM3hKalM4VDRBeVlCcEdOblNya2VSaUJYUTc5WHpwUGdnNTZ2U3RIVmplaHFDbVIwSDUwZGc4TXVPcm0wMDJwZw?oc=5"
+                    "id": "92a5dcddcf64",
+                    "headline": "HDFC Bank, Bank of India: NIFTY Bank, PSU Bank decline ahead of RBI policy; what Bernstein said on banking stocks",
+                    "source": "Dailyhunt",
+                    "published_at": "2026-12-02T20:03:09+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNcHNtR3lETFpoSGZsOVg4dEk1X1NGcFJyY0p0LUJ2NnNlQ3NZRmdITW1rcFMyNDR3SWpfTDNncWl4RVFISE1yN1VMZkdabHh3dU5waHZQSkRRQkU3VFdqTkt4MDQ3czFmN1hyRzRqdkpkR0p1eHpGTG5EZUUyRU5icVRpb3YzcHZxdUhGUEJsZ3lYQ3M4a25qN0ZpTmdxRkYydFdKQzRPQUdNcWFjQk9JMWFpVnJ6a2dvYzJHS0NIT0VmMEFFVE1jYUlsNVF4ekkta1p5RWcxSVZFbGNhS0ppVkpNV2RrZl9kaEFoSWxWdE10TDEwN2hTaFp2NTJKTjhBUTlhRngtZnRhalA1d0V2MC1hbm1PMGZ6bWc?oc=5"
                 }
             ]
         },
@@ -313,20 +313,6 @@
             "id": "technology",
             "name": "Technology",
             "stories": [
-                {
-                    "id": "a6bd5f163f14",
-                    "headline": "Nigerian policy makers set to discuss responsible AI deployment",
-                    "source": "Vanguard News",
-                    "published_at": "2026-12-03T00:37:30+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFNfSWFMWmVoak5vTzVwaDZGM0lwMy1SblBsUkpHdHhpby1sOV8tYXVHcGZrbm1wNlJmVk43eWlNbW9ZXzd3MU1yODZ6U2gwWk5ZTF9sZUhRZW9oZ05GbENicF83Z1Q3ajlnOWlrMTd1NUNxLUtkWEN5TnZCaVNFMVV2NVhYQm9uUkhlYUg0OFVJNUxjcEJyOS1LQ0tibExNYkHSAacBQVVfeXFMUDQ4eE9YU1NuVlU1cnpFVkJKZ29feEdHZlhuTHJWcTd1cXhGMXJ6dWp3X1BBMjlVcGRqdERZTUtRUThzd1BnU19IeDA4VFpLNkEyeVpJSTE5UklYX1RmVnVVSkFYRFV6emhVOUdaMVo3emhMMU4xTHJXWUJ4UklELTI3c3hrYUdvX1FSbTdDT3Z6M3hHQlBkdm9GcGF3aV92enhLNXJmczQ?oc=5"
-                },
-                {
-                    "id": "98ea4f9052b4",
-                    "headline": "Daily Uttar Pradesh Current Affairs for UPPSC Exam (03-12-2026)",
-                    "source": "Drishti IAS",
-                    "published_at": "2026-12-03T00:03:45+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JS3pFeEZTQjVrbzlkMExZVEw0MU9kQXVpU2g0MHdRaTJJYThMVjZIV08zNXVKMi1DTGFaUDNEdEl3SHJzTTFqOWpmUDFHMENrTmpfLVhQekNPZXBDUkZoQUczNTlSc2JDaHpRZA?oc=5"
-                },
                 {
                     "id": "60dac72ba55f",
                     "headline": "REF ‘not the place’ to experiment with AI assessment",
@@ -370,11 +356,11 @@
                     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDNJSHlRd3dvMTBnTDlNZmlWR1UtZ2EtZjZISVZJZjRWV3hjenlYTy1iTEc1ZVhZanZqbmtkSThfTEd2VlRJdG80ejd5YUtMNENhRVNZMlhnUVpTRjdpMEJ3ZEY1RktFNEM2Q05hS0w5TVE5SFlUbzZrM1BhTEFkaGxQYjZudGpSY0E?oc=5"
                 },
                 {
-                    "id": "33aba112d2c9",
+                    "id": "4dbbf64a8181",
                     "headline": "Axis Bank targets 1,200 deep-tech startups in three years",
                     "source": "The Hindu",
                     "published_at": "2026-12-02T21:55:17+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVJGQkduQ3RFaEhDUnF5bUVMQW5sUDBpX1ZHdzAtZW4yRjBEVG45N1FiVm1nQ0lneEVYMVhxOEQ2bHlqWUdYYVZqdXl2d0ticGhXQVpHOUNMc0tZRkw0clIyQjVMZzA5bG5PM2s3dnBNWHZaYkZHb2d3emt2MXQ0YWtUWGhJQWp4SGxyYUpxVjBSYjlFOEpyYl80ejBxWmU0UWg3YTJMTkhjV2hESHJXSndyZGRscEVhWXhtTnhjZGpBZ9IBwgFBVV95cUxOTVJGQkduQ3RFaEhDUnF5bUVMQW5sUDBpX1ZHdzAtZW4yRjBEVG45N1FiVm1nQ0lneEVYMVhxOEQ2bHlqWUdYYVZqdXl2d0ticGhXQVpHOUNMc0tZRkw0clIyQjVMZzA5bG5PM2s3dnBNWHZaYkZHb2d3emt2MXQ0YWtUWGhJQWp4SGxyYUpxVjBSYjlFOEpyYl80ejBxWmU0UWg3YTJMTkhjV2hESHJXSndyZGRscEVhWXhtTnhjZGpBZw?oc=5"
+                    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN2kwazNQdFhicTJPWDgyRHZfOUlNZzhrcm5qTkZIQjhxZ3lxS2VfcHYtRHJveDBrZzRmZWJuOXNhWTkxblE1bnF4TFNNYjhjWFhsSEdqSXFvVl9FXzMzbWduUGowN1ViUFozNzNTSG9RV3RCa1hpTS05bWpSLXlmNUJsQzlZbWVTdFFlVWZGOERfakRTa2gyMndrbU9iOXpNTkJZR2hiUGpKbXpHYTB3dWVYTUxuYTg4NDRn0gHCAUFVX3lxTE5NUkZCR25DdEVoSENScXltRUxBbmxQMGlfVkd3MC1lbjJGMERUbjk3UWJWbWdDSWd4RVgxWHE4RDZseWpZR1hhVmp1eXZ3S2JwaFdBWkc5Q0xzS1lGTDRyUjJCNUxnMDlsbk8zazd2cE1YdlpiRkdvZ3d6a3YxdDRha1RYaElBanhIbHJhSnFWMFJiOUU4SnJiXzR6MHFaZTRRaDdhMkxOSGNXaERIcldKd3JkZGxwRWFZeG1OeGNkakFn?oc=5"
                 },
                 {
                     "id": "c19470c34e50",
@@ -382,6 +368,20 @@
                     "source": "Fortune",
                     "published_at": "2026-12-02T21:26:00+05:30",
                     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGc0ZEJFTkhyeUdXcWlEMmNQYXg2ZG5HQkRZNmdabUZFR3pIcUhicjJ3aWplQjNIZ2lrM0otVUI4WVhyRzhTUEk5TmdrdTNOc0VpdDc3RlZWMHdURWd4MHl5NHhpZEhPUWNwMjBuWjZ0TUo4amFpbTlQSGpyNW9TLS1FZFFwN3FFZEZGeEh0V3hVZksxN3BQcFJTeHdtRzlMa2JB?oc=5"
+                },
+                {
+                    "id": "94ebb8094bdd",
+                    "headline": "MyGov Organizes Exclusive ISRO Visit for National Space Day Winners",
+                    "source": "Asianet Newsable",
+                    "published_at": "2026-12-02T21:00:08+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObVh6U29Za2s3cXpSdkhqNXZrekF5WWJWVFlscW1rMUxNQ3pKTHJLOHBOVzN6M1AwT05SRDFjSmJGcjBON1kwTURwUC1RRUhtcmpyN1l0TVNweWpEVUNTaExKQkJ5MXNnQnN5OTE0MU5MeG1nU0thUm1faU82M3hKWGdrZ0RvODc0RDRyVndRcEVnX0FxWVpQamw5ZGQ4cFc1cTJkV19KTEdlRGlnRHpielZVNi0wWTYyaUVKSTQxdkVmakV6NE9GRNIBzgFBVV95cUxNeV9hY0tsRHRscGFMRUlyUWw4XzFSQ1JualRCeHJLU21VdmktUl9PRllteUc0TjZtWGJQV2JfaGhybE15MVB3Q29mbU15NnB5T0J5dmJWMzBfTVFESkhHd0JsS25vMkZ1UW1qZl8xLTJ5T2M5WFlWRjEwcVFkOHZjYlJWWjlfN0wwcmllcXlQQW14bllwVTJkcDdzWG9VZzRnUHNqR1kzNE51STFkZzZMRldELW9nRUQ2TlNDZXVIR3o1UV9fN0E3c2R5U1I0dw?oc=5"
+                },
+                {
+                    "id": "c4246975a819",
+                    "headline": "Amazon takes aim at Nvidia with Israeli chip technology",
+                    "source": "Ynetnews",
+                    "published_at": "2026-12-02T20:21:41+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5N1dYMG9xOUtqWWVTQVJQVHBPYkVKYXlpUU5QRy1rT0U3MWdNaUVsUlQ3VnhBRGJzbjMxSjZlNWZ5U2VWbXdIVHR0TVJEVkZqRjd2RGFZcjZDT1ZrV3BkMXBwRXRqZFg3R2xCcA?oc=5"
                 }
             ]
         },
@@ -389,20 +389,6 @@
             "id": "sports",
             "name": "Sports",
             "stories": [
-                {
-                    "id": "0134b7d5d098",
-                    "headline": "From 2013 to 2025: Rohit Sharma speaks on special connection with ICC Champions Trophy",
-                    "source": "Big News Network.com",
-                    "published_at": "2026-12-03T00:49:00+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcnFnTE9mUTBiNmdoaDFqdk84Qm8yNF9wamNKLXExTEgzSjRuNGprMW1mVjZIbmk3ZldORWl2ak1NSW5FRlJyemZDLUg5VDRXTDByYVc0SnQ0WHJ6dGRIVXBWVU1kd2VvZ0NFb3l6UEFxUkpEQ3JzWm9rWG5BRU1zSzViMnVFOXAzM0NGS2ZfTXlwUEpNWHlOaTFGWGUxWVlGS2RURlpxLVNBeHdWNVA2TG5fcm9qMEp3bE9ZVnZWOGNpS0hMckVidEp3NA?oc=5"
-                },
-                {
-                    "id": "eacb08320468",
-                    "headline": "\"Every match will be crucial\": Mandhana ahead of inaugural ICC Women's Champions Trophy 2027",
-                    "source": "Big News Network.com",
-                    "published_at": "2026-12-03T00:49:00+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZjV6NTF0VmplRTQ3WXp2Rmh0djVic0xWSEdBYVFtWGZVdmxBZ3N3QlFvaGkzRGE3M0hNWllNNThTa09PM2VKMlFoeHM1cElnc0tmVXp6V2JiM2NVaGtueHlYd1JpVGxMOU9leElVREVza3hoT1lPM2t3QTNDVXd2SW5YSFVkX2hRUl9GVUl0c2tudm5ZQ0dvdG5WOTNyZTNPa0xybHMwSHg5b0YxZmhGWHpUM21fdUwyN2Q4R0g1b2dTQ2YxdW9WRFEyN2RqQQ?oc=5"
-                },
                 {
                     "id": "6b73921d3373",
                     "headline": "India to open Women's Champions Trophy 2027 campaign against England on February 14",
@@ -416,20 +402,6 @@
                     "source": "The Hindu",
                     "published_at": "2026-12-02T23:13:30+05:30",
                     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSmxma3ZpSHlkOEFLeVRkR1dKN1VnUGFpYXRENHpBR0NlZEd2Sy1HbHdlbzVSemNwZFdDeDdkYkJUMWE1Tnk4cU90UVJWWEpUWWt4SWlNaGdjTXdjY09rZW5tNjlLTkJFT1dudlgtLUM5WU1VZDJrWTRTVzRRd0h3WE1ycXBTMFJmaWVNNVlxdk9CUE9HOUdmcXJoaWhfajlVNTEzQVBKSUt6OGowdUQ5TGllUDhnRXhjUVNVUEVNUVhjRTltdEVtMTQtelA1WngyVWZYLVVqZE1Bcld3T1ZxRUJDQU5hakdPeG9GaVZnUzZGVm00VUFtRW9uckNoekxVekHSAYgCQVVfeXFMUDhlbUNCZ2psT01ZaDJOdDdsRVZPdktQSklnSUYyRWd6c2k1LWRBNFJROUthNVU4Ri15YnJsX2xtTS1mcl9QMmN0YWVvWVBsZlktTnBzVW9Obi1mRVNCSngzOGJnT1FFWFhzTnloS3FLZWEzN2J5QzFVM1YxT1pnNDJmQmkxQ1l2OTVCaXR6blM2anMyOUsxV3VpcEVqejBRbW4xZnhnenF4cFBMT0hSY1lCQXVRUTIzbFJyMXhObXYxLVZCb2NtQ0c2QXliMVB3MElhb2lydkFfMTdRYllJdG9UcmY5Ql8zTGtvUE5mZ0EtX21EMnl0dXlNajd3YzM2eEcyR0pCZG93?oc=5"
-                },
-                {
-                    "id": "30cba8d0fc2b",
-                    "headline": "Asian Games: Indian Women’s Cricket Team Wins Country’s First Gold in Aichi-Nagoya, Medal Tally Rises to 7",
-                    "source": "News On AIR",
-                    "published_at": "2026-12-02T23:09:40+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXc4Z3B2OXhlUVRLVnQwc2VRbnp3MXhxWG1YNy1yTi1mWk1yNG11MWRyNVNPSlVuQjdEQ0FCSXBEdW9vUm02ZENvaUZ6M3ZFT21OYkt4eTNaN3o1ZzRCOVJNMzNwMDFwWHRiRjFJTW5uSGJaUHpZR3VNNFhhTUE1bVF2QTZPVVNvLUJZMXUzajl4STRKMVpCMExsT0s3NkFIMThFeHBnQlhMSkNlY2o3QXlzVDU4VC1UbVItaHpRY1hHU0pqN2p3?oc=5"
-                },
-                {
-                    "id": "80f1cf8b6bc8",
-                    "headline": "'From a new role as opener to a champion captain': How ICC Champions Trophy shaped Rohit Sharma's career",
-                    "source": "The Times of India",
-                    "published_at": "2026-12-02T22:55:00+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQW1UaEtJU19QbVRKR0JMOGRyTWx3LXdZSnFPeHMzbzFtZ0dGTUV4X0VIQzBrODRHQ3NlcEREdUFCMVVOWVJmX1ZjWFJpbk4ycTFqdzEwNWt1R085eEpfZ3ZVSngzNjBWNXh2RE0wdi1QQTMwRmduaWJaZkVxeWcyUTRlMWd0Um1hRkpRRk5IYXdwTzZaLTRtRnpMeWlpamtlTGtFUXp3aUllUE5vYUE2RHgwMHNDay1CTm9lR2N0M0JfeDFnM09DcTFDT1VSYjBOOG1udFBIcy1GVlpCbmlvWkxGVndNNmJ3Z1l2Zl9pU2JQQTFSZk1DT1dHQ1VSTjhzQ3RFRjU4SVgxVnJLT0hn0gGUAkFVX3lxTE1LNzJRbTZENXhTTWdNQVpkM3piSTRkd0w3LVhfRzUweFk1REtNWGp0c0I0dnVVaktoTHhpelVQbC1hQ2h3bTZoVFZYSkZPbXk2NllDNHJaQ3o0a2tfVnlTaVRON19ZTkYwQWFzQTJIbG50X2RiZXZGbFFwRGtSb1VjMkl5eXYyX19VZ0V1M0R0VmU0TlRzYmVhTzR2d1I0UFFzRWNiYjR4QXBmSUYydUNIb2k0eEZoMkhsSnRyb3NYX01laXlPc0wxU0JUQ28yWTU0WU9nXzRuZ1NiOEUxeldjWDJteDNmLTFFUzBNZ1N3eHZsVGM3WU40c2x0eUN3UG1iUVRONV9ZSUlXQmN3Yzd6S0F4dA?oc=5"
                 },
                 {
                     "id": "bd66727d235c",
@@ -446,6 +418,13 @@
                     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1M3VVVtU2dlcmRrVk1TSTlGWWVpbGU2ZE0wMUhUUUpUM0dKMWxpWVVHNS11SlZkYkZ4VEswLU1GSHRzOHJpWWdadDJ1aHN1WEFEN3AwME1BQlpUZ29vQW1WN2ZxRlBldjhVUElkNzJCNkJSQ3BaTlN2WGZMY25Fdkt0UkRfMDB0MDByZ1c2SEFRZE1NUkxoVmZRY3hia0wtRVNIX01XZDJkZWVyNjNWOWJZaUp3OTBhOGRvd3V0Z3VrM25UTDVCOTBkVnAxMy1xZ0NwcQ?oc=5"
                 },
                 {
+                    "id": "4a0b3729a389",
+                    "headline": "Women's Champions Trophy 2027 schedule - full match list",
+                    "source": "Olympics",
+                    "published_at": "2026-12-02T21:29:07+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXhzN05TUnd4VDlWUHlCTTlQY1U2S0Mtd3YxZFRocExicFpHZ0QtSjgyMkRzV2w4UEU2QU5nMTh6ekxpQjVYSlBSSHFqa0gyS3FjNXZ0MGVQQmtRamN1M24xcmpNQWJUTDB3VkdxeGdZekRHYUZ6NGN1QV9DcGd2OG5fcEJSRDY0QVhoR1BXVzR0Y2tJTHV3?oc=5"
+                },
+                {
                     "id": "62a122a8cd94",
                     "headline": "SBG backs Asian sports hosting",
                     "source": "Daily Tribune",
@@ -453,11 +432,32 @@
                     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IazNnTWxqSjVFUDd2SUlBNGpjek9OMzJ0RDNiQjdBR1dic1VRRHBRU21vWVR5R2F2RnRTRE1Ea3poSjVfeFVnbGozeGJsYnlNdy1CX3lrVVcySC1IUDFCNGpiOGJrZ2V5UTJOUU1lR0sxUQ?oc=5"
                 },
                 {
-                    "id": "a68608a64e75",
-                    "headline": "India To Open Women's Champions Trophy Against England In Mumbai, Face Australia On February 23; Check Full Schedule",
-                    "source": "Outlook India",
-                    "published_at": "2026-12-02T20:44:50+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOXzQ4RWVYdFlhZkRmMS10N3BsNkxkNDFFeUFpV0FPTG1rVHlVcG1PeXV3bnZkdUpaUklORVhQNGhDZHRRSDRkald2ckhCcnBZa1kxSXJGNlJJalVLMWFfUUV0UFNiMnh0Sl9nRFlfR2Y0SFo2U2FTNHRhOHdFNFZSM3BjWWFyMjItU0ctTHZNWmtjX1BiZ21xSElBem1XeF8wUlhmTXpYaEnSAbYBQVVfeXFMTnRpQ1NObEVxcUgyUXlFRURnM05EZmhobk9XZmctR0FoSlBCMEVtU2tla2pVaUhnS09rRDl2SEIzS1g3SWFabUFOQUhVbzFjVnpCVXJIbWJuQk5pR0NLdDFwbG4wQk5NRkQzaWQzdzNsaW9VT3lRVF9BMDNDNi03OUIwYTVsS3dGck4zM1RsQ2FxRll5VWVjTnpuQk43VEJtWXRlcmdNQzRwU0N2TURVM29PR3UtM2c?oc=5"
+                    "id": "968ee7d0e439",
+                    "headline": "Women's Champions Trophy 2027: India to open campaign against England",
+                    "source": "NewsBytes",
+                    "published_at": "2026-12-02T20:42:03+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTFZNSFRRR1pMeVhTaGQzeWwyU0syRkJqc1djRkxvczM3cXVQR1ZnVzBlcHl1WkZTOE81aUJGSldQRm9FbnA2RUNoaHNrcXNqTmlOc0JpQlJxT0xPVTdmZWVUZGlWcVROTjdnOEhHTzJ5XzJDLUphRkdBRHhIZmNpU1BtWkhIWGlZeXZXSG1IQm5NR3ZaQW40MThwZ3hWUQ?oc=5"
+                },
+                {
+                    "id": "c96cda57b29d",
+                    "headline": "ICC Women's Champions Trophy 2027 Schedule Announced: Check Teams, Format, Full Fixtures and India Matches",
+                    "source": "Jagran Josh",
+                    "published_at": "2026-12-02T19:59:14+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0JwUEp3LTVJNmtfckJCMU9tbXNNQ014ZDU2QzVVTDd2TjRaNTA3aGF0bDVxOGFETUV4UjhncW1ZRmhoYVBDS3dsbU5mMGJRNXFLanprLU0tbmJraEhyVlk0dWZycTIwQjdvUTNkaGR5aUJTZTJ1RHdzdHBrTG9PQ01Ubl9YTGc1a3VtVjFXNmlpWjhxUnZTTC1wREVMMk8wWXQtcmpkZjQ3S19pQ2fSAbQBQVVfeXFMUDJqTkw5Vk1pQnAtU1d6ZmY5MDZ1Wkw4OHpYbUIzNWs1WV9OZzBDS2ptOVhtaG5LRDdsUUFDNF9hbFJGQkJNT1FTRHBPVC14bkZZMzJ1cVQ3SndUcmkyWEV1ek93NzNRUmJweVZRcTdfblV2MUZLQXdZbjZkYjR4ajVpNk1RcldHVTJIV1IwT0JCT1h0QV94TVBibGp1dUpBUGNMX0JNS1JxRUVsbXNqMGxwUjdG?oc=5"
+                },
+                {
+                    "id": "c4ab50d40e68",
+                    "headline": "NFL Stars Eyeing 2028 Olympics Get First Opportunity With New Flag Football Camps",
+                    "source": "EssentiallySports",
+                    "published_at": "2026-12-02T19:42:00+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaExFSURMOW5QbW1fM1NRRDZxRWR2aFFyZENTbU5QN1E1eE82Vm5kQnBFQzZNNXJTSjFzUVl4eGRIQVptNU92RnhUTGMyWDRjWTNHMUtZS3NaZFBrZHVyd1pfdTlpWnVJeWxDWE9KZTYwTzB5S0tOSmJ5Y0hmNG5zRmtWbkVxMC1qa1BlWEJ1VFVaUmh1bUJGTU1nM2dZUFEtOXhxMVVic2QzbXNSRll0ejdQVXBGYU5JaVdTeFFjbWxjM29STlpRMGJaS2Q0VnJ1bENVa2FtWUpVX3JO?oc=5"
+                },
+                {
+                    "id": "63c7558f0d6a",
+                    "headline": "ICC unveils schedule for inaugural Women’s Champions Trophy: Full fixtures, dates and venues",
+                    "source": "WomenCricket.com",
+                    "published_at": "2026-12-02T19:40:19+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFg4c01yOUtIWmxkekEzSmNZQWt4U2pBcVZSM25KQ25YWElRQU5rcmV1Tlg3Y240Q0JMTFNMOF9RUmhpU0RJMHl4M1Uza3Z1TjFLUnlVX1pLdU1iZzZVb3h2TVJ2Qk04VWd0ci1XQk1ldVh4dVdSMTVRYW1vX2JOdXpXQ0FmYjdpRUNQUDZUMmJQZ0luNXU2eGRMNERLYzc3c1J5NzFDaGV2bFIxazBwSkJIQi11T2o2M04yOXV2ZzNsSy1n?oc=5"
                 }
             ]
         },
@@ -473,25 +473,25 @@
                     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwUUdEbmZkMVNQbXVGRXZvWE1ydUJRaXhPblpYRG02YnplSUdZZzl6aDRsS25vUFlaeFBsN2dNMEhoQzJMeFJFRlRuQm9uWkNvaEE?oc=5"
                 },
                 {
-                    "id": "d663ecb0f787",
-                    "headline": "Tackling inequality: why should businesses view it as a systemic risk?",
-                    "source": "RSM Global",
-                    "published_at": "2026-12-03T00:17:27+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOGdVRzhsVmdyLTdHX254eHdlQUoxTXFXb2N0azBFdmVETENtczNnNThLcVJHSjhLd1Qwa0dsWG5tcDNFY01ZdENsVmRyN1FKZ0ZXZmd2ekVza1dhZS1YRkVPS2tub3VuSUFZNTgwVFUtM1BZMGVJcW95MlZxSGtrMlQxTlQwdkRhOEJTS2E0enl6ZzVjSTQ4X1RhV2txYXNPb1FaWnJLRUNiZw?oc=5"
+                    "id": "14881fcb0e58",
+                    "headline": "Three priorities for greater impact - AFD",
+                    "source": "AFD - Agence Française de Développement",
+                    "published_at": "2026-12-02T23:29:53+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4aXNldHZ4N0x4MDNkZnkycjVhTVVUSmdtNV9NSVZsNDdWdFhiZTBHZDVPbmpBWW5UYm1QaVdUamRzQ095d1k3X3JKbmdyWWkyNGFFN0FvaGt5MC1lc2kza296OA?oc=5"
                 },
                 {
-                    "id": "0565b2bf2b98",
+                    "id": "2d7b17cbb7cb",
                     "headline": "Jordan Hosts 15th International Conference on Climate Change, Human Rights",
-                    "source": "Fana News -",
-                    "published_at": "2026-12-02T23:48:07+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUlVKS3hxd0ZPaExNRGxndndreUs3ZHJtM0lIUG9ma3NRUU0wRWYzWkZidGJCNU5yd2hwUzkweXFyWkNaSmt2QVNoLVM0TUJXSlpJRkFvRTZjTTAxQjMxb0FpNUlRTnhJaWJHbGE1Um9JRFRIZ0kyQUlzOEk5OElDRzhvRGJPMk95WWtINm1zWE5pX0t3eUhacXMwY3p2UUZWTFJrQXZySzZWX3Znd3BYMg?oc=5"
+                    "source": "وكالة الانباء الاردنية",
+                    "published_at": "2026-12-02T22:51:59+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2VhSnBWb2lmNlduNVNCYng0MWJkRWVjUG54V1BER1NESDltQTdtejBjTDhtUk9NSV9GTGx4WHd5MTRHTVFvZmk3X3I3VUVWb21sRG9vM19sclhhRi04SnlYQ0JGNnMyMjdjS0NPOERXMHhlQzVvZmdWbERiUWdNWXd4ejh3aC1yWlRUdURDbDhWLVhxbTNOdEZIdFdzRTBxWUNqSQ?oc=5"
                 },
                 {
-                    "id": "c748c324c1b0",
-                    "headline": "Caribbean Development Bank Expands Sustainable Finance Framework for Regional Resilience",
-                    "source": "FF News",
-                    "published_at": "2026-12-02T23:14:42+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlhNcUlqa1NPY1BDVE96V1J0RUFvQkpvOU5hZkZOTFhBbUNROGhaWVJvYVI2NU9ZRzlFLUw3V0ZzUkQwYWE0VTZHY09oWHNwX05YcXVIRnprNDZNSGZtQ3BNVF9PMWhybDZDQVMyVndvSEp3UWdFellCSTZ5R0JVWXdtRlA3aDlIWHdZTldWSG9yeU1KSzRXVlNmelVXZzFn?oc=5"
+                    "id": "29a5d641cbf9",
+                    "headline": "Nature-based solutions key to tackling climate risks, protecting communities: IUCN expert",
+                    "source": "| Associated Press Of Pakistan",
+                    "published_at": "2026-12-02T22:48:58+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWNRUWlvUE9XRDloMm4yQ19vamxiQ0NpVDBEak1CUDRxZ085dWxhZUdQZW9fdl96Vm91ZFRYQXNNVnZHcEVhSldLSHYzVTUxRXU5OTF5NVVpNy0wWUREUEdFRGc1THNGRFdXNFhzTl9NenJSNERpR1VwVDZhb1RURl8yaU9aWnhsZWdKendqSG05bHIxS2tSRWlvZ0JBSEMwMjVSOGVrZVNSeThTRkU3dnBvRmRwQW9KdmthZA?oc=5"
                 },
                 {
                     "id": "696af1db7996",
@@ -522,18 +522,18 @@
                     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxV3dkUHljZWtYS0JxTzZLWnh4ZUk4R1B0VkdkOFZQX196cE9ySEExeW5RZi1raGNwREhEOThSZXl0dEVraWVvYUxuWTBraXY2SlRMTWNZeGI2N042R282YlZ6WFlLU1RpNEZHX3ZjempZUDJxTEF0QXBwNHRFc2c?oc=5"
                 },
                 {
-                    "id": "82c742fdab6d",
-                    "headline": "IUCN Expert Calls for Ecosystem Restoration to Help Communities Face Climate Risks",
-                    "source": "UrduPoint",
-                    "published_at": "2026-12-02T21:25:08+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVGk0dktfMHd0Rnk0bkxtYkg4RmU1M3dSbWtkandFM0FBWFFOUkl1RkhkRXJtRHhfbE9oTk9FVl85N2NZZnpFNXBZbDdMb2FaaERueElVTmhPbUhGUm5QLUluSGFCbnVpaVlxM013eEFGcklpZ1o2SGJYTmpVeEdXV0ZuTHphenl1V3lNVlpsaU1HZHZpeGZfU05nQXA?oc=5"
+                    "id": "08fa202b9101",
+                    "headline": "ICYMI: I’m Thankful for My Family, I’m Thankful for My Friends",
+                    "source": "SDG Knowledge Hub",
+                    "published_at": "2026-12-02T21:06:40+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY2lQMDRSRmpoaHpHREhWWm4wenNGOUVFZTFkT3FXbEhPaFIwYXdLb1kwdWJCS1dsU2JJNUc4WlRJYkxOcnJHc00wVDc2U2h4dXg4b2w3dEJxYzIwaFZYSHphM25HRS1lTndlTkVDYUZfZE44Y0dPTzNLWE8yQWZuajRheHFMVC1qUEp0QzF5VzVtbGlhNkx6SmFaZ3dPbUE1SEE5TmYwOA?oc=5"
                 },
                 {
-                    "id": "b4b672a9fd2d",
-                    "headline": "Transboundary aquifers: science-based cooperation—advancing knowledge",
-                    "source": "UNESCO",
-                    "published_at": "2026-12-02T21:08:50+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkstZ1Y4bjNBb1ZPNEttMnVZT1lDSTJVRzRicXFtSU5rcjBnYUZFdmhxbjRhVTJTekZGQnp1TDhUXzM1MmlSd21JWC10MERwOVVwdE50dzNqWGNzTkpGTTJud1JkcHBPcUJIOGtDX0tvTkFKbDRXd2lnUWNhdVB6UXdhV2IySGdlYk5MYkdvTnpYWERrRGpGQnc5VU9tRnJMSlE5ZWhhX3pvRnczNHk4bUJ5Yk8zbl9KZmFocWNMUlU5UnFwYlZLNEZR?oc=5"
+                    "id": "103b773956de",
+                    "headline": "Must curb ‘forever chemicals’ in food, as strictly as in drinking water, say Canadian experts",
+                    "source": "The Hindu",
+                    "published_at": "2026-12-02T20:23:51+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOEI1ZTlkR2RQZzZkTkphMm1NdjF6T0lNWnhhSzRZaDV4LWZNMzAzaENqRlVqQkRMdFhZZzdsRW9RUnZHa1hmNDJJSVU3OHNxS2pSXzRtMG40QWp3ZGx3eDdhZ3JEVnJkNlYxU2VxbFNPWTY4OHJGUEt3RG55ZTRqcW1QWUpIWDMzNjdjYl91emRNS1NYbG5EVjY1bFV3Tk9PTVVYa1p4SjAyYVJwZm8wdHJ4Rjh1OU5VQnRMYmZGa3ZDSHZvV1F3MW1iclRPVm01bjRZVWlTUmN2WGtEUkh6NkNjYXVFdlpLWHJyS2o0dFFGb05rV001VmJWVTPSAfwBQVVfeXFMTzhCNWU5ZEdkUGc2ZE5KYTJtTXYxek9JTVp4YUs0WWg1eC1mTTMwM2hDakZVakJETHRYWWc3bEVvUVJ2R2tYZjQySUlVNzhzcUtqUl80bTBuNEFqd2Rsd3g3YWdyRFZyZDZWMVNlcWxTT1k2ODhyRlBLd0RueWU0anFtUFlKSFgzMzY3Y2JfdXpkTUtTWGxuRFY2NWxVd05PT01VWGtaeEowMmFScGZvMHRyeEY4dTlOVUJ0TGJmRmt2Q0h2b1dRdzFtYnJUT1ZtNW40WVVpU1JjdlhrRFJIejZDY2F1RXZaS1hycktqNHRRRm9Oa1dNNVZiVlUz?oc=5"
                 }
             ]
         },
@@ -542,11 +542,25 @@
             "name": "Society",
             "stories": [
                 {
+                    "id": "c535cca20665",
+                    "headline": "How a class ‘Bunker’ became a champion of rural India",
+                    "source": "The Times of India",
+                    "published_at": "2026-12-03T00:35:00+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWhEemhOS3huLWh5cnhLVG5Oc2FBbkppMjlCSjBkQWItb3ZFckZHQ3h6T2FMQmFFcE4xeVhZb3pKWUNjVG0zaFNaTFdMWXZSaHp2cEF6TVhSSGFxeGtzeGxXbm5WMVZMUlN6dkdUSllZQTlpWFN0ZlUyNWJVMng1Sll3SjJkNW45bGNvZkZDLUlsN3p0ZlJQYmRRSXNFY2pENlF2ZmpKN3JBRXZSODFSNzhsem9CenlGWDlyaVdpRzlEUdIBxwFBVV95cUxQbmFYWHAwd0tsVEVfdURFaDBIZWdYeEJZMGF0YVNSd2NJbmdDTXFGNVNGNlNkUlZvSEIzYlZaeF9CRmxJV3ZpS1lBS05KM0I1czd2VThmSW5oRnlCMHYtVHgzc0dBMjRGaGFVNWpXSUpkSzI1cGUxaHRTd3BoVDc2NkhpOTY0M3VMZjNyN3RlVno4Wm5Ua2htc2tQWHpxMHIwWmlTMjdwb0RKZGJ4c0pNWnJUQkNMUEV4LVVJTTAtNVpUVTktYjNB?oc=5"
+                },
+                {
                     "id": "24017c2a1d74",
                     "headline": "OPINION | Biology, Dignity And The Law: Why Clear Sex Definitions Matter In India",
                     "source": "ABP Live English",
                     "published_at": "2026-12-02T23:25:46+05:30",
                     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWThoaFhNY19hSGVhcFFSVmVkVlduNTQ1UUtrbkVOVk0zamF3WmUtQkEyVEZVLUxnVGlWWFN4ZXZJS2hKTmdfRk9BbE9jbW14amhIUnZrLW9CY1Q2dzc1LUVZalh2dWlGWXhhOW1DR01iWVY2akltdWJKcUJCQVBmZGhObE52SjZDN3FOenRldlIxRHVOVzQ0MS1SUVJTSWRHSXl6c0VsZlpDeGZZbWsxUGVHTGRwZ9IBuwFBVV95cUxQQlU5N1ZmcF9OaDN4ZHZobkVFczh6Q0R6UHozR2RjMVg4VGJsVmw4Y3p0c3c4U1pqNXdpclVSNXVJTHRmMVZfdERZSFZRUGxJZUdVUHBMbkY5QUVpUmQxN3pRZEZLTjRmMFRlaEItUDRBZGtja0dEZnhTSUgzam40QTByc1ZBc2k3Ym1YdTA3Vjl6NjBwSGxoY0xkY3kwcDhVZ0tYYmFWVVRDTTJJWWM3SmF4TGtXU2NMbFk4?oc=5"
+                },
+                {
+                    "id": "1f3777e00ea5",
+                    "headline": "Pinarayi Vijayan demands justice, compensation for medical negligence victim",
+                    "source": "The Times of India",
+                    "published_at": "2026-12-02T22:39:00+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYW5BRUZ6a1NpSjRLOGtDWElGd0dFcUtjSEFGbG5WdE1WVEViNG1DNjJKdTc3M1c2aUhlQ3gwTG5qUDVfYXlVQUVldkh1WVV3Ulk2ejdzblZjRExib1hqQlBTUUo4RmQweG1mbVRSVDVXTE5qWk9TZ1cxc2RJUFdfMk1BRkNYYUZ2Z3VONnpyMjY2eVdGRnNIUHVvZmpKSTlPM1hkUVdkb0JOX3dGQVBaNXdsV25DRllmWEwwZjFxbUZBUzlYUG9DUnFiTGVLZ3dCMHpRUGVHT0NMTjRHV1lSSS1SOG9ZZ1pPNmRaaXoyRWpEUlBBZnlvMNIB-AFBVV95cUxQYW5BRUZ6a1NpSjRLOGtDWElGd0dFcUtjSEFGbG5WdE1WVEViNG1DNjJKdTc3M1c2aUhlQ3gwTG5qUDVfYXlVQUVldkh1WVV3Ulk2ejdzblZjRExib1hqQlBTUUo4RmQweG1mbVRSVDVXTE5qWk9TZ1cxc2RJUFdfMk1BRkNYYUZ2Z3VONnpyMjY2eVdGRnNIUHVvZmpKSTlPM1hkUVdkb0JOX3dGQVBaNXdsV25DRllmWEwwZjFxbUZBUzlYUG9DUnFiTGVLZ3dCMHpRUGVHT0NMTjRHV1lSSS1SOG9ZZ1pPNmRaaXoyRWpEUlBBZnlvMA?oc=5"
                 },
                 {
                     "id": "776cd7826fc0",
@@ -591,25 +605,11 @@
                     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNdWxqaFRGWmRFbUZ5TU02UzFHenFYekliLWh2aDluU2RPa0lSOEVibVN6TDZVUG5hRUFSWmFEQllWbHJBUDRScGxZY1VKMW5fWkljdUNVWTA2YzRHLVFoUHFwVEdMZmdzbG9IbXN2M29Tb2gtZ2s2eE9VaFQzTGpmQkpQaHloMGdhcm9ab2w2VDk4amZiWE1DczRrNFZhTFA2REplTUN0cWgyNDZzbzdYUUotS19ISEUzTWpHY052WTFLM2ZyVXFPN2gtTWtfZ0h4ZXpKNTdTcVlqNXQxdjRIS2prejNIazFtRFJNQWJTV2dMTlc3Z3ZheUdVdWNDbk04TGJvY0ZLSnZjQXJadmV2MlFnLWpLNkg2dEHSAc8BQVVfeXFMT2N1WlpkcDVpVE1raDUwOW9meWQydlZyOHhqYlNuTkJPS2pnR2lXUzREX0pqdXNKZENRekpUZi1mcFZWSF9vX09ySFVmRjZ0RU9TZk9TSjJlckxDa1hJdGFaY0pBZXlfTHRDamlqcXFtWjFzZHNNam01WE93SUk3cG5PZ2FldUFEeHdqOWxvNnpVRGpmdi1ESWFWd0I1TF9nd2dReFpDQnFwSzFoZ3g5XzR1NTBzUUJqcnM3NGQ1bnVmaWtYamRlZmp5RExqU0ZZ?oc=5"
                 },
                 {
-                    "id": "2b3f9342d78d",
-                    "headline": "Empowering Young Aspirations Through Educational Assistance under PM-YASASVI",
-                    "source": "www.pib.gov.in",
-                    "published_at": "2026-12-02T19:12:00+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UZWJ3d2dzNlpUX2M4TzZPSTQwX3d1LVZFNXM1eGoxZGg0TDc2TkdjWDRJd1QzYU10R0xUZDBEeFF0Y2FDMnU5Ul9VVjFfV2g1ZUdUWUdLVDdHMDdrU2pJM0dSanFwTENZVjZn?oc=5"
-                },
-                {
-                    "id": "d83e43423130",
-                    "headline": "Prime Minister’s Visit to the Netherlands",
-                    "source": "pib.gov.in",
-                    "published_at": "2026-12-02T18:25:57+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5eGhJSi1oMDNvVEJ0dUVoY0lGNWZSUlFXUXRpYmE5bDlOWS1kb2dvbVhnUFNleExCVHpReGNVekZzUUxrZ0NKT2txaTBpMFQ4RDZmRE55Snp6M1JENWFZZnZuSkFLTk4yVG1j?oc=5"
-                },
-                {
-                    "id": "41a6119ce817",
-                    "headline": "Durex The Birds and Bees Talk Engages 300+ Delhi Adolescents on World AIDS Day, Promoting Awareness and Informed Choices",
-                    "source": "TheWire.in",
-                    "published_at": "2026-12-02T18:23:38+05:30",
-                    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTUpNUFZBWGlNa2NmcHZNZ2NaX3BJNl9sc0hvOTZiaUgyOHRpbV9ZNk9KbkRlVHFvTngyM05MQlZoeEVnT29ldlRuX3lJUXFzQXhNbGJRbWlTNjQ0SDJsUE0yZ093M0FMMHlfaVdkMGlhN0QzRXJ5cENvSEIxemFHVnZDQnEwdWZvS3F6UXhFSElXSkQ2b2ZnbGVnWGx2UjZuUUVmZ1hSMmVSZ19IWHNobEJJRG54QjVkN2ZYNXhyRmR1MWN2Nm10WWVtQUZwTHB3VHl3aGhlRzBOeUd0SlA1UlY1N3g1Y0RkUWtvRnF30gHzAUFVX3lxTE1mOUN0bWFnRzJBRTR1VGZuVjJzcVY1NWthR2RzOUxvX0syNnlQSmNZYjRMVEJiQU5UQXZiSk4zaXFaLTV5YjBuQzJfVm5vb0lWZlJfd3JBeDNrWFNCVmtVcXIzbkNrclNMTVZoNjdNUXFJQjJxZ1RXRVN1OWNqT0drX005QUdIb0l4Z2dfX0J4T3lMUXhsMmF1OTdBbVkzOHNwY0MyaU5sOFhySHE0S2FCeFVhUTY0dDNxMmtTaFNGVkhHMU12NmVROU1NZmtTMDYzamlDblRYdTdtbkpjS3ZMSVpWWTdtYkI0YzZOdGlqejgwRQ?oc=5"
+                    "id": "d0e19c3b9dfc",
+                    "headline": "India becomes ‘high’ human development nation for first time, after two decades in medium category: UNDP",
+                    "source": "The Hindu",
+                    "published_at": "2026-12-02T19:59:51+05:30",
+                    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTHdaVlNGQ3NldE5QSVd1UnZMd1pFdTJ1MnRFRTJYUWpIVWg2ZzM0WHVReElQYU5rcU9mTjFuM1hlb2tVVjMxRzBlSlV5TkJib1RSMDFaVkNsbFY4aDR4R3pZVlVkczV5UXNBYnRXbWJBd0FfYWhLRm85eDk0S3V0UGZIU1ZsT2FHUGxEb19MZWxXYzVocmhJTnRVTzNGN2dOZUlOU3U5MUJUb18zZ3RQNGh6d2VEcG4wUklXTEVEUF9Yb1NlNmJXbmxlZVExNXNKVU1aSmVRUzBWYzJRNkZscEhkeW5UWXlfMUdPejRaNHNuYkhlY1JF0gH3AUFVX3lxTE5Md1pWU0ZDc2V0TlBJV3VSdkx3WkV1MnUydEVFMlhRakhVaDZnMzRYdVF4SVBhTmtxT2ZOMW4zWGVva1VWMzFHMGVKVXlOQmJvVFIwMVpWQ2xsVjhoNHhHellWVWRzNXlRc0FidFdtYkF3QV9haEtGbzl4OTRLdXRQZkhTVmxPYUdQbERvX0xlbFdjNWhyaElOdFVPM0Y3Z05lSU5TdTkxQlRvXzNndFA0aHp3ZURwbjBSSVdMRURQX1hvU2U2YldubGVlUTE1c0pVTVpKZVFTMFZjMlE2RmxwSGR5blRZeV8xR096NFo0c25iSGVjUkU?oc=5"
                 }
             ]
         }
