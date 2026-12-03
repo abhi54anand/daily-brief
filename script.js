@@ -22,6 +22,11 @@ const readCount = document.getElementById("readCount");
 const progressPercent = document.getElementById("progressPercent");
 const progressBar = document.getElementById("progressBar");
 
+const currentDate = document.getElementById("currentDate");
+const editionLabel = document.getElementById("editionLabel");
+const editionSummary = document.getElementById("editionSummary");
+const themeToggle = document.getElementById("themeToggle");
+
 // ==========================================
 // CATEGORY MAPPING
 // ==========================================
@@ -46,14 +51,84 @@ let editionDate = new Date().toLocaleDateString("en-CA");
 let storageKey = `dailyBriefRead_${editionDate}`;
 
 // ==========================================
+// THEME TOGGLE
+// ==========================================
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+
+  themeToggle.textContent = theme === "dark" ? "☀" : "☾";
+
+  localStorage.setItem("theme", theme);
+}
+
+themeToggle.addEventListener("click", () => {
+  const current = document.documentElement.dataset.theme;
+
+  applyTheme(current === "dark" ? "light" : "dark");
+});
+
+applyTheme(document.documentElement.dataset.theme || "dark");
+
+// ==========================================
+// HELPERS
+// ==========================================
+
+function timeAgo(isoDate) {
+  if (!isoDate) return "";
+
+  const minutes = Math.floor((Date.now() - new Date(isoDate)) / 60000);
+
+  if (Number.isNaN(minutes)) return "";
+
+  if (minutes < 60) return `${Math.max(minutes, 1)}m ago`;
+
+  const hours = Math.floor(minutes / 60);
+
+  if (hours < 24) return `${hours}h ago`;
+
+  return `${Math.floor(hours / 24)}d ago`;
+}
+
+function setSectionTitle(text) {
+  sectionTitle.textContent = text;
+
+  const dot = document.createElement("span");
+
+  dot.className = "title-dot";
+
+  dot.textContent = ".";
+
+  sectionTitle.appendChild(dot);
+}
+
+function showGridMessage(text) {
+  newsGrid.innerHTML = "";
+
+  const message = document.createElement("p");
+
+  message.className = "news-message";
+
+  message.textContent = text;
+
+  newsGrid.appendChild(message);
+}
+
+function clearOldProgress() {
+  Object.keys(localStorage)
+    .filter((key) => key.startsWith("dailyBriefRead_") && key !== storageKey)
+    .forEach((key) => localStorage.removeItem(key));
+}
+
+// ==========================================
 // FETCH NEWS FROM news.json
 // ==========================================
 
 async function loadNews() {
   try {
-    newsGrid.innerHTML = "<p>Loading today's news...</p>";
+    showGridMessage("Loading today's news...");
 
-    const response = await fetch("./news.json");
+    const response = await fetch("./news.json", { cache: "no-cache" });
 
     if (!response.ok) {
       throw new Error("Unable to fetch news.json");
@@ -65,6 +140,8 @@ async function loadNews() {
     editionDate = data.edition_date || editionDate;
 
     storageKey = `dailyBriefRead_${editionDate}`;
+
+    clearOldProgress();
 
     // Load reading progress for this edition.
     readStories = new Set(JSON.parse(localStorage.getItem(storageKey) || "[]"));
@@ -83,35 +160,49 @@ async function loadNews() {
         link: story.url || "#",
 
         publishedAt: story.published_at || "",
+
+        summary: story.summary || "",
       }));
     });
 
-    // Update edition date on dashboard.
-    document.getElementById("currentDate").textContent = new Date(
-      editionDate + "T00:00:00",
-    ).toLocaleDateString("en-IN", {
+    // Edition date, weekday and update time.
+    const edition = new Date(editionDate + "T00:00:00");
+
+    let dateText = edition.toLocaleDateString("en-IN", {
       day: "numeric",
       month: "short",
       year: "numeric",
     });
+
+    if (data.generated_at) {
+      const updated = new Date(data.generated_at).toLocaleTimeString("en-IN", {
+        hour: "numeric",
+        minute: "2-digit",
+      });
+
+      dateText += ` · Updated ${updated}`;
+    }
+
+    currentDate.textContent = dateText;
+
+    editionLabel.textContent = `${edition
+      .toLocaleDateString("en-IN", { weekday: "long" })
+      .toUpperCase()} EDITION · INDIA`;
+
+    editionSummary.textContent = `${(data.categories || []).length} categories · ${newsData.length} stories`;
 
     // Render news.
     renderNews();
   } catch (error) {
     console.error("News loading error:", error);
 
-    newsGrid.innerHTML = "";
+    emptyState.hidden = true;
 
-    emptyState.hidden = false;
+    setSectionTitle("News unavailable");
 
-    sectionTitle.textContent = "News unavailable";
+    editionSummary.textContent = "Edition unavailable";
 
-    const message = document.createElement("p");
-
-    message.textContent =
-      "Unable to load today's news. Please try again later.";
-
-    newsGrid.appendChild(message);
+    showGridMessage("Unable to load today's news. Please try again later.");
   }
 }
 
@@ -127,7 +218,9 @@ function updateStats() {
     [...readStories].filter((id) => newsData.some((story) => story.id === id)),
   );
 
-  const completed = readStories.size;
+  const completed = newsData.filter((story) =>
+    readStories.has(story.id),
+  ).length;
 
   const percentage = total ? Math.round((completed / total) * 100) : 0;
 
@@ -143,11 +236,139 @@ function updateStats() {
 }
 
 // ==========================================
+// BUILD ONE NEWS CARD
+// ==========================================
+
+function createCard(story, index) {
+  const isRead = readStories.has(story.id);
+
+  const card = document.createElement("article");
+
+  card.className = `news-card ${isRead ? "is-read" : ""}`;
+
+  // Card top
+  const top = document.createElement("div");
+
+  top.className = "card-top";
+
+  const category = document.createElement("span");
+
+  category.className = "news-category";
+
+  category.textContent = story.category;
+
+  const number = document.createElement("span");
+
+  number.className = "story-number";
+
+  number.textContent = `#${String(index + 1).padStart(2, "0")}`;
+
+  top.append(category, number);
+
+  // Headline
+  const headline = document.createElement("h3");
+
+  headline.textContent = story.headline;
+
+  // Summary (hidden until toggled)
+  let summaryText = null;
+
+  if (story.summary) {
+    summaryText = document.createElement("p");
+
+    summaryText.className = "news-summary";
+
+    summaryText.textContent = story.summary;
+
+    summaryText.hidden = true;
+  }
+
+  // Metadata
+  const meta = document.createElement("div");
+
+  meta.className = "news-meta";
+
+  const source = document.createElement("span");
+
+  source.className = "news-source";
+
+  const ago = timeAgo(story.publishedAt);
+
+  source.textContent = ago ? `${story.source} · ${ago}` : story.source;
+
+  // Actions
+  const actions = document.createElement("div");
+
+  actions.className = "card-actions";
+
+  // Summary button
+  let summaryButton = null;
+
+  if (summaryText) {
+    summaryButton = document.createElement("button");
+
+    summaryButton.className = "summary-btn";
+
+    summaryButton.textContent = "≡ Summary";
+
+    summaryButton.setAttribute("aria-expanded", "false");
+
+    summaryButton.addEventListener("click", () => {
+      summaryText.hidden = !summaryText.hidden;
+
+      summaryButton.textContent = summaryText.hidden ? "≡ Summary" : "✕ Hide";
+
+      summaryButton.setAttribute("aria-expanded", String(!summaryText.hidden));
+    });
+  }
+
+  // Read article link
+  const readLink = document.createElement("a");
+
+  readLink.className = "read-more";
+
+  readLink.textContent = "Read ↗";
+
+  readLink.href = story.link;
+
+  if (story.link === "#") {
+    readLink.addEventListener("click", (event) => {
+      event.preventDefault();
+    });
+  } else {
+    readLink.target = "_blank";
+
+    readLink.rel = "noopener noreferrer";
+  }
+
+  // Mark as read button
+  const markButton = document.createElement("button");
+
+  markButton.className = `mark-read ${isRead ? "done" : ""}`;
+
+  markButton.textContent = isRead ? "✓ Read" : "+ Mark read";
+
+  markButton.setAttribute("aria-pressed", String(isRead));
+
+  markButton.addEventListener("click", () => {
+    toggleRead(story.id);
+  });
+
+  actions.append(...[summaryButton, readLink, markButton].filter(Boolean));
+
+  meta.append(source, actions);
+
+  card.append(...[top, headline, summaryText, meta].filter(Boolean));
+
+  return card;
+}
+
+// ==========================================
 // RENDER NEWS CARDS
 // ==========================================
 
 function renderNews() {
-  const searchTerm = searchInput.value.toLowerCase();
+  const searchTerm = searchInput.value.trim().toLowerCase();
 
   const filteredNews = newsData.filter((story) => {
     const matchesCategory =
@@ -156,104 +377,24 @@ function renderNews() {
     const matchesSearch =
       story.headline.toLowerCase().includes(searchTerm) ||
       story.category.toLowerCase().includes(searchTerm) ||
-      story.source.toLowerCase().includes(searchTerm);
+      story.source.toLowerCase().includes(searchTerm) ||
+      story.summary.toLowerCase().includes(searchTerm);
 
     return matchesCategory && matchesSearch;
   });
 
   newsGrid.innerHTML = "";
 
-  sectionTitle.textContent =
+  setSectionTitle(
     selectedCategory === "All"
       ? "Today's briefing"
-      : selectedCategory + " briefing";
+      : selectedCategory + " briefing",
+  );
 
   emptyState.hidden = filteredNews.length > 0;
 
   filteredNews.forEach((story, index) => {
-    const isRead = readStories.has(story.id);
-
-    const card = document.createElement("article");
-
-    card.className = `news-card ${isRead ? "is-read" : ""}`;
-
-    // Card top
-    const top = document.createElement("div");
-
-    top.className = "card-top";
-
-    const category = document.createElement("span");
-
-    category.className = "news-category";
-
-    category.textContent = story.category;
-
-    const number = document.createElement("span");
-
-    number.className = "story-number";
-
-    number.textContent = `#${String(index + 1).padStart(2, "0")}`;
-
-    top.append(category, number);
-
-    // Headline
-    const headline = document.createElement("h3");
-
-    headline.textContent = story.headline;
-
-    // Metadata
-    const meta = document.createElement("div");
-
-    meta.className = "news-meta";
-
-    const source = document.createElement("span");
-
-    source.className = "news-source";
-
-    source.textContent = story.source;
-
-    // Actions
-    const actions = document.createElement("div");
-
-    actions.className = "card-actions";
-
-    // Read article link
-    const readLink = document.createElement("a");
-
-    readLink.className = "read-more";
-
-    readLink.textContent = "Read ↗";
-
-    readLink.href = story.link;
-
-    if (story.link === "#") {
-      readLink.addEventListener("click", (event) => {
-        event.preventDefault();
-      });
-    } else {
-      readLink.target = "_blank";
-
-      readLink.rel = "noopener noreferrer";
-    }
-
-    // Mark as read button
-    const markButton = document.createElement("button");
-
-    markButton.className = `mark-read ${isRead ? "done" : ""}`;
-
-    markButton.textContent = isRead ? "✓ Read" : "+ Mark read";
-
-    markButton.addEventListener("click", () => {
-      toggleRead(story.id);
-    });
-
-    actions.append(readLink, markButton);
-
-    meta.append(source, actions);
-
-    card.append(top, headline, meta);
-
-    newsGrid.appendChild(card);
+    newsGrid.appendChild(createCard(story, index));
   });
 
   updateStats();
@@ -285,9 +426,13 @@ document.querySelectorAll(".nav-item").forEach((button) => {
 
     document.querySelectorAll(".nav-item").forEach((item) => {
       item.classList.remove("active");
+
+      item.removeAttribute("aria-current");
     });
 
     button.classList.add("active");
+
+    button.setAttribute("aria-current", "true");
 
     renderNews();
   });
@@ -303,4 +448,4 @@ searchInput.addEventListener("input", renderNews);
 // INITIALIZE WEBSITE
 // ==========================================
 
-document.addEventListener("DOMContentLoaded", loadNews);
+loadNews();

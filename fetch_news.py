@@ -1,4 +1,3 @@
-
 import json
 import re
 import html
@@ -10,6 +9,16 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlencode
 from difflib import SequenceMatcher
+
+import nltk
+import trafilatura
+from googlenewsdecoder import gnewsdecoder
+
+from sumy.parsers.plaintext import PlaintextParser
+from sumy.nlp.tokenizers import Tokenizer
+from sumy.nlp.stemmers import Stemmer
+from sumy.summarizers.lex_rank import LexRankSummarizer
+from sumy.utils import get_stop_words
 
 
 # ==========================================
@@ -26,8 +35,12 @@ OUTPUT_FILE = "news.json"
 GOOGLE_NEWS_BASE = "https://news.google.com/rss/search"
 
 HEADERS = {
-    "User-Agent": "DAILY-BRIEF/1.0"
+    "User-Agent": "DAILY-BRIEF/1.1"
 }
+
+SUMMARY_WORDS = 50
+SUMMARY_LANGUAGE = "english"
+SUMMARY_CANDIDATE_SENTENCES = 6
 
 
 # ==========================================
@@ -299,12 +312,10 @@ def fetch_rss(query):
             )
 
             stories.append({
-
                 "headline": title,
                 "source": source or "Unknown source",
                 "published_at": published_date,
                 "url": link
-
             })
 
         return stories
@@ -320,7 +331,7 @@ def fetch_rss(query):
 # COLLECT CATEGORY STORIES
 # ==========================================
 
-def collect_category(category):
+def collect_category(category, global_seen_urls, global_seen_titles):
 
     print(f"\nFetching: {category['name']}")
 
@@ -345,11 +356,8 @@ def collect_category(category):
 
     # Keep recent stories
     filtered = [
-
         story for story in raw_stories
-
         if cutoff <= story["published_at"] <= now
-
     ]
 
     # Latest first
@@ -360,41 +368,33 @@ def collect_category(category):
 
     selected = []
 
-    seen_titles = []
-    seen_urls = set()
-
     for story in filtered:
 
         headline = story["headline"]
 
-        if story["url"] in seen_urls:
+        # Skip duplicates within this category and across categories
+        if story["url"] in global_seen_urls:
             continue
 
-        if is_duplicate(headline, seen_titles):
+        if is_duplicate(headline, global_seen_titles):
             continue
 
-        seen_urls.add(story["url"])
-        seen_titles.append(headline)
+        global_seen_urls.add(story["url"])
+        global_seen_titles.append(headline)
 
         published_ist = story["published_at"].astimezone(
             TIMEZONE
         )
 
         selected.append({
-
             "id": make_story_id(
                 headline,
                 story["url"]
             ),
-
             "headline": headline,
-
             "source": story["source"],
-
             "published_at": published_ist.isoformat(),
-
             "url": story["url"]
-
         })
 
         if len(selected) >= MIN_STORIES_PER_CATEGORY:
@@ -413,14 +413,190 @@ def collect_category(category):
         )
 
     return {
-
         "id": category["id"],
-
         "name": category["name"],
-
         "stories": selected
-
     }
+
+
+# ==========================================
+# ARTICLE SUMMARIES (sumy, no AI)
+# ==========================================
+
+class SimpleTokenizer:
+
+    """Regex fallback used when NLTK's punkt data can't be downloaded."""
+
+    language = SUMMARY_LANGUAGE
+
+    def to_sentences(self, paragraph):
+
+        parts = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'“‘])", paragraph)
+
+        return tuple(part.strip() for part in parts if part.strip())
+
+    def to_words(self, sentence):
+
+        return tuple(re.findall(r"[A-Za-z0-9]+(?:'[A-Za-z]+)?", sentence))
+
+
+def setup_summarizer():
+
+    nltk.download("punkt", quiet=True)
+    nltk.download("punkt_tab", quiet=True)
+
+    try:
+        tokenizer = Tokenizer(SUMMARY_LANGUAGE)
+        tokenizer.to_sentences("Test one. Test two.")
+        print("Sentence splitter: NLTK punkt")
+
+    except LookupError:
+        tokenizer = SimpleTokenizer()
+        print("Sentence splitter: simple fallback (NLTK data unavailable)")
+
+    summarizer = LexRankSummarizer(Stemmer(SUMMARY_LANGUAGE))
+    summarizer.stop_words = get_stop_words(SUMMARY_LANGUAGE)
+
+    return summarizer, tokenizer
+
+
+def load_previous_summaries():
+
+    try:
+        with open(OUTPUT_FILE, encoding="utf-8") as file:
+            data = json.load(file)
+
+        return {
+            story["id"]: story
+            for category in data.get("categories", [])
+            for story in category.get("stories", [])
+            if story.get("summary")
+        }
+
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def resolve_article_url(url):
+
+    try:
+        result = gnewsdecoder(url, interval=1)
+
+        if result.get("success") or result.get("status"):
+            return result.get("decoded_url") or url
+
+        print(f"    Decode failed: {result.get('message', 'unknown reason')}")
+
+    except Exception as error:
+        print(f"    Decode error: {error}")
+
+    return url
+
+
+def fetch_article_text(url):
+
+    try:
+        downloaded = trafilatura.fetch_url(url)
+
+        if downloaded:
+            return trafilatura.extract(downloaded) or ""
+
+    except Exception as error:
+        print(f"    Extract error: {error}")
+
+    return ""
+
+
+def trim_words(text, count=SUMMARY_WORDS):
+
+    words = text.split()
+
+    if len(words) <= count:
+        return text
+
+    return " ".join(words[:count]).rstrip(",;:") + "…"
+
+
+def summarize(summarizer, tokenizer, text):
+
+    if not text:
+        return ""
+
+    if len(text.split()) < 40:
+        return trim_words(text)
+
+    try:
+        parser = PlaintextParser.from_string(
+            text,
+            tokenizer
+        )
+
+        sentences = [
+            str(sentence)
+            for sentence in summarizer(
+                parser.document,
+                SUMMARY_CANDIDATE_SENTENCES
+            )
+        ]
+
+    except Exception as error:
+        print(f"    Summary error: {error}")
+        return trim_words(text)
+
+    # sumy returns sentences in article order; keep adding until ~50 words
+    chosen = []
+    word_total = 0
+
+    for sentence in sentences:
+
+        length = len(sentence.split())
+
+        if chosen and word_total + length > SUMMARY_WORDS + 10:
+            break
+
+        chosen.append(sentence)
+        word_total += length
+
+        if word_total >= SUMMARY_WORDS:
+            break
+
+    return trim_words(" ".join(chosen))
+
+
+def add_summaries(categories):
+
+    print("\nSummarizing articles...")
+
+    summarizer, tokenizer = setup_summarizer()
+
+    previous = load_previous_summaries()
+
+    done = 0
+
+    for category in categories:
+
+        for story in category["stories"]:
+
+            cached = previous.get(story["id"])
+
+            if cached:
+                story["summary"] = cached["summary"]
+                story["url"] = cached.get("url", story["url"])
+                done += 1
+                continue
+
+            print(f"  {story['headline'][:70]}")
+
+            story["url"] = resolve_article_url(story["url"])
+
+            text = fetch_article_text(story["url"])
+
+            story["summary"] = summarize(summarizer, tokenizer, text)
+
+            if story["summary"]:
+                done += 1
+
+    print(f"Summaries ready: {done}")
 
 
 # ==========================================
@@ -437,11 +613,20 @@ def main():
 
     all_categories = []
 
+    global_seen_urls = set()
+    global_seen_titles = []
+
     for category in CATEGORIES:
 
-        result = collect_category(category)
+        result = collect_category(
+            category,
+            global_seen_urls,
+            global_seen_titles
+        )
 
         all_categories.append(result)
+
+    add_summaries(all_categories)
 
     total_stories = sum(
         len(category["stories"])
@@ -453,19 +638,12 @@ def main():
     )
 
     output = {
-
         "edition_date": generated_at.strftime("%Y-%m-%d"),
-
         "generated_at": generated_at.isoformat(),
-
         "timezone": "Asia/Kolkata",
-
         "total_stories": total_stories,
-
         "target_stories": target_stories,
-
         "categories": all_categories
-
     }
 
     with open(
