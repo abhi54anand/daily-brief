@@ -194,6 +194,30 @@ function updateRecapCountdown() {
     : `Next edition in ${minutes}m`;
 }
 
+// ==========================================
+// FALLBACK THUMBNAILS
+// ==========================================
+
+// images/fallback/<category>-1.svg ... <category>-5.svg
+const FALLBACK_IMAGES_PER_CATEGORY = 5;
+
+// Same story always gets the same image, so it doesn't change on re-render.
+function fallbackImage(story) {
+  const key = String(story.id || story.headline);
+
+  let hash = 0;
+
+  for (const char of key) {
+    hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+  }
+
+  const number = (hash % FALLBACK_IMAGES_PER_CATEGORY) + 1;
+
+  const category = story.categoryId || "national";
+
+  return `images/fallback/${category}-${number}.svg`;
+}
+
 function setSectionTitle(text) {
   sectionTitle.textContent = text;
 
@@ -257,6 +281,8 @@ async function loadNews() {
 
         category: categoryNames[category.id] || category.name,
 
+        categoryId: category.id,
+
         headline: story.headline || "",
 
         source: story.source || "Unknown source",
@@ -266,6 +292,8 @@ async function loadNews() {
         publishedAt: story.published_at || "",
 
         summary: story.summary || "",
+
+        image: story.image || "",
       }));
     });
 
@@ -378,6 +406,8 @@ function createCard(story, index) {
 
   headline.textContent = story.headline;
 
+  headline.title = story.headline;
+
   // Summary (hidden until toggled)
   let summaryText = null;
 
@@ -466,7 +496,38 @@ function createCard(story, index) {
 
   meta.append(source, actions);
 
-  card.append(...[top, headline, summaryText, meta].filter(Boolean));
+  // Thumbnail: article image, or a category fallback if missing/broken
+  const thumb = document.createElement("div");
+
+  thumb.className = "news-thumb";
+
+  const img = document.createElement("img");
+
+  const fallback = fallbackImage(story);
+
+  img.src = story.image || fallback;
+
+  img.alt = "";
+
+  img.loading = "lazy";
+
+  img.decoding = "async";
+
+  img.referrerPolicy = "no-referrer";
+
+  img.addEventListener("error", () => {
+    if (img.src.endsWith(fallback)) {
+      thumb.remove();
+
+      return;
+    }
+
+    img.src = fallback;
+  });
+
+  thumb.appendChild(img);
+
+  card.append(thumb, top, headline, ...[summaryText, meta].filter(Boolean));
 
   return card;
 }

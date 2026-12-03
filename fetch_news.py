@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ET
 
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urljoin
 from difflib import SequenceMatcher
 
 import nltk
@@ -556,18 +556,50 @@ def resolve_article_url(url, attempts=3):
     return url
 
 
-def fetch_article_text(url):
+def clean_image_url(image, page_url):
+
+    if not image:
+        return ""
+
+    image = urljoin(page_url, image.strip())
+
+    # The site is served over https, so http images would be blocked
+    if image.startswith("http://"):
+        image = "https://" + image[len("http://"):]
+
+    if not image.startswith("https://"):
+        return ""
+
+    # Skip site logos and placeholder graphics
+    if re.search(r"logo|placeholder|default[-_]?(image|thumb|og)|favicon", image, re.I):
+        return ""
+
+    return image
+
+
+def fetch_article(url):
 
     try:
         downloaded = trafilatura.fetch_url(url)
 
-        if downloaded:
-            return trafilatura.extract(downloaded) or ""
+        if not downloaded:
+            return "", ""
+
+        text = trafilatura.extract(downloaded) or ""
+
+        metadata = trafilatura.extract_metadata(downloaded)
+
+        image = clean_image_url(
+            metadata.image if metadata else "",
+            url
+        )
+
+        return text, image
 
     except Exception as error:
         print(f"    Extract error: {error}")
 
-    return ""
+    return "", ""
 
 
 def trim_words(text, count=SUMMARY_WORDS):
@@ -642,9 +674,11 @@ def add_summaries(categories):
 
             cached = previous.get(story["id"])
 
-            if cached:
+            # Older editions have no "image" field, so re-fetch those once
+            if cached and "image" in cached:
                 story["summary"] = cached["summary"]
                 story["url"] = cached.get("url", story["url"])
+                story["image"] = cached["image"]
                 done += 1
                 continue
 
@@ -652,9 +686,11 @@ def add_summaries(categories):
 
             story["url"] = resolve_article_url(story["url"])
 
-            text = fetch_article_text(story["url"])
+            text, image = fetch_article(story["url"])
 
             story["summary"] = summarize(summarizer, tokenizer, text)
+
+            story["image"] = image
 
             if story["summary"]:
                 done += 1
