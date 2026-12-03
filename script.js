@@ -26,6 +26,9 @@ const currentDate = document.getElementById("currentDate");
 const editionLabel = document.getElementById("editionLabel");
 const editionSummary = document.getElementById("editionSummary");
 const themeToggle = document.getElementById("themeToggle");
+const recapCountdown = document.getElementById("recapCountdown");
+
+let lastGeneratedAt = null;
 
 // ==========================================
 // CATEGORY MAPPING
@@ -88,6 +91,107 @@ function timeAgo(isoDate) {
   if (hours < 24) return `${hours}h ago`;
 
   return `${Math.floor(hours / 24)}d ago`;
+}
+
+// ==========================================
+// NIGHTLY EDITION STATUS
+// ==========================================
+
+// Must match the cron in .github/workflows/fetch-news.yml (9:45 PM IST).
+const EDITION_UTC_HOUR = 16;
+const EDITION_UTC_MINUTE = 15;
+
+const HOUR = 60 * 60 * 1000;
+const PREPARING_WINDOW = 3 * HOUR; // give up waiting after this
+const LIVE_WINDOW = 3 * HOUR;
+const CHECK_EVERY = 2 * 60 * 1000;
+
+let lastEditionCheck = Date.now(); // initial load happens in loadNews()
+
+function latestEditionSlot(now) {
+  const slot = new Date(now);
+
+  slot.setUTCHours(EDITION_UTC_HOUR, EDITION_UTC_MINUTE, 0, 0);
+
+  if (slot > now) {
+    slot.setUTCDate(slot.getUTCDate() - 1);
+  }
+
+  return slot;
+}
+
+function getEditionStatus(now) {
+  const slot = latestEditionSlot(now);
+
+  const next = new Date(slot);
+
+  next.setUTCDate(next.getUTCDate() + 1);
+
+  if (lastGeneratedAt && lastGeneratedAt >= slot) {
+    return now - lastGeneratedAt < LIVE_WINDOW
+      ? { state: "live" }
+      : { state: "countdown", next };
+  }
+
+  if (now - slot < PREPARING_WINDOW) {
+    return { state: "preparing" };
+  }
+
+  return { state: "countdown", next };
+}
+
+async function checkForNewEdition() {
+  lastEditionCheck = Date.now();
+
+  try {
+    const response = await fetch("./news.json", { cache: "no-cache" });
+
+    if (!response.ok) return;
+
+    const data = await response.json();
+
+    const generated = data.generated_at ? new Date(data.generated_at) : null;
+
+    if (generated && (!lastGeneratedAt || generated > lastGeneratedAt)) {
+      await loadNews();
+    }
+  } catch (error) {
+    console.warn("Edition check failed:", error);
+  }
+}
+
+function updateRecapCountdown() {
+  const now = new Date();
+
+  const status = getEditionStatus(now);
+
+  recapCountdown.classList.toggle("live", status.state === "live");
+
+  recapCountdown.classList.toggle("preparing", status.state === "preparing");
+
+  if (status.state === "live") {
+    recapCountdown.textContent = "● New edition is live";
+
+    return;
+  }
+
+  if (status.state === "preparing") {
+    recapCountdown.textContent = "Tonight's edition is being prepared…";
+
+    if (Date.now() - lastEditionCheck >= CHECK_EVERY) {
+      checkForNewEdition();
+    }
+
+    return;
+  }
+
+  const minutes = Math.ceil((status.next - now) / 60000);
+
+  const hours = Math.floor(minutes / 60);
+
+  recapCountdown.textContent = hours
+    ? `Next edition in ${hours}h ${minutes % 60}m`
+    : `Next edition in ${minutes}m`;
 }
 
 function setSectionTitle(text) {
@@ -175,6 +279,10 @@ async function loadNews() {
     });
 
     if (data.generated_at) {
+      lastGeneratedAt = new Date(data.generated_at);
+
+      updateRecapCountdown();
+
       const updated = new Date(data.generated_at).toLocaleTimeString("en-IN", {
         hour: "numeric",
         minute: "2-digit",
@@ -447,5 +555,9 @@ searchInput.addEventListener("input", renderNews);
 // ==========================================
 // INITIALIZE WEBSITE
 // ==========================================
+
+updateRecapCountdown();
+
+setInterval(updateRecapCountdown, 60000);
 
 loadNews();

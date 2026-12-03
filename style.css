@@ -366,6 +366,87 @@ input {
     margin-top: 5px;
 }
 
+/* 10 PM RECAP BANNER */
+
+.recap-banner {
+    flex: 1;
+    max-width: 520px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    background: var(--mini-bg);
+    border: 1px solid var(--mini-border);
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+}
+
+.recap-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 3px;
+    background: linear-gradient(180deg, var(--blue), var(--purple));
+}
+
+.recap-icon {
+    font-size: 24px;
+    filter: drop-shadow(0 0 8px rgba(167, 139, 250, 0.6));
+}
+
+.recap-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.recap-text strong {
+    display: block;
+    font: 600 15px 'Space Grotesk', sans-serif;
+    letter-spacing: -0.3px;
+}
+
+.recap-text small {
+    display: block;
+    color: var(--text-soft);
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 3px;
+}
+
+.recap-countdown {
+    flex-shrink: 0;
+    color: var(--purple);
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 6px 10px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.recap-countdown:empty {
+    display: none;
+}
+
+.recap-countdown.live {
+    color: var(--green);
+    border-color: var(--done-border);
+}
+
+.recap-countdown.preparing {
+    color: var(--orange);
+    border-color: var(--orange);
+    animation: preparingPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes preparingPulse {
+    50% {
+        opacity: 0.55;
+    }
+}
+
 /* STATS */
 
 .stats-grid {
@@ -708,6 +789,16 @@ input {
     .layout {
         grid-template-columns: 200px minmax(0, 1fr);
     }
+
+    .welcome {
+        flex-wrap: wrap;
+    }
+
+    .recap-banner {
+        order: 3;
+        flex-basis: 100%;
+        max-width: none;
+    }
 }
 
 /* Mobile devices */
@@ -794,6 +885,16 @@ input {
     .welcome-badge {
         width: 100%;
         padding: 12px 14px;
+    }
+
+    .recap-banner {
+        order: 0;
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .recap-countdown {
+        margin-left: 38px;
     }
 
     /* Dashboard statistics */

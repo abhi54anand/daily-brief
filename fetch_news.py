@@ -2,6 +2,7 @@ import json
 import re
 import html
 import hashlib
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -41,6 +42,16 @@ HEADERS = {
 SUMMARY_WORDS = 50
 SUMMARY_LANGUAGE = "english"
 SUMMARY_CANDIDATE_SENTENCES = 6
+
+# Skip stories already shown in the previous day's edition
+SKIP_PREVIOUS_EDITION = True
+
+HEADLINE_STEMMER = Stemmer(SUMMARY_LANGUAGE)
+
+HEADLINE_STOP_WORDS = set(get_stop_words(SUMMARY_LANGUAGE)) | {
+    "india", "indian", "says", "said", "news", "live", "new", "amid",
+    "after", "over", "year", "years", "day", "today", "watch", "key"
+}
 
 
 # ==========================================
@@ -165,22 +176,64 @@ def make_story_id(title, url):
     ).hexdigest()[:12]
 
 
+def headline_keywords(title):
+
+    words = re.findall(r"[a-z0-9]+", title.lower())
+
+    return {
+        HEADLINE_STEMMER(word)
+        for word in words
+        if len(word) > 2
+        and word not in HEADLINE_STOP_WORDS
+        and not re.fullmatch(r"20\d\d", word)
+    }
+
+
+def is_same_story(title, existing):
+
+    # Near-identical wording
+    if SequenceMatcher(None, title.lower(), existing.lower()).ratio() >= 0.85:
+        return True
+
+    # Same event, different wording: compare important words
+    a = headline_keywords(title)
+    b = headline_keywords(existing)
+
+    shared = len(a & b)
+    smaller = max(1, min(len(a), len(b)))
+
+    return (
+        (shared >= 3 and shared / smaller >= 0.5)
+        or (shared >= 2 and shared / smaller >= 0.75)
+    )
+
+
 def is_duplicate(title, existing_titles):
 
-    normalized = title.lower()
+    return any(
+        is_same_story(title, existing)
+        for existing in existing_titles
+    )
 
-    for existing in existing_titles:
 
-        similarity = SequenceMatcher(
-            None,
-            normalized,
-            existing.lower()
-        ).ratio()
+def load_previous_edition_headlines(today):
 
-        if similarity >= 0.85:
-            return True
+    try:
+        with open(OUTPUT_FILE, encoding="utf-8") as file:
+            data = json.load(file)
 
-    return False
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+
+    # Same-day re-runs refresh the edition instead of skipping its stories
+    if data.get("edition_date") == today:
+        return []
+
+    return [
+        story["headline"]
+        for category in data.get("categories", [])
+        for story in category.get("stories", [])
+    ]
 
 
 def extract_publisher(title, source):
@@ -477,18 +530,28 @@ def load_previous_summaries():
         return {}
 
 
-def resolve_article_url(url):
+def resolve_article_url(url, attempts=3):
 
-    try:
-        result = gnewsdecoder(url, interval=1)
+    if "news.google.com" not in url:
+        return url
 
-        if result.get("success") or result.get("status"):
-            return result.get("decoded_url") or url
+    for attempt in range(1, attempts + 1):
 
-        print(f"    Decode failed: {result.get('message', 'unknown reason')}")
+        try:
+            result = gnewsdecoder(url, interval=attempt)
 
-    except Exception as error:
-        print(f"    Decode error: {error}")
+            if result.get("success") or result.get("status"):
+                return result.get("decoded_url") or url
+
+            reason = result.get("message", "unknown reason")
+
+        except Exception as error:
+            reason = error
+
+        if attempt < attempts:
+            time.sleep(attempt * 3)
+
+    print(f"    Decode failed: {reason}")
 
     return url
 
@@ -615,6 +678,16 @@ def main():
 
     global_seen_urls = set()
     global_seen_titles = []
+
+    if SKIP_PREVIOUS_EDITION:
+
+        previous_headlines = load_previous_edition_headlines(
+            generated_at.strftime("%Y-%m-%d")
+        )
+
+        global_seen_titles.extend(previous_headlines)
+
+        print(f"Skipping stories from previous edition: {len(previous_headlines)}")
 
     for category in CATEGORIES:
 
