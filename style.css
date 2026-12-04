@@ -794,13 +794,13 @@ input {
 
 /* EDITORIALS */
 
-.editorial-tabs {
+.language-tabs {
     display: flex;
     gap: 8px;
     margin-bottom: 18px;
 }
 
-.editorial-tabs[hidden] {
+.language-tabs[hidden] {
     display: none;
 }
 
@@ -853,6 +853,207 @@ input {
 .read-btn:hover {
     background: var(--blue);
     color: #fff;
+}
+
+/* DAILY GK SECTIONS */
+
+.section-heading {
+    grid-column: 1 / -1;
+    font: 600 16px 'Space Grotesk', sans-serif;
+    margin: 10px 0 2px;
+}
+
+.section-heading:first-child {
+    margin-top: 0;
+}
+
+.section-credit {
+    grid-column: 1 / -1;
+    color: var(--text-faint);
+    font-size: 11px;
+    margin-top: 6px;
+}
+
+.fact-card {
+    display: flex;
+    gap: 14px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    transition: 0.2s;
+}
+
+.fact-card:hover {
+    border-color: var(--border-hover);
+    transform: translateY(-2px);
+}
+
+.fact-number {
+    flex-shrink: 0;
+    font: 700 22px 'Space Grotesk', sans-serif;
+    background: linear-gradient(135deg, var(--blue), var(--purple));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.fact-card p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.gk-panel {
+    grid-column: 1 / -1;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 22px;
+}
+
+.gk-panel h3 {
+    font: 600 16px 'Space Grotesk', sans-serif;
+    margin-bottom: 14px;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chip {
+    padding: 7px 13px;
+    border-radius: 20px;
+    border: 1px solid var(--mini-border);
+    background: var(--mini-bg);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.timeline {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+}
+
+.timeline li {
+    display: grid;
+    grid-template-columns: 58px minmax(0, 1fr);
+    gap: 14px;
+    align-items: baseline;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.timeline li:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.timeline-year {
+    font: 700 15px 'Space Grotesk', sans-serif;
+    color: var(--blue);
+}
+
+.timeline p {
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--text-soft);
+}
+
+.word-card {
+    grid-column: 1 / -1;
+    max-width: 780px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 34px 38px;
+    position: relative;
+    overflow: hidden;
+}
+
+.word-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 4px;
+    background: linear-gradient(180deg, var(--blue), var(--purple));
+}
+
+.word-title {
+    font: 700 clamp(36px, 5vw, 52px) 'Space Grotesk', sans-serif;
+    letter-spacing: -1.5px;
+}
+
+.word-details {
+    color: var(--purple);
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+.word-meaning {
+    font: 400 20px/1.7 'Source Serif 4', Georgia, serif;
+    margin-top: 20px;
+}
+
+.word-example {
+    margin-top: 18px;
+    padding: 14px 18px;
+    border-left: 3px solid var(--blue);
+    background: var(--card);
+    border-radius: 0 8px 8px 0;
+    color: var(--text-soft);
+    font: italic 400 16px/1.7 'Source Serif 4', Georgia, serif;
+}
+
+.word-card h4 {
+    font: 600 14px 'Space Grotesk', sans-serif;
+    margin-top: 22px;
+}
+
+.word-note {
+    color: var(--text-soft);
+    font-size: 14px;
+    line-height: 1.75;
+    margin-top: 6px;
+}
+
+/* MOVIE REVIEWS */
+
+.review-rating {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--orange);
+}
+
+.review-card h3 {
+    margin: 12px 0 4px;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+}
+
+.review-credits {
+    color: var(--text-faint);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.review-verdict {
+    color: var(--purple);
+    font-size: 12px;
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.55;
+    margin-top: 10px;
+}
+
+.review-summary {
+    color: var(--text-soft);
+    font-size: 13px;
+    line-height: 1.75;
+    margin-top: 10px;
 }
 
 /* POP-UPS */
@@ -1269,6 +1470,19 @@ body:has(dialog[open]) {
     .read-btn {
         padding: 8px 14px;
         font-size: 12px;
+    }
+
+    .word-card {
+        padding: 26px 22px;
+    }
+
+    .gk-panel {
+        padding: 18px 16px;
+    }
+
+    .timeline li {
+        grid-template-columns: 48px minmax(0, 1fr);
+        gap: 10px;
     }
 
     /* Reader becomes full screen on phones */

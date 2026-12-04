@@ -37,10 +37,15 @@ jobs:
         continue-on-error: true
         run: python fetch_editorials.py
 
+      - name: Fetch PIB, daily GK and movie reviews
+        continue-on-error: true
+        run: python fetch_extras.py
+
       - name: Commit updated edition
         run: |
           git add news.json
           if [ -f editorials.json ]; then git add editorials.json; fi
+          if [ -f extras.json ]; then git add extras.json; fi
 
           if git diff --cached --quiet; then
             echo "No changes in this edition"

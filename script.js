@@ -31,7 +31,7 @@ const recapCountdown = document.getElementById("recapCountdown");
 const emptyTitle = document.getElementById("emptyTitle");
 const emptyText = document.getElementById("emptyText");
 
-const editorialTabs = document.getElementById("editorialTabs");
+const languageTabs = document.getElementById("languageTabs");
 const unlockDialog = document.getElementById("unlockDialog");
 const unlockForm = document.getElementById("unlockForm");
 const unlockPassword = document.getElementById("unlockPassword");
@@ -55,7 +55,7 @@ let editorials = [];
 
 let editorialsLoaded = false;
 
-let editorialLanguage = "en";
+let contentLanguage = "en";
 
 // Encrypted texts and the key derived from the password (never the password).
 let editorialLock = null;
@@ -64,6 +64,14 @@ let editorialSeed = null;
 let pendingEditorial = null;
 
 const EDITORIAL_KEY_STORAGE = "dailyBriefEditorialKey";
+
+// ==========================================
+// DAILY GK AND MOVIE REVIEWS DATA (extras.json)
+// ==========================================
+
+let extras = null;
+
+let extrasLoaded = false;
 
 // ==========================================
 // CATEGORY MAPPING
@@ -191,6 +199,8 @@ async function checkForNewEdition() {
       await loadNews();
 
       loadEditorials();
+
+      loadExtras();
     }
   } catch (error) {
     console.warn("Edition check failed:", error);
@@ -412,8 +422,10 @@ function updateStats() {
 // BUILD ONE NEWS CARD
 // ==========================================
 
-function createCard(story, index) {
-  const isRead = readStories.has(story.id);
+// Sections outside the news edition (e.g. PIB) pass { trackReading: false }
+// so they don't count towards today's reading progress.
+function createCard(story, index, { trackReading = true } = {}) {
+  const isRead = trackReading && readStories.has(story.id);
 
   const card = document.createElement("article");
 
@@ -529,7 +541,9 @@ function createCard(story, index) {
     toggleRead(story.id);
   });
 
-  actions.append(...[summaryButton, readLink, markButton].filter(Boolean));
+  actions.append(
+    ...[summaryButton, readLink, trackReading && markButton].filter(Boolean),
+  );
 
   meta.append(source, actions);
 
@@ -574,16 +588,18 @@ function createCard(story, index) {
 // ==========================================
 
 function renderNews() {
-  const isEditorials = selectedCategory === "Editorials";
+  const renderSection = SECTION_VIEWS[selectedCategory];
 
-  editorialTabs.hidden = !isEditorials;
+  languageTabs.hidden = !LANGUAGE_SECTIONS.includes(selectedCategory);
 
-  searchInput.placeholder = isEditorials
-    ? "⌕  Search editorials..."
+  searchInput.placeholder = renderSection
+    ? "⌕  Search this section..."
     : "⌕  Search stories...";
 
-  if (isEditorials) {
-    renderEditorials();
+  if (renderSection) {
+    emptyState.hidden = true;
+
+    renderSection();
 
     return;
   }
@@ -882,24 +898,9 @@ function createEditorialCard(item, index) {
   return card;
 }
 
-function renderEditorials() {
-  const searchTerm = searchInput.value.trim().toLowerCase();
-
-  const items = editorials.filter(
-    (item) =>
-      item.language === editorialLanguage &&
-      (item.title.toLowerCase().includes(searchTerm) ||
-        item.source.toLowerCase().includes(searchTerm)),
-  );
-
-  newsGrid.innerHTML = "";
-
-  setSectionTitle(
-    editorialLanguage === "hi" ? "आज के संपादकीय" : "Today's editorials",
-  );
-
-  editorialTabs.querySelectorAll(".lang-tab").forEach((tab) => {
-    const count = editorials.filter(
+function updateLanguageTabs(items) {
+  languageTabs.querySelectorAll(".lang-tab").forEach((tab) => {
+    const count = items.filter(
       (item) => item.language === tab.dataset.language,
     ).length;
 
@@ -907,6 +908,25 @@ function renderEditorials() {
 
     tab.textContent = count ? `${label} · ${count}` : label;
   });
+}
+
+function renderEditorials() {
+  const searchTerm = searchInput.value.trim().toLowerCase();
+
+  const items = editorials.filter(
+    (item) =>
+      item.language === contentLanguage &&
+      (item.title.toLowerCase().includes(searchTerm) ||
+        item.source.toLowerCase().includes(searchTerm)),
+  );
+
+  newsGrid.innerHTML = "";
+
+  setSectionTitle(
+    contentLanguage === "hi" ? "आज के संपादकीय" : "Today's editorials",
+  );
+
+  updateLanguageTabs(editorials);
 
   if (!editorialsLoaded || !editorials.length) {
     emptyState.hidden = true;
@@ -931,11 +951,11 @@ function renderEditorials() {
   });
 }
 
-editorialTabs.querySelectorAll(".lang-tab").forEach((tab) => {
+languageTabs.querySelectorAll(".lang-tab").forEach((tab) => {
   tab.addEventListener("click", () => {
-    editorialLanguage = tab.dataset.language;
+    contentLanguage = tab.dataset.language;
 
-    editorialTabs.querySelectorAll(".lang-tab").forEach((other) => {
+    languageTabs.querySelectorAll(".lang-tab").forEach((other) => {
       other.classList.toggle("active", other === tab);
 
       other.setAttribute("aria-selected", String(other === tab));
@@ -1058,6 +1078,379 @@ document.querySelectorAll("dialog").forEach((dialog) => {
 });
 
 // ==========================================
+// DAILY GK AND MOVIE REVIEWS
+// ==========================================
+
+async function loadExtras() {
+  try {
+    const response = await fetch("./extras.json", { cache: "no-cache" });
+
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+
+    extras = await response.json();
+  } catch (error) {
+    console.warn("Extras unavailable:", error);
+
+    extras = null;
+  }
+
+  extrasLoaded = true;
+
+  if (SECTION_VIEWS[selectedCategory] && selectedCategory !== "Editorials") {
+    renderNews();
+  }
+}
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+
+  if (className) node.className = className;
+
+  if (text !== undefined) node.textContent = text;
+
+  return node;
+}
+
+function matchesSearch(...texts) {
+  const term = searchInput.value.trim().toLowerCase();
+
+  return (
+    !term || texts.some((text) => (text || "").toLowerCase().includes(term))
+  );
+}
+
+// Returns the section's data, or shows a loading/empty message and returns null.
+function startSection(title, key) {
+  newsGrid.innerHTML = "";
+
+  setSectionTitle(title);
+
+  if (!extrasLoaded) {
+    showGridMessage("Loading...");
+
+    return null;
+  }
+
+  const data = extras && extras[key];
+
+  const isEmpty = !data || (Array.isArray(data) && !data.length);
+
+  if (isEmpty) {
+    showGridMessage("This section will appear with tonight's edition.");
+
+    return null;
+  }
+
+  return data;
+}
+
+function showNoMatches(count) {
+  emptyTitle.textContent = "Nothing found";
+
+  emptyText.textContent = "Try a different search.";
+
+  emptyState.hidden = count > 0;
+}
+
+function sectionHeading(text) {
+  return element("h3", "section-heading", text);
+}
+
+// PIB releases use the same card as news stories.
+function renderPib() {
+  const releases = startSection("PIB releases", "pib");
+
+  if (!releases) return;
+
+  const items = releases.filter((item) =>
+    matchesSearch(item.title, item.ministry, item.summary),
+  );
+
+  items.forEach((item, index) => {
+    const story = {
+      id: `pib-${item.id}`,
+      category: item.ministry,
+      categoryId: "pib",
+      headline: item.title,
+      source: "PIB",
+      link: item.url,
+      publishedAt: item.published_at,
+      summary: item.summary || "",
+      image: item.image,
+    };
+
+    newsGrid.appendChild(createCard(story, index, { trackReading: false }));
+  });
+
+  showNoMatches(items.length);
+}
+
+function renderFacts() {
+  const facts = startSection("Daily facts", "facts");
+
+  if (!facts) return;
+
+  const groups = [
+    ["💡 Did you know?", facts.did_you_know || []],
+    ["🌍 In the world news", facts.in_the_news || []],
+  ];
+
+  let shown = 0;
+
+  groups.forEach(([heading, list]) => {
+    const items = list.filter((text) => matchesSearch(text));
+
+    if (!items.length) return;
+
+    newsGrid.appendChild(sectionHeading(heading));
+
+    items.forEach((text, index) => {
+      const card = element("article", "fact-card");
+
+      card.append(
+        element("span", "fact-number", String(index + 1).padStart(2, "0")),
+        element("p", "", text),
+      );
+
+      newsGrid.appendChild(card);
+    });
+
+    shown += items.length;
+  });
+
+  if (shown) {
+    newsGrid.appendChild(
+      element("p", "section-credit", `Source: ${facts.source}`),
+    );
+  }
+
+  showNoMatches(shown);
+}
+
+function renderOnThisDay() {
+  const day = startSection("On this day", "on_this_day");
+
+  if (!day) return;
+
+  setSectionTitle(`On this day · ${day.date}`);
+
+  let shown = 0;
+
+  const observances = (day.observances || []).filter((text) =>
+    matchesSearch(text),
+  );
+
+  if (observances.length) {
+    const panel = element("section", "gk-panel");
+
+    panel.appendChild(element("h3", "", "🎉 Observed today"));
+
+    const chips = element("div", "chips");
+
+    observances.forEach((text) =>
+      chips.appendChild(element("span", "chip", text)),
+    );
+
+    panel.appendChild(chips);
+
+    newsGrid.appendChild(panel);
+
+    shown += observances.length;
+  }
+
+  const timeline = (heading, entries) => {
+    const items = (entries || []).filter((item) =>
+      matchesSearch(item.text, String(item.year)),
+    );
+
+    if (!items.length) return;
+
+    const panel = element("section", "gk-panel");
+
+    panel.appendChild(element("h3", "", heading));
+
+    const list = element("ol", "timeline");
+
+    items.forEach((item) => {
+      const row = element("li");
+
+      row.append(
+        element("span", "timeline-year", item.year),
+        element("p", "", item.text),
+      );
+
+      list.appendChild(row);
+    });
+
+    panel.appendChild(list);
+
+    newsGrid.appendChild(panel);
+
+    shown += items.length;
+  };
+
+  timeline("📜 Events in history", day.events);
+
+  timeline("🎂 Born on this day", day.born);
+
+  timeline("🕯 Remembered today", day.died);
+
+  if (shown) {
+    newsGrid.appendChild(
+      element("p", "section-credit", `Source: ${day.source}`),
+    );
+  }
+
+  showNoMatches(shown);
+}
+
+function renderWord() {
+  const word = startSection("Word of the day", "word");
+
+  if (!word) return;
+
+  const card = element("article", "word-card");
+
+  card.appendChild(element("h3", "word-title", word.word));
+
+  const details = [
+    word.pronunciation && `\\${word.pronunciation}\\`,
+    word.part_of_speech,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+
+  if (details) card.appendChild(element("p", "word-details", details));
+
+  card.appendChild(element("p", "word-meaning", word.meaning));
+
+  if (word.example) {
+    card.appendChild(
+      element("blockquote", "word-example", `“${word.example}”`),
+    );
+  }
+
+  if (word.note) {
+    card.appendChild(element("h4", "", "Did you know?"));
+
+    card.appendChild(element("p", "word-note", word.note));
+  }
+
+  card.appendChild(element("p", "section-credit", `Source: ${word.source}`));
+
+  newsGrid.appendChild(card);
+}
+
+function createReviewCard(review, index) {
+  const card = element("article", "news-card review-card");
+
+  const thumb = element("div", "news-thumb");
+
+  const img = document.createElement("img");
+
+  const fallback = fallbackImage({ id: review.id, categoryId: "movies" });
+
+  img.src = review.image || fallback;
+
+  img.alt = "";
+
+  img.loading = "lazy";
+
+  img.referrerPolicy = "no-referrer";
+
+  img.addEventListener("error", () => {
+    if (img.src.endsWith(fallback)) {
+      thumb.remove();
+
+      return;
+    }
+
+    img.src = fallback;
+  });
+
+  thumb.appendChild(img);
+
+  const top = element("div", "card-top");
+
+  top.append(
+    element(
+      "span",
+      "review-rating",
+      review.rating ? `★ ${review.rating} / 5` : "Review",
+    ),
+    element("span", "story-number", `#${String(index + 1).padStart(2, "0")}`),
+  );
+
+  const title = element("h3", "", review.movie);
+
+  title.title = review.movie;
+
+  const credits = [review.cast, review.director && `Dir. ${review.director}`]
+    .filter(Boolean)
+    .join(" · ");
+
+  const meta = element("div", "news-meta");
+
+  const ago = timeAgo(review.published_at);
+
+  meta.appendChild(
+    element(
+      "span",
+      "news-source",
+      ago ? `${review.source} · ${ago}` : review.source,
+    ),
+  );
+
+  card.append(
+    thumb,
+    top,
+    title,
+    ...(credits ? [element("p", "review-credits", credits)] : []),
+    element("p", "review-verdict", review.verdict),
+    element("p", "review-summary", review.summary),
+    meta,
+  );
+
+  return card;
+}
+
+function renderReviews() {
+  const reviews = startSection(
+    contentLanguage === "hi" ? "Hindi movie reviews" : "English movie reviews",
+    "reviews",
+  );
+
+  updateLanguageTabs((extras && extras.reviews) || []);
+
+  if (!reviews) return;
+
+  const items = reviews.filter(
+    (review) =>
+      review.language === contentLanguage &&
+      matchesSearch(review.movie, review.cast, review.director, review.verdict),
+  );
+
+  items.forEach((review, index) => {
+    newsGrid.appendChild(createReviewCard(review, index));
+  });
+
+  showNoMatches(items.length);
+}
+
+const SECTION_VIEWS = {
+  PIB: renderPib,
+  Facts: renderFacts,
+  OnThisDay: renderOnThisDay,
+  Word: renderWord,
+  Editorials: renderEditorials,
+  Reviews: renderReviews,
+};
+
+const LANGUAGE_SECTIONS = ["Editorials", "Reviews"];
+
+// ==========================================
 // SEARCH
 // ==========================================
 
@@ -1074,3 +1467,5 @@ setInterval(updateRecapCountdown, 60000);
 loadNews();
 
 loadEditorials();
+
+loadExtras();
