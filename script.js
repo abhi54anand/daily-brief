@@ -28,7 +28,42 @@ const editionSummary = document.getElementById("editionSummary");
 const themeToggle = document.getElementById("themeToggle");
 const recapCountdown = document.getElementById("recapCountdown");
 
+const emptyTitle = document.getElementById("emptyTitle");
+const emptyText = document.getElementById("emptyText");
+
+const editorialTabs = document.getElementById("editorialTabs");
+const unlockDialog = document.getElementById("unlockDialog");
+const unlockForm = document.getElementById("unlockForm");
+const unlockPassword = document.getElementById("unlockPassword");
+const unlockRemember = document.getElementById("unlockRemember");
+const unlockError = document.getElementById("unlockError");
+const unlockButton = document.getElementById("unlockButton");
+const readerDialog = document.getElementById("readerDialog");
+const readerBody = document.getElementById("readerBody");
+const readerMeta = document.getElementById("readerMeta");
+const readerTitle = document.getElementById("readerTitle");
+const readerText = document.getElementById("readerText");
+const readerCredit = document.getElementById("readerCredit");
+
 let lastGeneratedAt = null;
+
+// ==========================================
+// EDITORIALS DATA
+// ==========================================
+
+let editorials = [];
+
+let editorialsLoaded = false;
+
+let editorialLanguage = "en";
+
+// Encrypted texts and the key derived from the password (never the password).
+let editorialLock = null;
+let editorialTexts = null;
+let editorialSeed = null;
+let pendingEditorial = null;
+
+const EDITORIAL_KEY_STORAGE = "dailyBriefEditorialKey";
 
 // ==========================================
 // CATEGORY MAPPING
@@ -154,6 +189,8 @@ async function checkForNewEdition() {
 
     if (generated && (!lastGeneratedAt || generated > lastGeneratedAt)) {
       await loadNews();
+
+      loadEditorials();
     }
   } catch (error) {
     console.warn("Edition check failed:", error);
@@ -537,6 +574,24 @@ function createCard(story, index) {
 // ==========================================
 
 function renderNews() {
+  const isEditorials = selectedCategory === "Editorials";
+
+  editorialTabs.hidden = !isEditorials;
+
+  searchInput.placeholder = isEditorials
+    ? "⌕  Search editorials..."
+    : "⌕  Search stories...";
+
+  if (isEditorials) {
+    renderEditorials();
+
+    return;
+  }
+
+  emptyTitle.textContent = "No stories found";
+
+  emptyText.textContent = "Try a different search or category.";
+
   const searchTerm = searchInput.value.trim().toLowerCase();
 
   const filteredNews = newsData.filter((story) => {
@@ -608,6 +663,401 @@ document.querySelectorAll(".nav-item").forEach((button) => {
 });
 
 // ==========================================
+// EDITORIALS: UNLOCKING
+// ==========================================
+
+// editorials.json is locked with a key pair derived from the password
+// (PBKDF2 -> X25519). Only the public half is in the repo; the browser
+// rebuilds the private half from the password typed here.
+
+// DER header that wraps a raw 32-byte X25519 private key as PKCS#8.
+const X25519_PKCS8_PREFIX = [
+  0x30, 0x2e, 0x02, 0x01, 0x00, 0x30, 0x05, 0x06, 0x03, 0x2b, 0x65, 0x6e, 0x04,
+  0x22, 0x04, 0x20,
+];
+
+const textEncoder = new TextEncoder();
+
+function fromBase64(text) {
+  return Uint8Array.from(atob(text), (char) => char.charCodeAt(0));
+}
+
+function toBase64(bytes) {
+  return btoa(String.fromCharCode(...bytes));
+}
+
+async function deriveSeed(password, lock) {
+  const passwordKey = await crypto.subtle.importKey(
+    "raw",
+    textEncoder.encode(password),
+    "PBKDF2",
+    false,
+    ["deriveBits"],
+  );
+
+  const bits = await crypto.subtle.deriveBits(
+    {
+      name: "PBKDF2",
+      hash: "SHA-256",
+      salt: textEncoder.encode(lock.kdf_salt),
+      iterations: lock.kdf_iterations,
+    },
+    passwordKey,
+    256,
+  );
+
+  return new Uint8Array(bits);
+}
+
+async function decryptEditorials(seed, lock) {
+  const privateKey = await crypto.subtle.importKey(
+    "pkcs8",
+    new Uint8Array([...X25519_PKCS8_PREFIX, ...seed]),
+    { name: "X25519" },
+    false,
+    ["deriveBits"],
+  );
+
+  const publicKey = await crypto.subtle.importKey(
+    "raw",
+    fromBase64(lock.ephemeral_public_key),
+    { name: "X25519" },
+    false,
+    [],
+  );
+
+  const shared = await crypto.subtle.deriveBits(
+    { name: "X25519", public: publicKey },
+    privateKey,
+    256,
+  );
+
+  const sharedKey = await crypto.subtle.importKey(
+    "raw",
+    shared,
+    "HKDF",
+    false,
+    ["deriveKey"],
+  );
+
+  const aesKey = await crypto.subtle.deriveKey(
+    {
+      name: "HKDF",
+      hash: "SHA-256",
+      salt: textEncoder.encode(lock.kdf_salt),
+      info: textEncoder.encode(lock.hkdf_info),
+    },
+    sharedKey,
+    { name: "AES-GCM", length: 256 },
+    false,
+    ["decrypt"],
+  );
+
+  const plain = await crypto.subtle.decrypt(
+    { name: "AES-GCM", iv: fromBase64(lock.iv) },
+    aesKey,
+    fromBase64(lock.ciphertext),
+  );
+
+  return JSON.parse(new TextDecoder().decode(plain));
+}
+
+function savedSeed() {
+  const saved = localStorage.getItem(EDITORIAL_KEY_STORAGE);
+
+  return saved ? fromBase64(saved) : null;
+}
+
+// ==========================================
+// EDITORIALS: LOADING
+// ==========================================
+
+async function loadEditorials() {
+  try {
+    const response = await fetch("./editorials.json", { cache: "no-cache" });
+
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+
+    const data = await response.json();
+
+    editorials = data.items || [];
+
+    editorialLock = data.locked || null;
+
+    editorialTexts = null;
+
+    // Re-open with the remembered key, so the password is asked only once.
+    const seed = editorialSeed || savedSeed();
+
+    if (seed && editorialLock) {
+      try {
+        editorialTexts = await decryptEditorials(seed, editorialLock);
+
+        editorialSeed = seed;
+      } catch {
+        localStorage.removeItem(EDITORIAL_KEY_STORAGE);
+
+        editorialSeed = null;
+      }
+    }
+  } catch (error) {
+    console.warn("Editorials unavailable:", error);
+
+    editorials = [];
+  }
+
+  editorialsLoaded = true;
+
+  if (selectedCategory === "Editorials") {
+    renderNews();
+  }
+}
+
+// ==========================================
+// EDITORIALS: CARDS
+// ==========================================
+
+function createEditorialCard(item, index) {
+  const card = document.createElement("article");
+
+  card.className = "news-card editorial-card";
+
+  card.lang = item.language;
+
+  const top = document.createElement("div");
+
+  top.className = "card-top";
+
+  const source = document.createElement("span");
+
+  source.className = "news-category";
+
+  source.textContent = item.source;
+
+  const number = document.createElement("span");
+
+  number.className = "story-number";
+
+  number.textContent = `#${String(index + 1).padStart(2, "0")}`;
+
+  top.append(source, number);
+
+  const title = document.createElement("h3");
+
+  title.textContent = item.title;
+
+  title.title = item.title;
+
+  const meta = document.createElement("div");
+
+  meta.className = "news-meta";
+
+  const info = document.createElement("span");
+
+  info.className = "news-source";
+
+  const ago = timeAgo(item.published_at);
+
+  const minutes =
+    item.language === "hi"
+      ? `${item.read_minutes} मिनट पढ़ें`
+      : `${item.read_minutes} min read`;
+
+  info.textContent = ago ? `${minutes} · ${ago}` : minutes;
+
+  const readButton = document.createElement("button");
+
+  readButton.className = "read-btn";
+
+  readButton.textContent = editorialTexts ? "Read →" : "🔒 Read";
+
+  readButton.addEventListener("click", () => openEditorial(item));
+
+  meta.append(info, readButton);
+
+  card.append(top, title, meta);
+
+  return card;
+}
+
+function renderEditorials() {
+  const searchTerm = searchInput.value.trim().toLowerCase();
+
+  const items = editorials.filter(
+    (item) =>
+      item.language === editorialLanguage &&
+      (item.title.toLowerCase().includes(searchTerm) ||
+        item.source.toLowerCase().includes(searchTerm)),
+  );
+
+  newsGrid.innerHTML = "";
+
+  setSectionTitle(
+    editorialLanguage === "hi" ? "आज के संपादकीय" : "Today's editorials",
+  );
+
+  editorialTabs.querySelectorAll(".lang-tab").forEach((tab) => {
+    const count = editorials.filter(
+      (item) => item.language === tab.dataset.language,
+    ).length;
+
+    const label = tab.dataset.language === "hi" ? "हिंदी" : "English";
+
+    tab.textContent = count ? `${label} · ${count}` : label;
+  });
+
+  if (!editorialsLoaded || !editorials.length) {
+    emptyState.hidden = true;
+
+    showGridMessage(
+      editorialsLoaded
+        ? "Editorials will appear with tonight's edition."
+        : "Loading editorials...",
+    );
+
+    return;
+  }
+
+  emptyTitle.textContent = "No editorials found";
+
+  emptyText.textContent = "Try a different search or language.";
+
+  emptyState.hidden = items.length > 0;
+
+  items.forEach((item, index) => {
+    newsGrid.appendChild(createEditorialCard(item, index));
+  });
+}
+
+editorialTabs.querySelectorAll(".lang-tab").forEach((tab) => {
+  tab.addEventListener("click", () => {
+    editorialLanguage = tab.dataset.language;
+
+    editorialTabs.querySelectorAll(".lang-tab").forEach((other) => {
+      other.classList.toggle("active", other === tab);
+
+      other.setAttribute("aria-selected", String(other === tab));
+    });
+
+    renderNews();
+  });
+});
+
+// ==========================================
+// EDITORIALS: UNLOCK AND READER POP-UPS
+// ==========================================
+
+function openEditorial(item) {
+  if (editorialTexts) {
+    showReader(item);
+
+    return;
+  }
+
+  pendingEditorial = item;
+
+  unlockError.textContent = "";
+
+  unlockDialog.showModal();
+
+  unlockPassword.focus();
+}
+
+function showReader(item) {
+  const paragraphs = editorialTexts[item.id] || [];
+
+  readerDialog.lang = item.language;
+
+  readerMeta.textContent =
+    item.language === "hi"
+      ? `${item.source} · ${item.read_minutes} मिनट`
+      : `${item.source} · ${item.read_minutes} min read`;
+
+  readerTitle.textContent = item.title;
+
+  readerText.replaceChildren(
+    ...paragraphs.map((text) => {
+      const paragraph = document.createElement("p");
+
+      paragraph.textContent = text;
+
+      return paragraph;
+    }),
+  );
+
+  readerCredit.textContent =
+    item.language === "hi" ? `स्रोत: ${item.source}` : `Source: ${item.source}`;
+
+  readerDialog.showModal();
+
+  readerBody.scrollTop = 0;
+}
+
+unlockForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+
+  unlockError.textContent = "";
+
+  unlockButton.disabled = true;
+
+  unlockButton.textContent = "Unlocking…";
+
+  try {
+    const seed = await deriveSeed(unlockPassword.value, editorialLock);
+
+    editorialTexts = await decryptEditorials(seed, editorialLock);
+
+    editorialSeed = seed;
+
+    if (unlockRemember.checked) {
+      localStorage.setItem(EDITORIAL_KEY_STORAGE, toBase64(seed));
+    }
+
+    unlockPassword.value = "";
+
+    const item = pendingEditorial;
+
+    unlockDialog.close();
+
+    renderNews();
+
+    if (item) {
+      showReader(item);
+    }
+  } catch (error) {
+    unlockError.textContent =
+      error.name === "NotSupportedError"
+        ? "This browser can't unlock editorials. Please update it."
+        : "Wrong password. Try again.";
+
+    unlockPassword.select();
+  } finally {
+    unlockButton.disabled = false;
+
+    unlockButton.textContent = "Unlock";
+  }
+});
+
+unlockDialog.addEventListener("close", () => {
+  pendingEditorial = null;
+});
+
+// Close with ✕, Esc (built into <dialog>) or a click on the backdrop.
+document.querySelectorAll("dialog").forEach((dialog) => {
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) {
+      dialog.close();
+    }
+  });
+
+  dialog.querySelectorAll("[data-close]").forEach((button) => {
+    button.addEventListener("click", () => dialog.close());
+  });
+});
+
+// ==========================================
 // SEARCH
 // ==========================================
 
@@ -622,3 +1072,5 @@ updateRecapCountdown();
 setInterval(updateRecapCountdown, 60000);
 
 loadNews();
+
+loadEditorials();

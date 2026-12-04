@@ -15,10 +15,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Noto+Serif+Devanagari:wght@400;600&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 
 <body>
@@ -36,7 +38,7 @@
 
             <div class="top-right">
                 <button id="themeToggle" class="theme-toggle" aria-label="Toggle light/dark theme">☀</button>
-                <div class="avatar">DB</div>
+                <a href="#" class="brand-mark" aria-label="Daily Brief home">D<span>B</span></a>
             </div>
         </header>
 
@@ -63,6 +65,11 @@
                     Environment</button>
                 <button class="nav-item" data-category="Society"><span aria-hidden="true">🎭</span> Society &
                     Culture</button>
+
+                <div class="side-label category-label">READ DEEPER</div>
+
+                <button class="nav-item" data-category="Editorials"><span aria-hidden="true">✍</span>
+                    Editorials</button>
 
                 <div class="sidebar-bottom">
                     <div class="mini-card">
@@ -137,6 +144,12 @@
                         aria-label="Search stories">
                 </section>
 
+                <div class="editorial-tabs" id="editorialTabs" role="tablist" hidden>
+                    <button class="lang-tab active" data-language="en" role="tab" aria-selected="true">English</button>
+                    <button class="lang-tab" data-language="hi" role="tab" aria-selected="false"
+                        lang="hi">हिंदी</button>
+                </div>
+
                 <section class="news-grid" id="newsGrid"></section>
 
                 <div class="empty-state" id="emptyState" hidden>
@@ -153,6 +166,35 @@
             </main>
         </div>
     </div>
+
+    <dialog class="modal unlock-modal" id="unlockDialog" aria-labelledby="unlockTitle">
+        <form class="unlock-form" id="unlockForm">
+            <button type="button" class="modal-close" data-close aria-label="Close">✕</button>
+            <div class="unlock-icon" aria-hidden="true">🔒</div>
+            <h2 id="unlockTitle">Editorials are locked</h2>
+            <p>Enter the password to read today's editorials.</p>
+            <input type="password" id="unlockPassword" placeholder="Password" autocomplete="current-password" required>
+            <label class="unlock-remember">
+                <input type="checkbox" id="unlockRemember" checked> Remember on this device
+            </label>
+            <p class="unlock-error" id="unlockError" role="alert"></p>
+            <button type="submit" class="unlock-btn" id="unlockButton">Unlock</button>
+        </form>
+    </dialog>
+
+    <dialog class="modal reader-modal" id="readerDialog" aria-labelledby="readerTitle">
+        <article class="reader">
+            <header class="reader-head">
+                <span class="reader-meta" id="readerMeta"></span>
+                <button type="button" class="modal-close" data-close aria-label="Close">✕</button>
+            </header>
+            <div class="reader-body" id="readerBody">
+                <h1 id="readerTitle"></h1>
+                <div class="reader-text" id="readerText"></div>
+                <p class="reader-credit" id="readerCredit"></p>
+            </div>
+        </article>
+    </dialog>
 
     <script src="script.js" defer></script>
 </body>

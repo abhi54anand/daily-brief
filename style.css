@@ -176,16 +176,16 @@ input {
     border-color: var(--blue);
 }
 
-.avatar {
-    height: 34px;
-    width: 34px;
-    border-radius: 10px;
-    display: grid;
-    place-items: center;
-    background: linear-gradient(135deg, #438dff, #9668ed);
-    color: #ffffff;
-    font-size: 11px;
-    font-weight: 800;
+.brand-mark {
+    color: var(--text);
+    text-decoration: none;
+    font: 700 23px 'Space Grotesk', sans-serif;
+    letter-spacing: -1.3px;
+    line-height: 1;
+}
+
+.brand-mark span {
+    color: var(--blue);
 }
 
 /* MAIN LAYOUT */
@@ -792,6 +792,269 @@ input {
     color: var(--blue);
 }
 
+/* EDITORIALS */
+
+.editorial-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.editorial-tabs[hidden] {
+    display: none;
+}
+
+.lang-tab {
+    border: 1px solid var(--border);
+    background: var(--panel);
+    color: var(--text-soft);
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.lang-tab:hover {
+    color: var(--text);
+    border-color: var(--border-hover);
+}
+
+.lang-tab.active {
+    color: var(--text);
+    border-color: var(--blue);
+    background: var(--active-bg);
+}
+
+.editorial-card {
+    min-height: 200px;
+}
+
+.editorial-card:lang(hi) h3 {
+    font-family: 'Noto Serif Devanagari', serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.read-btn {
+    border: 1px solid var(--blue);
+    background: transparent;
+    color: var(--blue);
+    border-radius: 5px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.read-btn:hover {
+    background: var(--blue);
+    color: #fff;
+}
+
+/* POP-UPS */
+
+body:has(dialog[open]) {
+    overflow: hidden;
+}
+
+.modal {
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--panel);
+    color: var(--text);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.45);
+}
+
+.modal::backdrop {
+    background: rgba(5, 8, 16, 0.7);
+    backdrop-filter: blur(4px);
+}
+
+.modal[open] {
+    animation: modalIn 0.2s ease;
+}
+
+@keyframes modalIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+}
+
+.modal-close {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text-soft);
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.modal-close:hover {
+    color: var(--text);
+    border-color: var(--blue);
+}
+
+/* Password pop-up */
+
+.unlock-modal {
+    width: min(400px, calc(100% - 30px));
+}
+
+.unlock-form {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 34px 28px 28px;
+    text-align: center;
+}
+
+.unlock-form .modal-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+}
+
+.unlock-icon {
+    font-size: 32px;
+}
+
+.unlock-form h2 {
+    font: 700 21px 'Space Grotesk', sans-serif;
+    letter-spacing: -0.5px;
+}
+
+.unlock-form p {
+    color: var(--text-soft);
+    font-size: 13px;
+}
+
+#unlockPassword {
+    width: 100%;
+    margin-top: 6px;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+    outline: none;
+}
+
+#unlockPassword:focus {
+    border-color: var(--blue);
+}
+
+.unlock-remember {
+    align-self: flex-start;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-soft);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.unlock-form .unlock-error {
+    color: #f87171;
+    font-size: 12px;
+    min-height: 15px;
+}
+
+.unlock-btn {
+    width: 100%;
+    padding: 13px;
+    border: 0;
+    border-radius: 9px;
+    background: linear-gradient(90deg, var(--blue), var(--purple));
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.unlock-btn:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+/* Reader pop-up */
+
+.reader-modal {
+    width: min(780px, calc(100% - 40px));
+    max-height: calc(100vh - 60px);
+}
+
+.reader {
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100vh - 60px);
+}
+
+.reader-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 18px 14px 28px;
+    border-bottom: 1px solid var(--border);
+}
+
+.reader-meta {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.reader-body {
+    overflow-y: auto;
+    padding: 30px 48px 40px;
+}
+
+.reader-body h1 {
+    font: 700 clamp(25px, 3.2vw, 32px)/1.3 'Space Grotesk', sans-serif;
+    letter-spacing: -0.6px;
+    margin-bottom: 24px;
+}
+
+.reader-text p {
+    font: 400 19px/1.85 'Source Serif 4', Georgia, serif;
+    color: var(--text);
+    margin-bottom: 20px;
+}
+
+.reader-modal:lang(hi) h1,
+.reader-modal:lang(hi) .reader-text p {
+    font-family: 'Noto Serif Devanagari', serif;
+}
+
+.reader-modal:lang(hi) .reader-text p {
+    font-size: 19px;
+    line-height: 2;
+}
+
+.reader-credit {
+    margin-top: 30px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-faint);
+    font-size: 12px;
+}
+
 /* RESPONSIVE */
 
 /* Large screens */
@@ -1001,6 +1264,39 @@ input {
 
     .read-more {
         font-size: 12px;
+    }
+
+    .read-btn {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+
+    /* Reader becomes full screen on phones */
+    .reader-modal {
+        width: 100%;
+        max-width: none;
+        height: 100%;
+        max-height: none;
+        border-radius: 0;
+        border: 0;
+    }
+
+    .reader {
+        height: 100%;
+        max-height: none;
+    }
+
+    .reader-head {
+        padding: 12px 14px 12px 18px;
+    }
+
+    .reader-body {
+        padding: 22px 20px 36px;
+    }
+
+    .reader-text p {
+        font-size: 18px;
+        line-height: 1.8;
     }
 
     /* Footer */
