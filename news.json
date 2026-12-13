@@ -1,6 +1,6 @@
 {
-    "edition_date": "2026-12-12",
-    "generated_at": "2026-12-12T13:43:46.076360+05:30",
+    "edition_date": "2026-12-13",
+    "generated_at": "2026-12-13T11:56:19.640574+05:30",
     "timezone": "Asia/Kolkata",
     "total_stories": 80,
     "target_stories": 80,
@@ -10,94 +10,94 @@
             "name": "National",
             "stories": [
                 {
-                    "id": "790cd7cf3e4b",
-                    "headline": "Delhi High Court Closes PIL For Central Marriage Registration Database, Says Framing Policy Is Government’s Domain",
-                    "source": "LawChakra",
-                    "published_at": "2026-12-12T13:23:33+05:30",
-                    "url": "https://lawchakra.in/high-court/delhi-high-court/marriage-registration-database/",
-                    "summary": "Delhi High Court Closes PIL For Central Marriage Registration Database, Says Framing Policy Is Government’s Domain Saying it cannot tell the government which policy to frame, the Delhi High Court has closed a PIL for a central marriage registration database and left the question open for the authorities to consider.",
-                    "image": "https://i0.wp.com/lawchakra.in/wp-content/uploads/2026/09/Delhi_HC-3.webp"
-                },
-                {
-                    "id": "2d206c47b54d",
-                    "headline": "MK Stalin stresses TN's Lok Sabha tally must not fall below 39; Udhayanidhi calls CM Vijay a \"fake Periyarist\"",
-                    "source": "ANI News",
-                    "published_at": "2026-12-12T13:11:00+05:30",
-                    "url": "https://www.aninews.in/news/national/politics/mk-stalin-stresses-tns-lok-sabha-tally-must-not-fall-below-39-udhayanidhi-calls-cm-vijay-a-fake-periyarist20261212131139/",
-                    "summary": "",
-                    "image": ""
-                },
-                {
-                    "id": "631cc16841ea",
-                    "headline": "Nagaland Assembly refers RIIN Bill to select committee after Centre calls for more consultation",
-                    "source": "India News Network",
-                    "published_at": "2026-12-12T13:05:24+05:30",
-                    "url": "https://www.indianewsnetwork.com/en/nagaland-assembly-refers-riin-bill-select-committee-after-centre-calls-more-consultation-20261212",
-                    "summary": "Nagaland Assembly refers RIIN Bill to select committee after Centre calls for more consultation The Nagaland Legislative Assembly has referred the proposed Register of Indigenous Inhabitants of Nagaland (RIIN) Bill, 2026, to a select committee after the Centre recommended further consultation before the legislation is passed.",
-                    "image": "https://cdn.optcms.com/www.indianewsnetwork.com/assets/2026/202612/20261212-img-20261212-27f7b1462f3e4a61-300.webp"
-                },
-                {
-                    "id": "bad4cd603c4b",
-                    "headline": "\"Sunte ho na Vinod, kaam bolta hai\": Kiren Rijiju takes jibe at Rahul Gandhi over Mathura rally remarks",
+                    "id": "5e06c6758df2",
+                    "headline": "\"Compromised with BJP to protect itself from legal cases\": Tamil Nadu Minister Nirmal Kumar slams DMK leader Moorthy amid Delimitation voting row",
                     "source": "India's News.Net",
-                    "published_at": "2026-12-12T12:56:29+05:30",
-                    "url": "https://www.indiasnews.net/news/279499019/sunte-ho-na-vinod-kaam-bolta-hai-kiren-rijiju-takes-jibe-at-rahul-gandhi-over-mathura-rally-remarks",
-                    "summary": "Gandhi claimed that 'foreign forces' and 'billionaires' put Prime Minister Narendra Modi in office, daring the BJP to file a defamation case against him over the allegation so he could argue the issue in court.",
-                    "image": "https://chitra-api.kreatio.com/api/v1/wps/92a6ea9/5705f9dc-f171-40e2-971f-b55b058b17b7/0/ANI-20261212042114-600x315.jpg"
+                    "published_at": "2026-12-13T11:46:08+05:30",
+                    "url": "https://www.indiasnews.net/news/279500797/compromised-with-bjp-to-protect-itself-from-legal-cases-tamil-nadu-minister-nirmal-kumar-slams-dmk-leader-moorthy-amid-delimitation-voting-row",
+                    "summary": "Pudukkottai (Tamil Nadu) [India], December 13 (ANI): Tamil Nadu Law Minister CTR Nirmal Kumar on Saturday seized upon alleged remarks by former Tamil Nadu Minister and senior DMK leader P Moorthy to accuse the opposition party of boasting political backing from the central government after voting in favour of delimitation…",
+                    "image": "https://chitra-api.kreatio.com/api/v1/wps/6efa6ae/447c0763-bfb7-43fe-a818-6aea7a3e07ee/0/ANI-20261213025016-600x315.jpg"
                 },
                 {
-                    "id": "f3ba3f8a85c4",
-                    "headline": "Protecting India’s Steel Frame: Ashok Khemka’s Landmark Legal Victory",
-                    "source": "Inventiva",
-                    "published_at": "2026-12-12T12:00:44+05:30",
-                    "url": "https://www.inventiva.co.in/stories/protecting-indias-steel-frame-ashok-khemkas-landmark-legal-victory/",
-                    "summary": "Protecting India’s Steel Frame: Ashok Khemka’s Landmark Legal Victory For an Indian Administrative Service officer who spent more than three decades in government service, faced 57 transfers and became nationally known for cancelling the mutation of a controversial land transaction involving Robert Vadra and DLF, Ashok Khemka’s latest legal victory…",
-                    "image": "https://www.inventiva.co.in/wp-content/uploads/2026/12/inventiva1-1.png"
+                    "id": "cebab7620433",
+                    "headline": "CII recommends 4% fiscal deficit, Rs 12.7 lakh crore capex for Budget 2027-28",
+                    "source": "India's News.Net",
+                    "published_at": "2026-12-13T11:46:00+05:30",
+                    "url": "https://www.indiasnews.net/news/279500816/cii-recommends-4-fiscal-deficit-rs-127-lakh-crore-capex-for-budget-2027-28",
+                    "summary": "New Delhi [India], December 13 (ANI): The Confederation of Indian Industry (CII) has recommended that the Union Budget 2027-28 target a fiscal deficit of around 4 per cent of GDP and maintain Central Government capital expenditure at a minimum of 3 per cent of GDP, while proposing comprehensive reforms to…",
+                    "image": "https://chitra-api.kreatio.com/api/v1/wps/74678ae/9065c8bb-a433-49d9-bb8c-87b9cf96fb16/0/ANI-20261213031146-600x315.jpg"
                 },
                 {
-                    "id": "1077cf13d975",
-                    "headline": "Buddhist daughters in Ladakh entitled to equal inheritance, rules J&K High Court",
-                    "source": "India Today",
-                    "published_at": "2026-12-12T11:58:59+05:30",
-                    "url": "https://www.indiatoday.in/amp/india/law-news/story/ladakh-buddhist-inheritance-law-stayed-daughters-equal-property-rights-ptag-3059537-2026-12-12",
-                    "summary": "The High Court of Jammu and Kashmir and Ladakh has stayed the operation of the Ladakh Buddhists Succession to Property Act, 2000, observing that Buddhist daughters are entitled to equal inheritance rights under the Hindu Succession Act and its 2005 amendment, news agency Press Trust of India reported.",
-                    "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/Legal2-original_111-sixteen_nine.png?VersionId=bUosx8owmwyEEvlUkUnEYocXd8YUYMcv"
+                    "id": "cabb78ed5b99",
+                    "headline": "\"Ridiculous demand to display PM's picture on ration shop boards\": CPI(M) general secretary MA Baby",
+                    "source": "India's News.Net",
+                    "published_at": "2026-12-13T11:45:59+05:30",
+                    "url": "https://www.indiasnews.net/news/279500792/ridiculous-demand-to-display-pm-picture-on-ration-shop-boards-cpim-general-secretary-ma-baby",
+                    "summary": "New Delhi [India], December 13 (ANI): Communist Party of India (Marxist) General Secretary MA Baby and CPI leader GR Anil criticised the Central Government over its reported condition of displaying Prime Minister Narendra Modi's photograph and boards at ration shops for the distribution of additional rice quota, while Keralam Home…",
+                    "image": "https://chitra-api.kreatio.com/api/v1/wps/8ffe7c8/fe2bb249-adde-4c31-abd7-1c0765d1628e/0/ANI-20261213022759-600x315.jpg"
                 },
                 {
-                    "id": "18c097fa1bca",
-                    "headline": "Former IAS Ashok Khemka’s post-retirement empanelment: What is it, why it matters",
-                    "source": "The Indian Express",
-                    "published_at": "2026-12-12T11:51:03+05:30",
-                    "url": "https://indianexpress.com/article/explained/post-retirement-empanelment-ashok-khemka-ias-officers-significance-11002568/lite/",
-                    "summary": "",
-                    "image": ""
+                    "id": "528e0a4d8e20",
+                    "headline": "25 Years Since Parliament Attack: Rajnath Singh and Om Birla Remember Heroes Who Died Defending Democracy",
+                    "source": "Dainik Jagran MP CG",
+                    "published_at": "2026-12-13T11:29:41+05:30",
+                    "url": "https://english.dainikjagranmpcg.com/top-stories/25-years-since-parliament-attack-rajnath-singh-and-om-birla/article-51072",
+                    "summary": "25 Years Since Parliament Attack: Rajnath Singh and Om Birla Remember Heroes Who Died Defending Democracy Ajay.K On the 25th anniversary of the December 13, 2001 terror attack, Defence Minister Rajnath Singh and Lok Sabha Speaker Om Birla paid tribute to the security personnel and parliamentary staff who lost their…",
+                    "image": "https://english.dainikjagranmpcg.com/media-webp/c600x315/2026-12/chennai-zoo-tiger-captured-alive-after-nine-days-(3).png"
                 },
                 {
-                    "id": "469018fba8f4",
-                    "headline": "UP CM Yogi Adityanath moves resolution in Assembly to ratify Constitution (132nd Amendment) Bill, 2026",
+                    "id": "0d0221a70ff5",
+                    "headline": "\"Those opposing women's representation in legislatures are Gaddars\": Kiren Rijiju",
                     "source": "ANI News",
-                    "published_at": "2026-12-12T11:48:00+05:30",
-                    "url": "https://www.aninews.in/news/national/politics/up-cm-yogi-adityanath-moves-resolution-in-assembly-to-ratify-constitution-132nd-amendment-bill-202620261212114822/",
+                    "published_at": "2026-12-13T11:24:00+05:30",
+                    "url": "https://www.aninews.in/news/national/general-news/those-opposing-womens-representation-in-legislatures-are-gaddars-kiren-rijiju20261213112404/",
                     "summary": "",
                     "image": ""
                 },
                 {
-                    "id": "8dc052a2aa2e",
-                    "headline": "Delimitation 2026: Legislative Haste, Federal Costs and Democratic Risks",
-                    "source": "Frontline Magazine",
-                    "published_at": "2026-12-12T11:42:45+05:30",
-                    "url": "https://frontline.thehindu.com/politics/delimitation-bill-lok-sabha-assemblies-census-2027-federalism/article71805095.ece",
-                    "summary": "70 (1788) In the Constituent Assembly, H.V. Alongside expanding the Lok Sabha, the 132nd Amendment Bill amends Article 170(1) to raise the constitutional ceiling on State Legislative Assemblies from 500 to 650 seats, leaving the 60-seat minimum floor unchanged, while granting every State and Union Territory with a legislature a…",
-                    "image": "https://fl-i.thgim.com/public/incoming/xdicie/article71805273.ece/alternates/LANDSCAPE_1200/amit-shah-delimitation.jpg"
+                    "id": "a8546542417a",
+                    "headline": "Canada, India conclude trade talks, ink defence deal as Narendra Modi visits Ottawa",
+                    "source": "thecanadianpressnews.ca",
+                    "published_at": "2026-12-13T11:22:33+05:30",
+                    "url": "https://www.thecanadianpressnews.ca/business/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/article_c7d4757e-0ed8-56ec-ac0d-2cfb042f312b.html",
+                    "summary": "",
+                    "image": ""
                 },
                 {
-                    "id": "b3d3bc255526",
-                    "headline": "Delimitation: Expanding Parliament or redrawing India's political power equation?",
-                    "source": "The Times of India",
-                    "published_at": "2026-12-12T11:32:00+05:30",
-                    "url": "https://timesofindia.indiatimes.com/toi-blogs/nation-notes/delimitation-expanding-parliament-or-redrawing-indias-political-power-equation/articleshow/136673709.cms",
-                    "summary": "Increasing the strength of the Lok Sabha by 50 per cent, potentially taking its membership from 543 to approximately 815, and operationalising 33 per cent reservation for women are being projected as historic democratic reforms. India cannot afford to turn successful population stabilisation into a political liability.",
-                    "image": "https://static.toiimg.com/thumb/msid-136673767,width-1280,height-720,resizemode-6,overlay-toiblogs,pt-32,x_pad-1045,y_pad-670/photo.jpg"
+                    "id": "1a89e364944e",
+                    "headline": "Gujarat High Court Stays ₹283.72 Crore GST Recovery Notice Against Petronet LNG",
+                    "source": "A2Z Taxcorp LLP",
+                    "published_at": "2026-12-13T10:51:04+05:30",
+                    "url": "https://a2ztaxcorp.net/gujarat-high-court-stays-%E2%82%B9283-72-crore-gst-recovery-notice-against-petronet-lng/",
+                    "summary": "The Gujarat High Court has granted interim relief to Petronet LNG Ltd by staying further proceedings on a GST recovery show-cause notice demanding ₹283.72 crore from the company. The High Court issued notices to the Central Government and the GST department and restrained further action on the show-cause notice.",
+                    "image": "https://i0.wp.com/a2ztaxcorp.net/wp-content/uploads/2026/12/Gujarat-High-Court-Stays-%E2%82%B9283.72-Crore-GST-Recovery-Notice-Against-Petronet-LNG.jpg"
+                },
+                {
+                    "id": "75349b34a363",
+                    "headline": "Why Dal Lake Continues to Decline Despite Legal Protection",
+                    "source": "Kashmir Observer",
+                    "published_at": "2026-12-13T10:03:07+05:30",
+                    "url": "https://kashmirobserver.net/2026/12/12/why-dal-lake-continues-to-decline-despite-legal-protection/",
+                    "summary": "The failure to protect it raises a difficult question about governance in Kashmir: how can a place with so many laws, institutions and court orders still struggle to protect one of its most valued natural resources? India already has several laws to protect the environment. Kashmir already has institutions such…",
+                    "image": "https://kashmirobserver.net/wp-content/uploads/2024/04/Dry-Weather-Dal-Lake-Boat.jpg"
+                },
+                {
+                    "id": "189c79fb4c73",
+                    "headline": "‘Every Indian will forever remain indebted to your sacrifice’: HM Shah pays tribute to Parliament attack martyrs",
+                    "source": "Social News XYZ",
+                    "published_at": "2026-12-13T09:58:12+05:30",
+                    "url": "https://www.socialnews.xyz/2026/12/12/every-indian-will-forever-remain-indebted-to-your-sacrifice-hm-shah-pays-tribute-to-parliament-attack-martyrs/",
+                    "summary": "New Delhi, Dec 13 (SocialNews.XYZ) Union Home Minister Amit Shah on Sunday paid tribute to the brave security personnel who laid down their lives while protecting Parliament during the terrorist attack on this day in 2001. Earlier in the day, Union Minister Nitin Gadkari also paid tribute to the martyrs…",
+                    "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/12/13/202612134045175.jpg"
+                },
+                {
+                    "id": "7b62cf8d7980",
+                    "headline": "Israel’s new PM moves to reverse Netanyahu policies",
+                    "source": "India's News.Net",
+                    "published_at": "2026-12-13T07:48:00+05:30",
+                    "url": "https://www.indiasnews.net/news/279500147/israel-s-new-pm-moves-to-reverse-netanyahu-policies",
+                    "summary": "Their ties had weakened during Benjamin Netanyahu's time in office, despite the traditionally close relationship between Washington and Israel. The conversation took place after Israel's parliament narrowly approved the new government on December 10, ending Netanyahu's rule. The White House invitation gives Eisenkot an early opportunity to discuss his plans…",
+                    "image": "https://chitra-api.kreatio.com/api/v1/wps/4152b85/e75550b4-f356-46af-9790-452dbdd2aa1b/2/6-Eisenkot-visits-wall-600x315.jpg"
                 }
             ]
         },
@@ -106,94 +106,94 @@
             "name": "States",
             "stories": [
                 {
-                    "id": "2eec9f14d8ac",
-                    "headline": "India MICE market to reach USD 103.7 bn by 2030 at 13% CAGR",
-                    "source": "Travel Trends Today",
-                    "published_at": "2026-12-12T13:27:17+05:30",
-                    "url": "https://www.traveltrendstoday.in/india-mice-market-to-reach-usd-1037-bn-by-2030-at-13-cagr",
+                    "id": "94b75e2bf6be",
+                    "headline": "Cabinet approves India-Myanmar Coastal Shipping Agreement to boost maritime connectivity and bilateral trade",
+                    "source": "News On AIR",
+                    "published_at": "2026-12-13T11:47:05+05:30",
+                    "url": "https://newsonair.gov.in/cabinet-approves-india-myanmar-coastal-shipping-agreement-to-boost-maritime-connectivity-and-bilateral-trade/",
+                    "summary": "Union Cabinet, chaired by Prime Minister Narendra Modi, has approved the signing and ratification of the India-Myanmar Coastal Shipping Agreement to strengthen bilateral maritime cooperation, improve connectivity and facilitate trade and cargo movement between the two countries.",
+                    "image": ""
+                },
+                {
+                    "id": "4428b3b68005",
+                    "headline": "BJP chief Nitin Nabin to review party organisation during two-day Chhattisgarh visit",
+                    "source": "The New Indian Express",
+                    "published_at": "2026-12-13T11:22:06+05:30",
+                    "url": "https://www.newindianexpress.com/india/2026/Dec/13/bjp-chief-nitin-nabin-to-review-party-organisation-during-two-day-chhattisgarh-visit",
                     "summary": "",
                     "image": ""
                 },
                 {
-                    "id": "299c337aea21",
-                    "headline": "Odisha's development strategy to focus on infrastructure, welfare and Odia identity: CM",
-                    "source": "ET Infra",
-                    "published_at": "2026-12-12T12:39:17+05:30",
-                    "url": "https://infra.economictimes.indiatimes.com/news/urban-infrastructure/odishas-development-strategy-to-focus-on-infrastructure-welfare-and-odia-identity-cm/136673934",
-                    "summary": "Odisha Chief Minister Mohan Charan Majhi said the state’s development strategy would go beyond economic expansion to focus on infrastructure, social welfare and preservation of Odia identity, with the larger objective of making Odisha a major growth engine of a developed India. “Only wide roads can’t be a parameter to…",
-                    "image": "https://etimg.etb2bimg.com/thumb/msid-136673934,imgsize-229420,width-1200,height=627,overlay-etinfra,resizemode-75/news/urban-infrastructure/odishas-development-strategy-to-focus-on-infrastructure-welfare-and-odia-identity-cm.jpg"
-                },
-                {
-                    "id": "adee62cc68db",
-                    "headline": "Gadkari Says Job Creation Remains Government’s Main Objective",
-                    "source": "BW People",
-                    "published_at": "2026-12-12T12:17:10+05:30",
-                    "url": "https://www.bwpeople.in/article/gadkari-says-job-creation-remains-government-s-main-objective-637975",
-                    "summary": "",
-                    "image": ""
-                },
-                {
-                    "id": "18be7383a24c",
-                    "headline": "‘Don’t lecture writers on austerity’: Raj Thackeray targets CM Devendra Fadnavis",
-                    "source": "The Indian Express",
-                    "published_at": "2026-12-12T12:11:11+05:30",
-                    "url": "https://indianexpress.com/article/cities/pune/raj-thackeray-devendra-fadnavis-marathi-sahitya-sammelan-austerity-11002620/lite/",
-                    "summary": "",
-                    "image": ""
-                },
-                {
-                    "id": "46695b1349c6",
-                    "headline": "Mizoram govt prioritising higher education, infrastructure development: CM",
-                    "source": "EdexLive",
-                    "published_at": "2026-12-12T12:00:00+05:30",
-                    "url": "https://www.edexlive.com/news/mizoram-govt-prioritising-higher-education-infrastructure-development-cm",
-                    "summary": "",
-                    "image": ""
-                },
-                {
-                    "id": "eceb18dd8962",
-                    "headline": "West Bengal Eyes $10 Billion Technology Expansion, Report Projects 7.6 Lakh Additional Jobs",
+                    "id": "2a93cb6d7d43",
+                    "headline": "CM Dhami Approves Over ₹19 Crore for Roads, Police Infrastructure and Temple Development in Uttarakhand",
                     "source": "Indian Masterminds",
-                    "published_at": "2026-12-12T11:59:14+05:30",
-                    "url": "https://indianmasterminds.com/news/west-bengal-10-billion-technology-growth-7-6-lakh-jobs-257589/",
-                    "summary": "It identifies policy reforms, investment in digital infrastructure, development of frontier technologies and retention of skilled professionals as key requirements for expanding the state’s technology ecosystem. The report argues that West Bengal can build on its talent pool, research institutions and geographical position by improving infrastructure, creating predictable policies and…",
-                    "image": "https://indianmasterminds.com/wp-content/uploads/2026/12/West-Bengal-Technology-Growth.jpeg"
+                    "published_at": "2026-12-13T10:28:47+05:30",
+                    "url": "https://indianmasterminds.com/news/cm-dhami-approves-19-crore-uttarakhand-roads-police-temple-development-257928/",
+                    "summary": "The approved projects include road construction and improvement, expansion of police infrastructure, development of basic facilities and beautification of religious sites. The first instalment of ₹82.03 lakh has also been approved for the construction work.",
+                    "image": "https://indianmasterminds.com/wp-content/uploads/2026/12/cm-dhami.jpg"
                 },
                 {
-                    "id": "17f548ccaaf5",
-                    "headline": "'We dream, we deliver': Modi lauds Indian diaspora in Canada, lists his government's achievements",
+                    "id": "bad832a3861c",
+                    "headline": "Goa carrying forward Parrikar’s vision of development: CM Sawant on late leader’s birth anniversary",
+                    "source": "ThePrint",
+                    "published_at": "2026-12-13T10:16:26+05:30",
+                    "url": "https://theprint.in/india/goa-carrying-forward-parrikars-vision-of-development-cm-sawant-on-late-leaders-birth-anniversary/3125178/",
+                    "summary": "Panaji, Dec 13 (PTI) Goa Chief Minister Pramod Sawant on Sunday paid tribute to the late Manohar Parrikar on his 71st birth anniversary, recalling the former defence minister and CM’s role in the state’s development and infrastructure.",
+                    "image": ""
+                },
+                {
+                    "id": "7b71b10406e3",
+                    "headline": "India must win peace at sea every day: Admiral Krishna Swaminathan on India’s naval preparedness",
                     "source": "ET Government",
-                    "published_at": "2026-12-12T10:58:07+05:30",
-                    "url": "https://government.economictimes.indiatimes.com/news/governance/we-dream-we-deliver-modi-lauds-indian-diaspora-in-canada-lists-his-governments-achievements/136672402",
-                    "summary": "Prime Minister Narendra Modi praised the contribution of the Indian diaspora to Canada's growth, saying their determination to turn dreams into reality has worked wonders across diverse sectors.Modi arrived in Canada on Friday from the Czech Republic on the second leg of his four-nation tour that also includes the US…",
-                    "image": "https://etimg.etb2bimg.com/thumb/msid-136672402,imgsize-64425,width-1200,height=627,overlay-etgovernment,resizemode-75/news/governance/we-dream-we-deliver-modi-lauds-indian-diaspora-in-canada-lists-his-governments-achievements.jpg"
+                    "published_at": "2026-12-13T09:19:26+05:30",
+                    "url": "https://government.economictimes.indiatimes.com/amp/news/defence/india-must-win-peace-at-sea-every-day-admiral-krishna-swaminathan-on-indias-naval-preparedness/136693510",
+                    "summary": "In an increasingly uncertain geopolitical environment, characterised by the proliferation of advanced military technologies, the emergence of new non-state actors and intensifying competition in the Indian Ocean Region (IOR), the Indian Navy faces the dual challenge of maintaining the highest level of operational readiness and developing capabilities for the wars…",
+                    "image": "https://etimg.etb2bimg.com/thumb/msid-136693510,imgsize-1163327,width-1200,height=627,overlay-etgovernment,resizemode-75/news/defence/india-must-win-peace-at-sea-every-day-admiral-krishna-swaminathan-on-indias-naval-preparedness.jpg"
                 },
                 {
-                    "id": "d99fc4522bde",
-                    "headline": "Restructuring local self-govt. system a ‘long-term alternative’ for Keralam’s urban-rural gap: 7th SFC",
-                    "source": "The Hindu",
-                    "published_at": "2026-12-12T10:27:17+05:30",
-                    "url": "https://www.thehindu.com/news/national/kerala/restructuring-local-self-govt-system-a-long-term-alternative-for-keralams-urban-rural-gap-7th-sfc/article71806853.ece",
-                    "summary": "The Keralam government, in principle, has accepted a 7th State Finance Commission (SFC) recommendation that it should draft an ‘Urban Transition and Restructuring Policy’ to convert census towns — with urban population under rural jurisdiction — into “appropriate” urban local bodies has.",
-                    "image": "https://www.thehindu.com/theme/images/og-image.png"
+                    "id": "ec748c7fe36f",
+                    "headline": "Unlocking the full economic potential of India’s coastline: PM Narendra Modi on Sagarmala 2.0",
+                    "source": "Bureaucrats India",
+                    "published_at": "2026-12-13T09:04:50+05:30",
+                    "url": "https://bureaucratsindia.in/news/central-government/unlocking-the-full-economic-potential-of-indias-coastline-pm-narendra-modi-on-sagarmala-20",
+                    "summary": "New Delhi: India’s vast coastline, island territories and maritime infrastructure are at the centre of a new decade-long development roadmap, with the Union Cabinet, chaired by Prime Minister Narendra Modi, approving Sagarmala 2.0 on Wednesday with a budgetary outlay of Rs 8,872.85 crore for 2026-27 to 2035-36.",
+                    "image": "https://bureaucratsindia.in/photos/0imcl.jpg"
                 },
                 {
-                    "id": "85f52c511415",
-                    "headline": "India, ADB sign $366 million loan agreements for projects in 3 states | The Pioneer Bhubaneswar - newspaper",
-                    "source": "Magzter",
-                    "published_at": "2026-12-12T10:00:10+05:30",
-                    "url": "https://www.magzter.com/stories/newspaper/The-Pioneer-Bhubaneswar/INDIA-ADB-SIGN-366-MILLION-LOAN-AGREEMENTS-FOR-PROJECTS-IN-3-STATES",
+                    "id": "ebc2f8e56a00",
+                    "headline": "Passing of Religious Freedom Bill important step in addressing conversions: Chhattisgarh CM Sai",
+                    "source": "ANI News",
+                    "published_at": "2026-12-13T09:03:00+05:30",
+                    "url": "https://www.aninews.in/news/national/general-news/passing-of-religious-freedom-bill-important-step-in-addressing-conversions-chhattisgarh-cm-sai20261213090327/",
                     "summary": "",
                     "image": ""
                 },
                 {
-                    "id": "2452c4c46aca",
-                    "headline": "Madhya Pradesh Outlines Development Roadmap at India Economic Conclave 2026, Focuses on Investment and Jobs",
-                    "source": "Indian Masterminds",
-                    "published_at": "2026-12-12T09:40:08+05:30",
-                    "url": "https://indianmasterminds.com/news/madhya-pradesh-development-roadmap-india-economic-conclave-2026-257567/",
-                    "summary": "Bhopal: Madhya Pradesh Chief Minister Dr Mohan Yadav presented the state’s development vision and economic priorities at the 12th India Economic Conclave 2026, organised by Times Network. Investment and Industrial Expansion Among Key Priorities The Chief Minister highlighted Madhya Pradesh’s central location in the country as an important advantage for…",
-                    "image": "https://indianmasterminds.com/wp-content/uploads/2026/12/MP-Development-Roadmap-2026.jpeg"
+                    "id": "c33f11cb53c8",
+                    "headline": "Governor Shukla asks Telangana government to hold session, discuss drug menace",
+                    "source": "The New Indian Express",
+                    "published_at": "2026-12-13T08:49:06+05:30",
+                    "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/13/governor-shukla-asks-telangana-government-to-hold-session-discuss-drug-menace",
+                    "summary": "",
+                    "image": ""
+                },
+                {
+                    "id": "ce578a91f75a",
+                    "headline": "Andhra Pradesh lines up ₹1 lakh crore push to remake Rayalaseema's fruit economy",
+                    "source": "food.economictimes.indiatimes.com",
+                    "published_at": "2026-12-13T08:35:00+05:30",
+                    "url": "https://food.economictimes.indiatimes.com/news/food-policy/andhra-pradesh-lines-up-1-lakh-crore-push-to-remake-rayalaseemas-fruit-economy/136677034",
+                    "summary": "India Today traced it back 23 years, to an irrigation initiative Naidu introduced when Andhra Pradesh was still undivided.",
+                    "image": "https://etimg.etb2bimg.com/thumb/msid-136677034,imgsize-41594,width-1200,height=627,overlay-etfood,resizemode-75/news/food-policy/andhra-pradesh-lines-up-1-lakh-crore-push-to-remake-rayalaseemas-fruit-economy.jpg"
+                },
+                {
+                    "id": "9c87a76fede1",
+                    "headline": "Modi, Satheesan and Anoop Jacob together on ration shop posters? Keralam plans political twist",
+                    "source": "Mathrubhumi English",
+                    "published_at": "2026-12-13T08:30:27+05:30",
+                    "url": "https://english.mathrubhumi.com/amp/news/kerala/kerala-ration-shop-posters-modi-satheesan-anoop-jacob-cfgpao1f",
+                    "summary": "Keralam plans political twist Thiruvananthapuram: The Keralam government is preparing to distribute posters featuring Prime Minister Narendra Modi, Chief Minister V D Satheesan and Food Minister Anoop Jacob in ration shops across the state. The move comes amid a controversy over the Centre's repeated requests to display the Prime Minister's…",
+                    "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vqey3a20aljo217le4/1/kerala-ration-shop-with-political-poster-png.webp?$p=f162f31&f=16:9&w=1200&q=1"
                 }
             ]
         },
@@ -202,94 +202,94 @@
             "name": "International",
             "stories": [
                 {
-                    "id": "5ea41554dcbd",
-                    "headline": "Kenya at G20: Ruto pursues transactional diplomacy amid Pretoria’s exclusion",
-                    "source": "The EastAfrican",
-                    "published_at": "2026-12-12T13:30:00+05:30",
-                    "url": "https://www.theeastafrican.co.ke/tea/news/east-africa/kenya-at-g20-ruto-pursues-transactional-diplomacy-11247362",
+                    "id": "232006d5a906",
+                    "headline": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+                    "source": "The New Indian Express",
+                    "published_at": "2026-12-13T10:46:02+05:30",
+                    "url": "https://www.newindianexpress.com/world/2026/Dec/13/trump-and-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-a-rockier-path-for-us-china-relations",
                     "summary": "",
                     "image": ""
                 },
                 {
-                    "id": "3d340f56dc05",
-                    "headline": "WBAF USA-MIAMI: Advancing Entrepreneurial Diplomacy and Global Economic Cooperation on the Sidelines of G20 and I20",
-                    "source": "24-7PressRelease.com",
-                    "published_at": "2026-12-12T12:32:07+05:30",
-                    "url": "https://www.24-7pressrelease.com/press-release/541257/wbaf-usa-miami-advancing-entrepreneurial-diplomacy-and-global-economic-cooperation-on-the-sidelines-of-g20-and-i20",
-                    "summary": "MIAMI, FL, December 12, 2026 /24-7PressRelease/ -- In the context of its G20 and I20 meetings convened in Miami, the World Business Angels Investment Forum (WBAF) USA-MIAMI, under the leadership of Prof. Dr. Ingrid Vasiliu-Feltes, WBAF USA Board Chairwoman, WBAF USA Country Director, and WBAF Global Board Member, conducted an…",
-                    "image": "https://www.24-7pressrelease.com/assets/attachments/054/press_release_distribution_0541257_239995"
-                },
-                {
-                    "id": "93d72afd1ecf",
-                    "headline": "World War Three is much closer than you think",
-                    "source": "The i Paper",
-                    "published_at": "2026-12-12T12:30:00+05:30",
-                    "url": "https://inews.co.uk/opinion/world-war-three-much-closer-you-think-4972399",
-                    "summary": "Three out of the nine nuclear armed states – US, Russia and Israel – have fought wars this year.",
-                    "image": "https://inews.co.uk/wp-content/uploads/2026/12/SEI_323885161.jpg?crop=0px,169px,1920px,1085px&resize=1200,675"
-                },
-                {
-                    "id": "1de80b77295f",
-                    "headline": "Pakistan Warns UN of Threat to Global Energy Security From Instability in Hormuz, Red Sea",
-                    "source": "The Diplomatic Insight",
-                    "published_at": "2026-12-12T12:15:39+05:30",
-                    "url": "https://thediplomaticinsight.com/pakistan-warns-un-threat-energy-security-from-instability-hormuz-red-sea/",
-                    "summary": "United Nations (TDI): Pakistan has warned that instability along major maritime shipping routes, particularly the Strait of Hormuz and the Red Sea, poses a serious threat to global energy security, urging preventive diplomacy and stronger international cooperation to prevent regional disputes from escalating into wider conflicts.",
-                    "image": "https://thediplomaticinsight.com/wp-content/uploads/haider-shah.webp"
-                },
-                {
-                    "id": "1e838d133614",
-                    "headline": "‘You have done Kenya proud,’ Mudavadi tells diplomatic corps at Foreign Affairs department Open Day",
-                    "source": "Citizen Digital",
-                    "published_at": "2026-12-12T11:57:47+05:30",
-                    "url": "https://citizen.digital/article/you-have-done-kenya-proud-mudavadi-tells-diplomatic-corps-at-foreign-affairs-department-open-day-n395518",
-                    "summary": "‘You have done Kenya proud,’ Mudavadi tells diplomatic corps at Foreign Affairs department Open Day Mudavadi urged young recruits joining the service to prepare for intensifying global competition.",
-                    "image": "https://assets.citizen.digital/178378/149c6d5b-214c-432e-85ad-ec6006a6e931_5dd944ff-fb80-43de-83dd-db4dc877f595.jpeg?x-image-process=image/resize,m_mfit,w_1200,h_630,limit_0/crop,w_1200,h_630,g_top/format,jpg/quality,q_80"
-                },
-                {
-                    "id": "baaa69201d59",
-                    "headline": "India-Canada Relations: PM Modi's Canada Visit Signals Major Diplomatic Reset After Years of Tensions",
-                    "source": "theopenpress.in",
-                    "published_at": "2026-12-12T11:55:00+05:30",
-                    "url": "https://theopenpress.in/article/india-canada-relations-modi-visit-diplomatic-reset-2026",
-                    "summary": "India and Canada are moving towards a new phase in their diplomatic relationship as Prime Minister Narendra Modi visits the country for high-level discussions with Canadian Prime Minister Mark Carney. Trade, energy, artificial intelligence, critical minerals and defence are among the major areas expected to feature in discussions between the…",
-                    "image": "https://theopenpress.in/assets/uploads/up_517b72733116f996.webp"
-                },
-                {
-                    "id": "9db2d286922a",
-                    "headline": "The war nobody talks about: How foreign powers are fuelling Sudan's bloodbath",
+                    "id": "d08e2db227f5",
+                    "headline": "China ranks first among the world's 20 most disliked countries, followed by the US and Russia; Pakistan a",
                     "source": "The Times of India",
-                    "published_at": "2026-12-12T11:38:00+05:30",
-                    "url": "https://timesofindia.indiatimes.com/world/rest-of-world/the-war-nobody-talks-about-how-foreign-powers-are-fuelling-sudans-bloodbath/articleshow/136673665.cms",
-                    "summary": "What started as a power struggle between two rival generals has now turned into an international conflict, with foreign powers, mercenaries, weapons suppliers and regional players all getting drawn into the bloodbath.",
-                    "image": "https://static.toiimg.com/thumb/msid-136673898,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+                    "published_at": "2026-12-13T10:04:00+05:30",
+                    "url": "https://timesofindia.indiatimes.com/life-style/travel/destinations/china-ranks-first-among-the-worlds-20-most-disliked-countries-followed-by-the-us-and-russia-pakistan-and-iran-also-make-it-to-the-top-10-check-where-india-ranks-on-the-list/articleshow/136653715.cms",
+                    "summary": "The list also includes Pakistan, Iran, Iraq, Syria, the United Kingdom, Japan and Germany, among others. Global Perspectives (AI) A look at top 20 most disliked countries:China China occupies the first position and its international image is influenced by concerns surrounding its political system, censorship, human rights, territorial disputes and…",
+                    "image": "https://static.toiimg.com/thumb/msid-136655693,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
                 },
                 {
-                    "id": "73c675f9cedd",
-                    "headline": "Why Netanyahu's Push For War With Iran Strained U.s.-israel Ties",
-                    "source": "ИФЗ РАН",
-                    "published_at": "2026-12-12T10:37:08+05:30",
-                    "url": "https://geosirius.ifz.ru/netanyahus-push-war-iran-strained-u-israel-ties",
-                    "summary": "Why Washington and Jerusalem Split on Strategy and Timing If you've followed Middle East security coverage for a while, you've probably heard two competing theories.",
-                    "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/width=3840,quality=80,format=auto,fit=scale-down,metadata=none,dpr=1,onerror=redirect/https://media.freemalaysiatoday.com/wp-content/uploads/2026/03/3d6dcd0a-benjamin-netanyahu.jpg"
+                    "id": "af9180be3ec7",
+                    "headline": "Simons Advances Airline Reform and Regional Diplomacy in Suriname",
+                    "source": "Limapagi",
+                    "published_at": "2026-12-13T08:25:55+05:30",
+                    "url": "https://www.limapagi.id/en/suriname-simons-airline-border-diplomacy",
+                    "summary": "Simons Advances Airline Reform and Regional Diplomacy in Suriname Suriname is confronting several institutional and diplomatic challenges under President Jennifer Simons, ranging from the financial restructuring of its national airline to an unresolved territorial dispute with Guyana and expanding regional partnerships with Venezuela.",
+                    "image": "https://cdn.limapagi.id/media/images/2026/12/ccIWtKwHqX.jpeg?location=1&width=650&height=366&quality=80&watermark=1"
                 },
                 {
-                    "id": "e9f3c7920670",
-                    "headline": "Iran's hybrid and economic war against Morocco ahead of the 2030 World Cup",
-                    "source": "Escudo Digital",
-                    "published_at": "2026-12-12T10:35:01+05:30",
-                    "url": "https://www.escudodigital.com/en/geopolitics/irans-hybrid-economic-war-against-morocco-ahead-2030-world-cup.html",
-                    "summary": "The messaging has two specific political aims in Morocco. The 2030 World Cup's Achilles heel: the reinsurance market The third and most sophisticated strand of Iran's strategy takes aim at Morocco's biggest opportunity to showcase itself on the world stage: the 2030 FIFA World Cup. - Rising risk premiums. The…",
-                    "image": "https://d3fkdmlbzjtjd3.cloudfront.net/articulos/articulos-98280.jpg"
-                },
-                {
-                    "id": "f5c11cb7c02c",
-                    "headline": "Putin Will Loom Over Trump’s Miami G20 Summit From Moscow",
-                    "source": "Bloomberg",
-                    "published_at": "2026-12-12T10:30:00+05:30",
-                    "url": "https://www.bloomberg.com/news/articles/2026-12-12/putin-will-loom-over-trump-s-miami-g20-summit-from-moscow",
+                    "id": "376526191ad4",
+                    "headline": "US and China Must Jointly Lead Global Governance, Says Expert",
+                    "source": "PrimaMedia.ru",
+                    "published_at": "2026-12-13T08:09:00+05:30",
+                    "url": "https://primamedia.ru/news/2711270/",
                     "summary": "",
                     "image": ""
+                },
+                {
+                    "id": "6077d58498ef",
+                    "headline": "Eisenkot appoints veteran diplomat Ron Prosor as Israel’s new ambassador to US | World News",
+                    "source": "Hindustan Times",
+                    "published_at": "2026-12-13T07:31:39+05:30",
+                    "url": "https://www.hindustantimes.com/world-news/eisenkot-appoints-veteran-diplomat-ron-prosor-as-israel-s-new-ambassador-to-us-101797126286715.html",
+                    "summary": "Eisenkot appoints veteran diplomat Ron Prosor as Israel’s new ambassador to US Israel’s new prime minister, Gadi Eisenkot, appointed veteran diplomat Ron Prosor as ambassador to the United States.",
+                    "image": ""
+                },
+                {
+                    "id": "1dd86b058b61",
+                    "headline": "Houthi Attacks On Saudi Arabia Require Coordinated Global Response – OpEd",
+                    "source": "Eurasia Review",
+                    "published_at": "2026-12-13T07:14:50+05:30",
+                    "url": "https://www.eurasiareview.com/13122026-houthi-attacks-on-saudi-arabia-require-coordinated-global-response-oped/",
+                    "summary": "Houthi Attacks On Saudi Arabia Require Coordinated Global Response – OpEd By Dr. Abdel Aziz Aluwaisheg Key Takeaways: - Houthi drone and missile strikes on Saudi civilian targets have caused limited physical damage yet delivered outsized propaganda and psychological effects, deliberately targeting non-military sites in violation of international humanitarian law.",
+                    "image": "https://www.eurasiareview.com/wp-content/uploads/2026/10/a-44.jpeg"
+                },
+                {
+                    "id": "680395f0838a",
+                    "headline": "Mecca Defence Alliance And The Future Of Muslim World Security – OpEd",
+                    "source": "Eurasia Review",
+                    "published_at": "2026-12-13T05:41:09+05:30",
+                    "url": "https://www.eurasiareview.com/13122026-mecca-defence-alliance-and-the-future-of-muslim-world-security-oped/",
+                    "summary": "Mecca Defence Alliance And The Future Of Muslim World Security – OpEd Key Takeaways: - The 27 November 2026 meeting of the Makkah Alliance for Defence’s Strategic Political and Defence Committee in Islamabad advanced efforts by Pakistan, Saudi Arabia and Türkiye to institutionalize collective defence beyond bilateral ties.",
+                    "image": "https://www.eurasiareview.com/wp-content/uploads/2026/10/a-130.jpeg"
+                },
+                {
+                    "id": "7a4c8b1e1e9d",
+                    "headline": "As leaders head to Florida for the G-20, questions abound about relevance of big global forums",
+                    "source": "Los Angeles Times",
+                    "published_at": "2026-12-13T03:40:14+05:30",
+                    "url": "https://www.latimes.com/world-nation/story/2026-12-12/as-leaders-head-to-florida-for-g-20-global-forums-relevance-is-questioned",
+                    "summary": "As leaders head to Florida for the G-20, questions abound about relevance of big global forums -   Share via - Leaders of the world’s largest economies gather at President Trump’s resort near Miami as deepening divisions raise doubts about the G-20’s ability to address global crises.",
+                    "image": "https://ca-times.brightspotcdn.com/dims4/default/6c37902/2147483647/strip/true/crop/4000x2100+0+284/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F28%2F2f%2Fc6ed7a2d496ebcfa147b1bf25084%2Fgettyimages-2309019139.jpg"
+                },
+                {
+                    "id": "29cf12997c8b",
+                    "headline": "Americans Are Forgetting the Lessons of WWII - American Enterprise Institute",
+                    "source": "American Enterprise Institute - AEI",
+                    "published_at": "2026-12-13T02:56:30+05:30",
+                    "url": "https://www.aei.org/commentary/americans-are-forgetting-the-lessons-of-wwii/",
+                    "summary": "",
+                    "image": ""
+                },
+                {
+                    "id": "7473c82f4e62",
+                    "headline": "Pakistan Calls For Global Cooperation To Secure Vital Maritime Routes",
+                    "source": "WE News English",
+                    "published_at": "2026-12-13T01:58:54+05:30",
+                    "url": "https://wenewsenglish.com/pakistan-calls-global-cooperation-maritime-security/",
+                    "summary": "UNITED NATIONS, United States: Pakistan has called for stronger international cooperation to protect vital maritime routes, warning that instability along key shipping corridors threatens global energy security, international trade and economic stability.",
+                    "image": "https://wenewsenglish.com/wp-content/uploads/2026/12/Hocky-1-1.jpg"
                 }
             ]
         },
@@ -298,94 +298,94 @@
             "name": "Business",
             "stories": [
                 {
-                    "id": "1cb9ff62d610",
-                    "headline": "India has 1.1% share of Canada's $564-billion import market; CEPA could unlock potential: FICCI",
+                    "id": "f97497d5fa68",
+                    "headline": "India-Canada CEPA to open ₹4.65 trillion market for Indian MSMEs: CTI",
+                    "source": "Business Standard",
+                    "published_at": "2026-12-13T11:06:32+05:30",
+                    "url": "https://www.business-standard.com/economy/news/india-canada-cepa-to-open-4-65-trillion-market-for-indian-msmes-cti-126121300206_1.html",
+                    "summary": "",
+                    "image": ""
+                },
+                {
+                    "id": "b6bb2541d713",
+                    "headline": "India beats China in services, trails in manufacturing market share gains",
+                    "source": "India Business Trade",
+                    "published_at": "2026-12-13T09:53:11+05:30",
+                    "url": "https://indiabusinesstrade.in/india-beats-china-in-services-trails-in-manufacturing-market-share-gains.htm",
+                    "summary": "- China recorded a 22.5 percentage point gain in electronics. - China’s market share in textiles increased by 18 percentage points. While India recorded its strongest gains in services, China expanded its presence substantially across manufacturing sectors, particularly electronics, textiles and machinery.",
+                    "image": ""
+                },
+                {
+                    "id": "a5857d081f9f",
+                    "headline": "Why Indian MNEs are reassessing their global structures",
+                    "source": "EY",
+                    "published_at": "2026-12-13T09:02:10+05:30",
+                    "url": "https://www.ey.com/en_in/insights/tax/why-indian-mnes-are-reassessing-their-global-structures",
+                    "summary": "In brief Authored by: The next phase of India's outbound journey may be defined not only by where Indian companies invest, but by how effectively their global structures support growth, resilience and adaptability, according to the latest EY report, India abroad 2026: Restructuring overseas structures to stay agile, resilient and…",
+                    "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/tax/images/2026/ey-business-professional-looking-through-binoculars-v1.jpg"
+                },
+                {
+                    "id": "9aa1b7cd8489",
+                    "headline": "Over 90% of Indian food exports to Canada to get duty-free access",
+                    "source": "India Business Trade",
+                    "published_at": "2026-12-13T08:56:23+05:30",
+                    "url": "https://indiabusinesstrade.in/over-90-of-indian-food-exports-to-canada-to-get-duty-free-access.htm",
+                    "summary": "Sub-headline: Duty-free access to the Canadian market could boost demand for Indian cereals, fruits, vegetables, spices and ready-to-eat food products. Key Highlights: - Over 90% of Indian agricultural and processed food exports to Canada to get duty-free access. - New export opportunities for Indian food processing companies.",
+                    "image": ""
+                },
+                {
+                    "id": "c1c212877a85",
+                    "headline": "Old diesel vehicles may soon be converted to CNG, LNG",
+                    "source": "India Business Trade",
+                    "published_at": "2026-12-13T08:56:23+05:30",
+                    "url": "https://indiabusinesstrade.in/old-diesel-vehicles-may-soon-be-converted-to-cng-lng.htm",
+                    "summary": "The proposed rules could help bus and truck operators switch to cleaner fuels without replacing their existing vehicles. Old diesel vehicles may soon get a new lease of life with CNG and LNG conversion Owners of older diesel buses, trucks and other heavy commercial vehicles may soon get an opportunity…",
+                    "image": ""
+                },
+                {
+                    "id": "0b47440881fa",
+                    "headline": "India to get assured investment under Canada trade deal, remedies to include removal of tariff cuts",
+                    "source": "CNBC TV18",
+                    "published_at": "2026-12-13T08:45:35+05:30",
+                    "url": "https://www.cnbctv18.com/economy/india-to-get-assured-investment-under-canada-trade-deal-remedies-to-include-removal-of-tariff-cuts-20053466.htm",
+                    "summary": "India to get assured investment under Canada trade deal, remedies to include removal of tariff cuts - Edited byVivek Dubey - Published OnDec 13, 2026 | 08:45 IST - Last Updated OnDec 13, 2026 | 08:45 IST A new trade pact with Canada guarantees long-term foreign investment commitments alongside expanded…",
+                    "image": "https://images.cnbctv18.com/uploads/2026/12/india-canada-1-2026-12-691187309c23e406cdc395cd194e361d.jpg?im=FitAndFill,width=1200,height=675"
+                },
+                {
+                    "id": "7f6dbc37753a",
+                    "headline": "India to get better access to Canadian potash under trade pact: Goyal",
+                    "source": "Business Standard",
+                    "published_at": "2026-12-13T07:49:16+05:30",
+                    "url": "https://www.business-standard.com/economy/news/india-to-get-better-access-to-canadian-potash-under-trade-pact-goyal-126121300087_1.html",
+                    "summary": "",
+                    "image": ""
+                },
+                {
+                    "id": "0aba2ea04ed0",
+                    "headline": "India, Canada conclude trade pact talks; Ottawa to scrap tariffs on nearly all imports, eyes $100 billion",
                     "source": "The Economic Times",
-                    "published_at": "2026-12-12T13:00:45+05:30",
-                    "url": "https://m.economictimes.com/news/economy/foreign-trade/india-has-1-1-share-of-canadas-564-billion-import-market-cepa-could-unlock-potential-ficci/articleshow/136675037.cms",
-                    "summary": "India and Canada were expected to announce the conclusion of negotiations for the proposed trade pact on Saturday in the presence of Prime Minister Narendra Modi in Ottawa. Commerce and Industry Minister Piyush Goyal was also in the Canadian capital.",
-                    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-126720,resizemode-75,msid-136675037/news/economy/foreign-trade/india-has-1-1-share-of-canadas-564-billion-import-market-cepa-could-unlock-potential-ficci.jpg"
+                    "published_at": "2026-12-13T06:37:44+05:30",
+                    "url": "https://m.economictimes.com/news/economy/foreign-trade/india-canada-conclude-trade-pact-talks-ottawa-to-scrap-tariffs-on-nearly-all-indian-imports-eyes-100-billion-investment-in-new-delhi/articleshow/136692338.cms",
+                    "summary": "Canada to eliminate tariffs on 97.77% of tariff lines Under the CEPA, Canada will eliminate tariffs on 97.77 per cent of its tariff lines, covering around 99.64 per cent of the total trade value.",
+                    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-108158,resizemode-75,msid-136692338/news/economy/foreign-trade/india-canada-conclude-trade-pact-talks-ottawa-to-scrap-tariffs-on-nearly-all-indian-imports-eyes-100-billion-investment-in-new-delhi.jpg"
                 },
                 {
-                    "id": "32add8d7d1a4",
-                    "headline": "Weekly wrap: SENSEX gains 1%, NIFTY50 ends at 25,921 this week; large-cap stocks outperform; check top movers",
-                    "source": "Dailyhunt",
-                    "published_at": "2026-12-12T12:40:01+05:30",
-                    "url": "http://m.dailyhunt.in/news/india/english/upstox-epaper-upstox/weekly+wrap+sensex+gains+1+nifty50+ends+at+25921+this+week+largecap+stocks+outperform+check+top+movers-newsid-n736557974",
-                    "summary": "Weekly market wrap: The NIFTY50 and BSE SENSEX both ended the week with resilient gains as of the stock market close on Friday, December 11, as investors focused on the sharp pullback in crude oil prices, volatile US Treasury yields, an elevated US dollar rate and a slowdown in foreign…",
-                    "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/b9/84/ce/b984ce1066b2adf9239677fc7812e027a7a5d42ded4aa098d789d0435f8c189c.webp"
-                },
-                {
-                    "id": "50b7865c5868",
-                    "headline": "Fed hike: domestic buyers, resilient consumption, solid growth to cushion Indian markets",
-                    "source": "MorungExpress",
-                    "published_at": "2026-12-12T10:46:49+05:30",
-                    "url": "https://www.morungexpress.com/fed-hike-domestic-buyers-resilient-consumption-solid-growth-to-cushion-indian-markets",
-                    "summary": "The US Fed raised its benchmark rate by 25 basis points to 4.00–4.25 per cent on December 9, in line with what market was expecting. The rupee is the other pressure point. A firmer dollar is likely to weaken it. That leaves the RBI with little room to ease if…",
-                    "image": "https://www.morungexpress.com/uploads/2025/10/95914450_1759923142_202510083533994.jpg.webp"
-                },
-                {
-                    "id": "9094f7d9271f",
-                    "headline": "India-Canada CEPA Nears Finish Line: PM Modi Says Both Countries Finalising Trade Deal",
-                    "source": "Times Now",
-                    "published_at": "2026-12-12T10:43:01+05:30",
-                    "url": "https://www.timesnownews.com/business-economy/economy/india-canada-cepa-nears-finish-line-pm-modi-says-both-countries-finalising-trade-deal-article-156658227",
-                    "summary": "Prime Minister Narendra Modi said India and Canada are “finalising” the Comprehensive Economic Partnership Agreement (CEPA) within a year of deciding to pursue the trade pact, which aims to open new markets across energy, critical minerals, artificial intelligence (AI) and agriculture.",
-                    "image": "https://images.timesnownews.com/thumb/msid-156658274,thumbsize-1785052,width-1280,height-720,resizemode-75/156658274.jpg"
-                },
-                {
-                    "id": "67d14803133b",
-                    "headline": "US Fed Signals More Rate Hikes In 2027, Can Indias Economic Strength Shield Stock Markets?",
-                    "source": "Free Press Journal",
-                    "published_at": "2026-12-12T10:32:52+05:30",
-                    "url": "https://www.freepressjournal.in/amp/business/us-fed-signals-more-rate-hikes-in-2027-can-indias-economic-strength-shield-stock-markets",
-                    "summary": "",
+                    "id": "ae615044c821",
+                    "headline": "Sensex Rebounds 1,200 Pts From Day's Low, Nifty Reclaims 25,900: What Drove The R",
+                    "source": "Moneycontrol.com",
+                    "published_at": "2026-12-13T06:10:25+05:30",
+                    "url": "https://www.moneycontrol.com/mc/",
+                    "summary": "| Scheme | Category | Nav | Returns | | | | |---|---|---|---|---|---|---| | | | | 1 Month | 3 Months | 6 Months | 1 Year | | Invesco India Mid Cap Dir Gr | Mid-Cap | 259.22 | 6.04% | 7.44% | 18.98% | 17.33% | |…",
                     "image": ""
                 },
                 {
-                    "id": "95c6a89b762f",
-                    "headline": "Youth face of stock markets today, financial literacy key to informed investing: NISM Director",
-                    "source": "ANI News",
-                    "published_at": "2026-12-12T10:02:00+05:30",
-                    "url": "https://www.aninews.in/news/business/youth-face-of-stock-markets-today-financial-literacy-key-to-informed-investing-nism-director20261212100253/",
-                    "summary": "",
-                    "image": ""
-                },
-                {
-                    "id": "85c4860e8dba",
-                    "headline": "Rupee Set For A Stronger Comeback To ₹90-92, SBI Predicts RBI Rate Pause Through FY27",
-                    "source": "Free Press Journal",
-                    "published_at": "2026-12-12T09:37:19+05:30",
-                    "url": "https://www.freepressjournal.in/business/rupee-set-for-a-stronger-comeback-to-90-92-sbi-predicts-rbi-rate-pause-through-fy27",
-                    "summary": "",
-                    "image": ""
-                },
-                {
-                    "id": "ea003f492db5",
-                    "headline": "The inflation test: Make policy more transparent and predictable",
-                    "source": "The Indian Express",
-                    "published_at": "2026-12-12T07:39:57+05:30",
-                    "url": "https://indianexpress.com/article/opinion/columns/india-rbi-inflation-targeting-framework-review-11002090/",
-                    "summary": "",
-                    "image": ""
-                },
-                {
-                    "id": "e5043e138def",
-                    "headline": "'We dream, we deliver': PM Modi highlights India's economic growth, digital payments push",
-                    "source": "The Times of India",
-                    "published_at": "2026-12-12T07:32:00+05:30",
-                    "url": "https://timesofindia.indiatimes.com/business/india-business/we-dream-we-deliver-pm-modi-highlights-indias-economic-growth-digital-payments-push/articleshow/136670709.cms",
-                    "summary": "He said India had moved from aspiring to enter the world's top 10 economies in 2015 to becoming one of the world's top five today.",
-                    "image": "https://static.toiimg.com/thumb/msid-136670727,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
-                },
-                {
-                    "id": "9e7a9e222508",
-                    "headline": "India’s trend growth can rise to 7.5-8%: CEA",
-                    "source": "The Times of India",
-                    "published_at": "2026-12-12T05:23:00+05:30",
-                    "url": "https://timesofindia.indiatimes.com/business/india-business/indias-trend-growth-can-rise-to-7-5-8-cea/articleshow/136669676.cms",
-                    "summary": "NEW DELHI: India’s trend economic growth could rise to 7.5-8% with further state-level deregulation, governance reforms and lower business input costs, chief economic adviser V Anantha Nageswaran said on Friday.",
-                    "image": "https://static.toiimg.com/thumb/msid-136669688,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+                    "id": "aefc06ef9637",
+                    "headline": "US sees ‘good chance’ of India trade deal at G20",
+                    "source": "Business Recorder",
+                    "published_at": "2026-12-13T05:27:58+05:30",
+                    "url": "https://www.brecorder.com/news/amp/40453365",
+                    "summary": "By WASHINGTON: The United States and India have a “good chance” of sealing agreement on a trade deal at a G20 summit in Miami next week, US officials said Saturday. “On India, we think there is a good chance that we could have an announcement on substantial completion of the…",
+                    "image": "https://i.brecorder.com/large/2025/06/26150333e04c7b3.jpg"
                 }
             ]
         },
@@ -394,94 +394,94 @@
             "name": "Technology",
             "stories": [
                 {
-                    "id": "4516b781b8c5",
-                    "headline": "India’s Matsya-6000 Submersible Completes 503m Bay of Bengal Trials",
-                    "source": "Utkarsh Classes",
-                    "published_at": "2026-12-12T12:11:37+05:30",
-                    "url": "https://utkarsh.com/current-affairs/national/science-technology-news/indias-matsya6000-submersible-completes-503m-bay-of-bengal-trials",
-                    "summary": "Ready to learn? Ltd. All Rights Reserved Home National Current Affairs Science and Technology India’s Matsya-6000 Submersible Completes 503m Bay of Bengal Trials Add as a preferred source on Google India’s indigenous human-rated submersible Matsya-6000 reaches 503 metres in uncrewed Bay of Bengal open-ocean trials under the Samudrayaan Mission; read…",
-                    "image": "https://apps-s3-prod.utkarshapp.com/admin_v1/admin_v1/current_affairs/14995447524_Submersible_completes_Bay_of_Ben%E2%80%A6_e0fb7787.png"
-                },
-                {
-                    "id": "85adda353fa1",
-                    "headline": "AI-Powered Cyber Warfare: DRDO Steps Up India’s Digital Defences Against Emerging Threats",
-                    "source": "Convergence Now",
-                    "published_at": "2026-12-12T11:36:24+05:30",
-                    "url": "https://www.convergence-now.com/technology/ai-powered-cyber-warfare-drdo-steps-up-indias-digital-defences-against-emerging-threats/",
-                    "summary": "The Defence Research and Development Organisation (DRDO) is stepping up research into advanced cybersecurity technologies as AI powers cyber warfare. The progress comes as India’s defence forces increasingly depend on interconnected communication networks, sensors & digital command systems, making cybersecurity an essential part of military preparedness.",
-                    "image": "https://www.convergence-now.com/wp-content/uploads/2026/12/3.jpg.jpeg"
-                },
-                {
-                    "id": "a220f684742a",
-                    "headline": "Five workers dead after gas leak at Maharashtra chemical unit",
-                    "source": "Udayavani",
-                    "published_at": "2026-12-12T11:17:28+05:30",
-                    "url": "https://udayavani.com/national/five-workers-dead-after-gas-leak-at-maharashtra-chemical-unit-986148?lang=en",
-                    "summary": "UV ಕನ್ನಡ Get App Android iOS Chhatrapati Sambhajinagar: Five workers were killed and eight others were hospitalised after a suspected nitric acid gas leak at a chemical manufacturing unit in Maharashtra's Chhatrapati Sambhajinagar on Saturday, police said.",
-                    "image": "https://d3jde0c4xcko0v.cloudfront.net/production/13-10-26/news/60g4r2mv6aexpudeath.webp"
-                },
-                {
-                    "id": "6a21347e0e1d",
-                    "headline": "Class 10 student dies after 'forced' to do squats for coming late to school",
-                    "source": "Udayavani",
-                    "published_at": "2026-12-12T11:02:04+05:30",
-                    "url": "https://udayavani.com/national/class-10-student-dies-after-forced-to-do-squats-for-coming-late-to-school-271033?lang=en",
-                    "summary": "UV ಕನ್ನಡ Get App Android iOS Hyderabad: A 16-year-old student on Friday collapsed and died after allegedly being forced to do squats for arriving late to the school here, police said. The class X student of a private school was allegedly made to do squats though he had a heart…",
-                    "image": "https://d3jde0c4xcko0v.cloudfront.net/production/17-07-26/news/60g4remroi2tredies.webp"
-                },
-                {
-                    "id": "595e0e88e29a",
-                    "headline": "India PM to meet Carney eyeing Canada trade deal as ties warm",
-                    "source": "RFI",
-                    "published_at": "2026-12-12T11:01:46+05:30",
-                    "url": "https://www.rfi.fr/en/international-news/20261212-india-pm-to-meet-carney-eyeing-canada-trade-deal-as-ties-warm",
-                    "summary": "India PM to meet Carney eyeing Canada trade deal as ties warm Ottawa (AFP) – Indian Prime Minister Narendra Modi will head to Ottawa on Saturday looking to wrap up a trade deal with Canadian leader Mark Carney, as the countries seek broader economic ties after a diplomatic rupture.",
-                    "image": "https://s.rfi.fr/media/display/5155e470-f5ed-11f1-94ca-79671445f994/w:1280/p:16x9/6357c047203c41a1a22be32ad91f9a4bd13dc4e5.jpg"
-                },
-                {
-                    "id": "7aec24f36228",
-                    "headline": "Haryana issues advisory on Nipah virus; death of 3 Sirsa residents under scrutiny",
-                    "source": "Udayavani",
-                    "published_at": "2026-12-12T10:56:15+05:30",
-                    "url": "https://udayavani.com/national/haryana-issues-advisory-on-nipah-virus-death-of-3-sirsa-residents-under-scrutiny-376856?lang=en",
-                    "summary": "According to Sirsa District Civil Surgeon Dr Pawan Kumar, Swarn Singh, Meera Devi, Rattan Singh and their other companions were travelling home from Kagaznagar in Telangana on the Jaipur Express. The health department quarantined one woman at her home, while six relatives who had come in contact with the deceased…",
-                    "image": "https://d3jde0c4xcko0v.cloudfront.net/production/07-12-26/news/60g4bnkmxcq4l77niphah%20virus%20(1).webp"
-                },
-                {
-                    "id": "fc4559c078fa",
-                    "headline": "India's space journey in 2026: Missions, major milestones and discoveries",
-                    "source": "Udayavani",
-                    "published_at": "2026-12-12T10:47:01+05:30",
-                    "url": "https://udayavani.com/specials/indias-space-journey-in-2026-missions-major-milestones-and-discoveries-542014?lang=en",
-                    "summary": "From Skyroot Aerospace's entry into orbital launches to new findings from Chandrayaan-3 and Aditya-L1, the year saw progress across different areas of India's space activities. Vikram-I is a small satellite launch vehicle developed to provide commercial launch services. GSLV-F17 launches EOS-05 On September 4, ISRO successfully launched the GSLV-F17 mission…",
-                    "image": "https://d3jde0c4xcko0v.cloudfront.net/production/12-12-26/news/60g41rd8mxjx22i9space%20(10).webp"
-                },
-                {
-                    "id": "a4633e806e6a",
-                    "headline": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
-                    "source": "CleanTechnica",
-                    "published_at": "2026-12-12T10:21:57+05:30",
-                    "url": "https://cleantechnica.com/2026/12/11/xpeng-establishes-hong-kong-rd-centre-for-physical-ai-research-poised-to-be-its-largest-international-rd-centre-and-to-accelerate-global-strategy/",
-                    "summary": "- XPENG officially establishes its Hong Kong R&D Centre at Hong Kong Science Park, aiming to build its largest international R&D hub, leveraging Hong Kong’s advantages as an international research and business hub to anchor its global Physical AI layout.",
-                    "image": "https://cleantechnica.com/wp-content/uploads/2026/12/XPENG-1-scaled.jpg"
-                },
-                {
-                    "id": "a549d5445839",
-                    "headline": "IndiaAI Mission-supported Chariot-1 Foundation Models Launched to Boost Indigenous AI Capabilities",
-                    "source": "DD News",
-                    "published_at": "2026-12-12T09:01:54+05:30",
-                    "url": "https://ddnews.gov.in/en/indiaai-mission-supported-chariot-1-foundation-models-launched-to-boost-indigenous-ai-capabilities/",
-                    "summary": "MeitY Secretary S Krishnan inaugurated the launch and research showcase at Bharat Mandapam in New Delhi, highlighting the country’s growing potential to develop homegrown AI technologies through indigenous research and innovation. Ltd. is among the first four teams selected under the IndiaAI Mission to develop sovereign foundation models.",
+                    "id": "f49877a2c23b",
+                    "headline": "ISRO Announces Free Online Training For Students Who Want To Learn Space Science?",
+                    "source": "NDTV Profit",
+                    "published_at": "2026-12-13T11:18:12+05:30",
+                    "url": "https://www.ndtvprofit.com/education/isro-announces-free-online-training-for-students-who-want-to-learn-space-science-12456902",
+                    "summary": "",
                     "image": ""
                 },
                 {
-                    "id": "8b8929dc19fb",
-                    "headline": "‘Our two countries share strong people-to-people ties’: Canadian FM Anita Anand welcomes PM Modi",
+                    "id": "dc3638234ef9",
+                    "headline": "Video Games Can Slow AI Agents’ Cyberattacks, Tracebit Research Finds",
+                    "source": "UrduPoint",
+                    "published_at": "2026-12-13T11:00:02+05:30",
+                    "url": "https://www.urdupoint.com/technology/en/detail/artificial-intelligence/video-games-can-slow-ai-agents-cyberattacks-tracebit-research-finds-8186.html",
+                    "summary": "",
+                    "image": ""
+                },
+                {
+                    "id": "23edeb5c53d3",
+                    "headline": "\"Great advantage for developing maritime domain awareness\": MEA on Canada joining Information Fusion Centre- Indian Ocean Region",
+                    "source": "ANI News",
+                    "published_at": "2026-12-13T10:39:00+05:30",
+                    "url": "https://www.aninews.in/news/world/us/great-advantage-for-developing-maritime-domain-awareness-mea-on-canada-joining-information-fusion-centre-indian-ocean-region16020261213103934",
+                    "summary": "",
+                    "image": ""
+                },
+                {
+                    "id": "7fae7fd62633",
+                    "headline": "ISRO’s Biggest Milestones in 2026: Complete List of Launches and Upcoming Missions",
+                    "source": "Jagran Josh",
+                    "published_at": "2026-12-13T10:30:00+05:30",
+                    "url": "https://www.jagranjosh.com/general-knowledge/isros-biggest-milestones-in-2026-complete-list-of-launches-and-upcoming-missions-1820014748-1",
+                    "summary": "The Indian Space Research Organisation (ISRO) is working on several major projects, including satellite launches, human spaceflight preparations, space exploration and the development of new launch vehicles.",
+                    "image": "https://img.jagranjosh.com/images/2026/12/13/template/image/ISRO-Biggest-Milestones-in-2026-1797133388257.webp"
+                },
+                {
+                    "id": "70433d9adb0e",
+                    "headline": "The future of work: The human advantage",
+                    "source": "Harvard Kennedy School",
+                    "published_at": "2026-12-13T10:26:07+05:30",
+                    "url": "https://www.hks.harvard.edu/more/hks-magazine/future-work-human-advantage",
+                    "summary": "“Between HKS, the Business School (HBS), and the Graduate School of Education (HGSE), we produce basic and applied research at the intersection of education and the labor market for leaders across education, business, and policy.” Deming has been studying skills, jobs, and education for more than 20 years. says Deming.",
+                    "image": "https://www.hks.harvard.edu/sites/default/files/styles/open_graph_image/public/medium-hero-images/HKS_Future_of_Work_Banner_2560px.jpg?itok=gneboBH0"
+                },
+                {
+                    "id": "0ac358a023bc",
+                    "headline": "Sejong University develops autonomous twin technology to train physical AI in virtual world",
+                    "source": "The Korea Times",
+                    "published_at": "2026-12-13T09:40:04+05:30",
+                    "url": "https://www.koreatimes.co.kr/amp/southkorea/education/20261213/sejong-university-develops-autonomous-twin-technology-to-train-physical-ai-in-virtual-world",
+                    "summary": "Sejong University develops autonomous twin technology to train physical AI in virtual world Technology expected to advance robotics in manufacturing, logistics, defense A research team at Sejong University has developed autonomous twin technology that enables physical artificial intelligence (AI) systems to be trained, tested and optimized in a virtual environment…",
+                    "image": "https://newsimg.koreatimes.co.kr/2026/12/13/890a5754-b748-45f4-8b1f-f028d97203ea.jpg"
+                },
+                {
+                    "id": "cb4ce2370606",
+                    "headline": "$50 billion trade pact, defence cooperation, student mobility: 20 outcomes of PM Modi’s visit as India, Ca",
+                    "source": "The Economic Times",
+                    "published_at": "2026-12-13T09:15:46+05:30",
+                    "url": "https://m.economictimes.com/news/economy/foreign-trade/50-billion-trade-pact-defence-cooperation-student-mobility-20-outcomes-of-pm-modis-visit-as-india-canada-rebuild-ties/articleshow/136693298.cms",
+                    "summary": "According to the Ministry of External Affairs (MEA), the outcomes include the conclusion of negotiations on the Comprehensive Economic Partnership Agreement (CEPA), agreements on customs cooperation, defence and classified information, as well as initiatives to strengthen collaboration in critical sectors and facilitate the movement of students, skilled professionals and businesses.",
+                    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-104746,resizemode-75,msid-136693298/news/economy/foreign-trade/50-billion-trade-pact-defence-cooperation-student-mobility-20-outcomes-of-pm-modis-visit-as-india-canada-rebuild-ties.jpg"
+                },
+                {
+                    "id": "4ec52cf20a27",
+                    "headline": "Rajnath Singh to inaugurate India’s first military drone technology hub at IIT Kanpur",
                     "source": "Telangana Today",
-                    "published_at": "2026-12-12T08:32:20+05:30",
-                    "url": "https://telanganatoday.com/anand-welcomes-modi-to-canada",
-                    "summary": "‘Our two countries share strong people-to-people ties’: Canadian FM Anita Anand welcomes PM Modi Canadian Foreign Minister Anita Anand welcomed Prime Minister Narendra Modi in Toronto, pledging stronger trade, energy and technology cooperation.",
-                    "image": "https://media.telanganatoday.com/wp-content/uploads/2026/12/anand-welcomes-modi-to-canada-0b7b97a7.jpg"
+                    "published_at": "2026-12-13T08:55:44+05:30",
+                    "url": "https://telanganatoday.com/rajnath-singh-to-inaugurate-india-s-first-military-drone-technology-hub-at-iit-kanpur",
+                    "summary": "Home | India | Rajnath Singh To Inaugurate India S First Military Drone Technology Hub At Iit Kanpur Rajnath Singh to inaugurate India’s first military drone technology hub at IIT Kanpur India’s first National Military Drone Technology Hub, with an initial outlay of Rs 500 crore, was scheduled to be…",
+                    "image": "https://media.telanganatoday.com/wp-content/uploads/2026/12/rajnath-singh-to-inaugurate-india-s-first-military-drone-technology-hub-at-iit-k-01784051.jpg"
+                },
+                {
+                    "id": "7673f251a96a",
+                    "headline": "ISRO Invites Applications for Space Training Programme for Students, Check Eligibility and How to Apply",
+                    "source": "Jagran Josh",
+                    "published_at": "2026-12-13T08:25:15+05:30",
+                    "url": "https://www.jagranjosh.com/lite/news/isro-invites-applications-for-space-training-programme-for-students-check-eligibility-and-how-to-apply-189461",
+                    "summary": "The Indian Space Research Organisation (ISRO) has invited Indian colleges, universities and academic institutions to register for the fifth edition of its Space Science and Technology Awareness Training (START) programme 2027. ISRO is inviting applications from academic institutions interested in hosting the programme as nodal centres. ISRO START 2027: Who…",
+                    "image": "https://img.jagranjosh.com/images/2026/12/13/article/image/7sro-1797130454118.jpg"
+                },
+                {
+                    "id": "6115ece2e7c3",
+                    "headline": "Does Indian industry have an appetite for research?",
+                    "source": "The Times of India",
+                    "published_at": "2026-12-13T08:07:00+05:30",
+                    "url": "https://timesofindia.indiatimes.com/india/does-indian-industry-have-an-appetite-for-research/articleshow/136692873.cms",
+                    "summary": "The distinction was about more than where a product is manufactured. It was about who develops the technology, owns the intellectual property and captures the value it creates.But what does it take to achieve Made by India?",
+                    "image": "https://static.toiimg.com/thumb/msid-136692907,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
                 }
             ]
         },
@@ -490,94 +490,94 @@
             "name": "Sports",
             "stories": [
                 {
-                    "id": "23231b3370dd",
-                    "headline": "Shubman Gill reveals his BIGGEST goal; Know here",
-                    "source": "Khel Now",
-                    "published_at": "2026-12-12T13:08:00+05:30",
-                    "url": "https://khelnow.com/cricket/shubman-gill-reveals-biggest-goal-202612",
-                    "summary": "Shubman Gill reveals his BIGGEST goal; Know here (Courtesy : Getty Images) Shubman Gill took over as India’s ODI skipper in October 2025. The Indian Cricket Team are preparing for the 2027 ICC Cricket World Cup, the first under Shubman Gill’s captaincy. Gill also replaced Rohit as India’s ODI captain…",
-                    "image": "https://assets.khelnow.com/news/uploads/2026/12/GettyImages-2286200741-scaled.jpg"
+                    "id": "20c71c410003",
+                    "headline": "December 13 Sports Bulletin: Mitchell Marsh Set To Miss IPL 2027, Manika Batra Gets Married, Barcelona Hit Six",
+                    "source": "myKhel",
+                    "published_at": "2026-12-13T10:12:24+05:30",
+                    "url": "https://www.mykhel.com/more-sports/december-13-sports-bulletin-mitchell-marsh-set-to-miss-ipl-2027-manika-batra-gets-married-barcelo-461593.html",
+                    "summary": "December 13 Sports Bulletin: Mitchell Marsh Set To Miss IPL 2027, Manika Batra Gets Married, Barcelona Hit Six December 13 has brought plenty of action and major developments from across the sporting world, with cricket, football, badminton and table tennis all providing reasons for fans to celebrate, debate and reflect.",
+                    "image": "https://images.mykhel.com/img/2026/12/hockey-5s3-66521797136883.jpg"
                 },
                 {
-                    "id": "78c557c32c90",
-                    "headline": "'India needs to prioritise Paralympics a little bit more': Brisbane 2032 Organising Committee board membe",
-                    "source": "The Times of India",
-                    "published_at": "2026-12-12T12:41:00+05:30",
-                    "url": "https://timesofindia.indiatimes.com/sports/more-sports/others/india-needs-to-prioritise-paralympics-a-little-bit-more-brisbane-2032-organising-committee-board-member-exclusive/articleshow/136674534.cms",
-                    "summary": "Having experienced the Sydney 2000 Paralympic Games as a team official, Smith believes India needs to look beyond its traditional sporting strengths if it wants to build a sustainable Olympic ecosystem. IOA presents India's vision, Amdavad's preparedness to host 2036 Olympics to IOC Smith believes that cannot be achieved through…",
-                    "image": "https://static.toiimg.com/thumb/msid-136674745,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+                    "id": "45be05a6c9ff",
+                    "headline": "\"Can't Fight a Whole World\": Imane Khelif Reveals Struggles Following Olympics Gender Backlash",
+                    "source": "EssentiallySports",
+                    "published_at": "2026-12-13T09:46:00+05:30",
+                    "url": "https://www.essentiallysports.com/olympic-news-can-t-fight-a-whole-world-imane-khelif-reveals-struggles-following-olympics-gender-backlash/",
+                    "summary": "Khelif went on to win gold on August 9, 2024, but the criticism continued. Khelif is not the first female athlete to face questions about her eligibility. The athletics body made her undergo gender verification tests and temporarily stopped her from competing.",
+                    "image": "https://image-cdn.essentiallysports.com/wp-content/uploads/GettyImages-2165115768.jpg"
                 },
                 {
-                    "id": "f9d7ad567ddc",
-                    "headline": "Anthony Joshua defeats Tyson Fury in long-awaited clash to become three-time world champion | Hindustan Times",
-                    "source": "Hindustan Times",
-                    "published_at": "2026-12-12T11:36:00+05:30",
-                    "url": "https://www.hindustantimes.com/sports/others/anthony-joshua-defeats-tyson-fury-in-long-awaited-clash-to-become-three-time-world-champion-101797050978522.html",
-                    "summary": "Shaunak Ghosh is a Content Producer at Hindustan Times with over eight years of experience in print and digital journalism. Before joining Hindustan Times, Shaunak worked as a Senior Sports Correspondent at Times Now for four years covering cricket, football and other major sporting events.",
-                    "image": ""
+                    "id": "2242d8520a73",
+                    "headline": "Latest Sports News Today: India Makes History in Hockey, Cricket, Football and Viral News Fact Check",
+                    "source": "ICC Cricket Schedule",
+                    "published_at": "2026-12-13T09:20:39+05:30",
+                    "url": "https://www.icccricketschedule.com/latest-sports-news-today-india-makes-history-in-hockey-cricket-football-and-viral-news-fact-check/",
+                    "summary": "From India's cricketing performances to the latest international football headlines, the sporting world continues to generate excitement, debate and viral social media discussions. Indian Men's and Women's Hockey Teams Create History Historic double victory One of the biggest positive stories for Indian sports fans comes from hockey. India won all…",
+                    "image": "https://img.icccricketschedule.com/uploads/images/202612/latest-sports-news-today_1200x675_d236a4.jpg"
                 },
                 {
-                    "id": "385731bf95c1",
-                    "headline": "From a 90-year-old educator to a 16-year-old world champion: Pune celebrates ten inspiring changemakers at Leaders Day 2026",
-                    "source": "TheWire.in",
-                    "published_at": "2026-12-12T10:56:28+05:30",
-                    "url": "https://m.thewire.in/article/ptiprnews/from-a-90-year-old-educator-to-a-16-year-old-world-champion-pune-celebrates-ten-inspiring-changemakers-at-leaders-day-2026/amp?utm=relatedarticles",
-                    "summary": "CEO Clubs India Pune Chapter honours ten extraordinary individuals whose work across sports, education, social impact, performing arts and business is making a difference in society. Pune (Maharashtra) [India], December 12: What does leadership look like?",
-                    "image": ""
-                },
-                {
-                    "id": "8ae7d2db9f72",
-                    "headline": "'Could lose temper over small matters': Gautam Gambhir's former coach recalls his angry side",
-                    "source": "The Times of India",
-                    "published_at": "2026-12-12T10:33:00+05:30",
-                    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/could-lose-temper-over-small-matters-gautam-gambhirs-former-coach-recalls-his-angry-side/articleshow/136672779.cms",
-                    "summary": "Former India cricketer Balwinder Singh Sandhu has revealed that Gautam Gambhir could lose his temper over small issues even during his early days as a cricketer. The team selection for the series came under criticism, particularly the decision to leave Mohammed Siraj out of both Tests. They will not be…",
-                    "image": "https://static.toiimg.com/thumb/msid-136672862,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
-                },
-                {
-                    "id": "d0fa9a6f67b7",
-                    "headline": "Big Bash League's India debut about more than cricket: Why Chennai is special",
-                    "source": "The Times of India",
-                    "published_at": "2026-12-12T10:05:00+05:30",
-                    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/big-bash-leagues-india-debut-about-more-than-cricket-why-chennai-is-special/articleshow/136672419.cms",
-                    "summary": "Six-time champions and defending title-holders Perth Scorchers will take on Melbourne Renegades in the season’s opening match on Saturday, bringing Australia’s premier T20 league to India for the first time. The league’s India debut has more on its agenda than just the sport, with Cricket Australia looking to tap into…",
-                    "image": "https://static.toiimg.com/thumb/msid-136672461,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
-                },
-                {
-                    "id": "4eabb297c32f",
-                    "headline": "EMW Global Signs Kuldeep Yadav to Expand Cricket Representation and Global Brand Opportunities",
-                    "source": "Sportscape Magazine",
-                    "published_at": "2026-12-12T09:57:46+05:30",
-                    "url": "https://www.sportscapemagazine.com/blog/emw-global-partners-with-kuldeep-yadav",
-                    "summary": "EMW Global Signs Kuldeep Yadav to Expand Cricket Representation and Global Brand Opportunities EMW Global signs Kuldeep Yadav to grow his international profile, secure brand partnerships and explore opportunities connecting cricket and football. In the recent sports business report, EMW Global has signed a partnership with the Indian star left-arm…",
-                    "image": "https://www.sportscapemagazine.com/_next/image?url=https%3A%2F%2Fcpbmehsalmelyeloaejn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fpost-media%2Frahul%2520nam%2F1797047011395-po7zul.jpg&w=1200&q=75"
-                },
-                {
-                    "id": "d7fc2ea73a8d",
-                    "headline": "Indian sport needs its stars, and Gambhir must accept their value",
-                    "source": "Business Standard",
-                    "published_at": "2026-12-12T09:30:19+05:30",
-                    "url": "https://www.business-standard.com/opinion/editorial/indian-sport-needs-its-stars-and-gambhir-must-accept-their-value-126121101347_1.html",
-                    "summary": "",
-                    "image": ""
-                },
-                {
-                    "id": "9b3219e82b23",
-                    "headline": "Tan Pearly / Thinaah Muralitharan vs Yuki Fukushima / Mayu Matsumoto (Women's) — Result, World Tour Finals",
-                    "source": "IndiaSportsHub",
-                    "published_at": "2026-12-12T09:25:20+05:30",
-                    "url": "https://www.indiasportshub.com/scores/6b1c2ba6400540c294232d8a",
-                    "summary": "International · Badminton World Tour Finals Tan Pearly / Thinaah Muralitharan vs Yuki Fukushima / Mayu Matsumoto (Women's): Semi Final of World Tour Finals (Badminton) on 20 Dec 2025 in World. Yuki Fukushima / Mayu Matsumoto won 2–0. Tan Pearly / Thinaah Muralitharan Malaysia · MAS Yuki Fukushima / Mayu…",
-                    "image": ""
-                },
-                {
-                    "id": "ec449ee46baf",
-                    "headline": "4 Badminton Players Who Have Won the World Tour Finals With Different Doubles Partners",
+                    "id": "5447aacb8f76",
+                    "headline": "Nicola Carey: Profile, Age, Career Stats, Cricket Journey, Records and More",
                     "source": "Sports Digest",
-                    "published_at": "2026-12-12T08:00:34+05:30",
-                    "url": "https://sportsdigest.in/badminton-players-who-won-world-tour-finals-with-different-doubles-partners/229651/",
+                    "published_at": "2026-12-13T08:00:25+05:30",
+                    "url": "https://sportsdigest.in/nicola-carey-profile/231025/",
                     "summary": "",
                     "image": ""
+                },
+                {
+                    "id": "dcf8e7f5198d",
+                    "headline": "IND vs SL 1st ODI Live Streaming: When and where to watch India vs Sri Lanka live on TV and online?",
+                    "source": "India.com",
+                    "published_at": "2026-12-13T07:34:29+05:30",
+                    "url": "https://www.india.com/sports/cricket/ind-vs-sl-2026-live-streaming-info-1st-odi-match-at-aca-vdca-cricket-stadium-visakhapatnam-13-dec-when-where-how-to-watch-india-vs-sri-lanka-live-score-tv-telecast-online-8552707/amp/",
+                    "summary": "IND vs SL 1st ODI Live Streaming: When and where to watch India vs Sri Lanka live on TV and online? India take on Sri Lanka in the first ODI on December 13.",
+                    "image": "https://s3.india.com/wp-content/uploads/2026/12/India-vs-Sri-Lanka-live-streaming.jpg"
+                },
+                {
+                    "id": "a6cd9ab83a08",
+                    "headline": "Lakshya Sen's impressive run ends in semifinals as India draw blank at BWF World Tour Finals",
+                    "source": "India's News.Net",
+                    "published_at": "2026-12-13T06:17:00+05:30",
+                    "url": "https://www.indiasnews.net/news/279500285/lakshya-sen-impressive-run-ends-in-semifinals-as-india-draw-blank-at-bwf-world-tour-finals",
+                    "summary": "The 11th-ranked Sen went down 11-21, 12-21 against world No. The defeat was Sen's seventh in 11 meetings against Antonsen, although the Indian had won their previous encounter earlier in the group stage. Earlier, two-time Olympic medallist PV Sindhu had also exited the tournament following the group stage.",
+                    "image": "https://chitra-api.kreatio.com/api/v1/wps/b533523/9f7cc394-ae56-42d7-abac-17a872f8ae76/0/ANI-20261212175245-600x315.jpg"
+                },
+                {
+                    "id": "41f77dfc7caf",
+                    "headline": "Hyderabad to host India's 8th RYP national pickleball ranking championship",
+                    "source": "ThePickleBase",
+                    "published_at": "2026-12-13T05:54:19+05:30",
+                    "url": "https://www.thepicklebase.com/news/ryp-pickleball-national-ranking-championship-telangana-2026",
+                    "summary": "India's 8th RYP Pickleball National Ranking Championship comes to Hyderabad, Telangana, from Friday 18 to Sunday 20 December 2026. The All India Pickleball Association (AIPA) is organising it with the Telangana state association. Telangana Today expects it to be one of the largest national ranking competitions in Indian pickleball.",
+                    "image": "https://images.thepicklebase.com/ryp-pickleball-national-ranking-championship-telangana-2026/ryp-pickleball-national-ranking-championship-telangana-2026-hero.webp"
+                },
+                {
+                    "id": "8f0951b9dda6",
+                    "headline": "Women in Blue :India Women’s squad Announced for T20 World Cup 2026",
+                    "source": "News On AIR",
+                    "published_at": "2026-12-13T05:31:51+05:30",
+                    "url": "https://newsonair.gov.in/women-in-blue-india-womens-squad-announced-for-t20-world-cup-2026/",
+                    "summary": "Harmanpreet Kaur will lead the side, with Smriti Mandhana named as vice-captain. India’s 15-member squad features a strong batting lineup, including Shafali Verma, Jemimah Rodrigues, Bharti Fulmali, and Richa Ghosh.",
+                    "image": ""
+                },
+                {
+                    "id": "aa4aab8f5b22",
+                    "headline": "Vietnam National Sports Games 2026 draw 29,828 spectators, badminton leads",
+                    "source": "懂球帝",
+                    "published_at": "2026-12-13T04:47:00+05:30",
+                    "url": "https://m.dongqiudi.com/en/news/411336",
+                    "summary": "Vietnam National Sports Games 2026 draw 29,828 spectators, badminton leads Live StreamsLive ScoresTV GuideLatest News - Badminton topped attendance with 5,718, followed by basketball 4,813, indoor volleyball 4,790 and tennis 3,040. - The Games portal logged 31,004 active users and 84,450 page views from October 21 to December 1.",
+                    "image": "https://cdn2.tuoitre.vn/471584752817336320/2026/12/6/final-do-hoa-1-17965614423331915565438.png"
+                },
+                {
+                    "id": "1f48da44c2d5",
+                    "headline": "Gaffney's Kendaris \"Peanut\" Bailey named South Carolina Mr. Football for 2026",
+                    "source": "懂球帝",
+                    "published_at": "2026-12-13T04:32:00+05:30",
+                    "url": "https://m.dongqiudi.com/en/news/411250",
+                    "summary": "Gaffney's Kendaris \"Peanut\" Bailey named South Carolina Mr. Football for 2026 Live StreamsLive ScoresTV GuideLatest News - Kendaris \"Peanut\" Bailey of Gaffney won South Carolina's Mr. Football award at halftime of the Touchstone Energy Bowl. \"It feels amazing,\" Bailey said after winning the award.",
+                    "image": "https://m.dongqiudi.com/_zb/og/af.png"
                 }
             ]
         },
@@ -586,94 +586,94 @@
             "name": "Environment",
             "stories": [
                 {
-                    "id": "308f7cc523d4",
-                    "headline": "Guyana advances ocean governance with accession to UN high-seas biodiversity agreement",
-                    "source": "Guyana Chronicle",
-                    "published_at": "2026-12-12T12:45:48+05:30",
-                    "url": "https://guyanachronicle.com/2026/12/12/guyana-advances-ocean-governance-with-accession-to-un-high-seas-biodiversity-agreement/",
+                    "id": "dec2897f03bc",
+                    "headline": "Sand artist Sudarsan Pattnaik receives Lifetime Achievement Award at Swiss International Art and Culture Awards 2026",
+                    "source": "India's News.Net",
+                    "published_at": "2026-12-13T11:47:45+05:30",
+                    "url": "https://www.indiasnews.net/news/279500802/sand-artist-sudarsan-pattnaik-receives-lifetime-achievement-award-at-swiss-international-art-and-culture-awards-2026",
+                    "summary": "Lucerne [Switzerland], December 13 (ANI): Internationally acclaimed Indian sand artist and Padma Shri awardee Sudarsan Pattnaik has been honoured with the prestigious Swiss International Art and Culture Awards 2026 Lifetime Achievement Award at a special ceremony held today in Lucerne, Switzerland.",
+                    "image": "https://chitra-api.kreatio.com/api/v1/wps/178db0e/a943eb77-4824-4bd9-90cc-2f26ca537bb8/0/ANI-20261213030422-600x315.jpg"
+                },
+                {
+                    "id": "05c35765ce0a",
+                    "headline": "Samajwadi Party should seek forgiveness from women for past wrongs, says Yogi Adityanath | Hindustan Times",
+                    "source": "Hindustan Times",
+                    "published_at": "2026-12-13T07:51:30+05:30",
+                    "url": "https://www.hindustantimes.com/cities/lucknow-news/samajwadi-party-should-seek-forgiveness-from-women-for-past-wrongs-says-yogi-adityanath-101797105581118-amp.html",
+                    "summary": "Accusing the Samajwadi Party and the Congress of obstructing women’s political rights for the last 30 years, Adityanath said: “Whenever the proposal to grant representation to women in Parliament and legislative assemblies was raised, the SP and Congress opposed it.",
+                    "image": ""
+                },
+                {
+                    "id": "8b1c7268cb51",
+                    "headline": "Come back home, we will meet on streets: Hafiz to Hasina",
+                    "source": "New Age BD",
+                    "published_at": "2026-12-13T06:32:16+05:30",
+                    "url": "https://www.newagebd.net/post/politics/308935/articlelist/45/environment-climate-change",
                     "summary": "",
                     "image": ""
                 },
                 {
-                    "id": "0bcaecc03005",
-                    "headline": "Ganga Water Treaty: Why India and Bangladesh Need a New Agreement",
-                    "source": "Vajiram & Ravi",
-                    "published_at": "2026-12-12T11:53:42+05:30",
-                    "url": "https://vajiramandravi.com/current-affairs/ganga-water-treaty/",
-                    "summary": "Ganga Water Treaty Latest News - The Treaty on Sharing of the Ganga/Ganges Water at Farakka, signed by India and Bangladesh on December 12, 1996, lapsed on December 12, 2026 after completing its 30-year term. Divergent Priorities: India vs Bangladesh - India wants: updated hydrological data, flexibility, periodic review, and…",
-                    "image": "https://vajiramias.sgp1.cdn.digitaloceanspaces.com/wp/current-affairs/2026/11/04113029/Ganga-Water-Treaty-2026.webp?v=1793772028"
+                    "id": "7cea962b6526",
+                    "headline": "Adani project row: Devendra Fadnavis says 100% company fault, orders probe",
+                    "source": "The Indian Express",
+                    "published_at": "2026-12-13T05:30:28+05:30",
+                    "url": "https://indianexpress.com/article/cities/pune/adani-green-energy-tarali-project-wildlife-clearance-probe-devendra-fadnavis-11003298/",
+                    "summary": "",
+                    "image": ""
                 },
                 {
-                    "id": "a8ab93711750",
-                    "headline": "IIM Visakhapatnam Hosts CRISP 2026 Conference on Responsible Innovation and Sustainability",
-                    "source": "Hello Vizag",
-                    "published_at": "2026-12-12T08:36:19+05:30",
-                    "url": "https://news.hellovizag.in/iim-visakhapatnam-hosts-crisp-2026-conference-on-responsible-innovation-and-sustainability",
-                    "summary": "The Indian Institute of Management Visakhapatnam (IIMV) hosted the third edition of the Case Conference on Responsible Innovations and Sustainability Practices (CRISP 2026) on December 8, 2026. Organised by the institute's Centre for Responsible Management Education (CRME), the hybrid conference was held under the theme \"Innovate for Impact: Business Cases…",
-                    "image": "https://pub-6637fac653e84bcf92528aee66112f75.r2.dev/news/zzqtZtzdtxSb5KgUkoSL4cfSnmWprVF2QtDTGFOS.png"
+                    "id": "f4d8ee644351",
+                    "headline": "Connecting international scientific knowledge to promote sustainable development.",
+                    "source": "Vietnam.vn",
+                    "published_at": "2026-12-13T01:39:39+05:30",
+                    "url": "https://www.vietnam.vn/en/ket-noi-tri-thuc-khoa-hoc-quoc-te-thuc-day-phat-trien-ben-vung",
+                    "summary": "Connecting international scientific knowledge to promote sustainable development. On the morning of December 12th, in Da Nang, the Department of Science and Technology, in collaboration with the Association of Agricultural Technology of Southeast Asia (AATSEA) and international partners, organized the opening ceremony of the 14th International Conference on “Integrating Science…",
+                    "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/12/1797052215302_article-img_id-4681139-t-1797051392199.jpeg"
                 },
                 {
-                    "id": "1735a741e07f",
-                    "headline": "Antarctica is far, its climate story isn’t",
-                    "source": "The Statesman",
-                    "published_at": "2026-12-12T08:30:00+05:30",
-                    "url": "https://www.thestatesman.com/opinion/antarctica-is-far-its-climate-story-isnt-1503673647.html",
-                    "summary": "It is an important part of the Southern Ocean and plays a significant role in the formation of sea ice and extremely cold, dense water that sinks to great depths and contributes to the global ocean circulation system.",
-                    "image": "https://www.thestatesman.com/wp-content/uploads/2018/12/nasa-QT.jpg"
-                },
-                {
-                    "id": "97584b5e9a1f",
-                    "headline": "A South London river is being brought back to life after decades of pollution and habitat damage; a 1.4-k",
+                    "id": "1dcee4081c45",
+                    "headline": "‘Nashia Da Ant’: Harsimrat gives NDA a new name",
                     "source": "The Times of India",
-                    "published_at": "2026-12-12T07:00:00+05:30",
-                    "url": "https://timesofindia.indiatimes.com/science/nature/a-south-london-river-is-being-brought-back-to-life-after-decades-of-pollution-and-habitat-damage-a-1-4-km-restoration-project-aims-to-reconnect-wildlife-habitats/articleshow/136527471.cms",
-                    "summary": "A restoration project is under way along the Upper River Cray in South London, where pollution, changes to the river's course and damaged habitats have affected its ability to support wildlife.",
-                    "image": "https://static.toiimg.com/thumb/msid-136527703,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+                    "published_at": "2026-12-13T01:01:00+05:30",
+                    "url": "https://timesofindia.indiatimes.com/city/chandigarh/nashia-da-ant-harsimrat-gives-nda-a-new-name/articleshow/136687075.cms",
+                    "summary": "Bathinda: Harsimrat Kaur Badal on Saturday accused the Aam Aadmi Party (AAP) govt of patronising the drug trade and gangsters in Punjab , saying the SAD-BJP alliance would end the menace if voted to power in 2027.",
+                    "image": "https://static.toiimg.com/thumb/msid-136687074,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
                 },
                 {
-                    "id": "90a14d31c922",
-                    "headline": "Firms flag climate risks, but workforce unprepared",
-                    "source": "The Times of India",
-                    "published_at": "2026-12-12T05:59:00+05:30",
-                    "url": "https://timesofindia.indiatimes.com/city/mumbai/firms-flag-climate-risks-but-workforce-unprepared/articleshow/136665375.cms",
-                    "summary": "Mumbai: Most Indian businesses recognise the need to prepare for climate change, but few equip their workforce to plan for and respond to climate contingencies and sustainability transitions, a study has found. ‘The State of India’s Climate Workforce Readiness 2026’ is the first structured assessment of climate workforce readiness in…",
-                    "image": "https://static.toiimg.com/thumb/msid-136665373,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+                    "id": "1b5c9cb04872",
+                    "headline": "India positions CDRI as key global platform for climate-resilient infrastructure at COP31",
+                    "source": "DD News",
+                    "published_at": "2026-12-13T00:08:33+05:30",
+                    "url": "https://ddnews.gov.in/en/india-positions-cdri-as-key-global-platform-for-climate-resilient-infrastructure-at-cop31/",
+                    "summary": "India on Wednesday called for stronger international cooperation to develop disaster-resilient infrastructure and translate global climate commitments into practical action, with Union Minister for Environment, Forest and Climate Change Bhupender Yadav highlighting the role of the Coalition for Disaster Resilient Infrastructure (CDRI) as a key global platform.",
+                    "image": ""
                 },
                 {
-                    "id": "1506ff78a9d4",
-                    "headline": "Widespread rain lashes Punjab; dense fog likely till Dec 15",
-                    "source": "The Times of India",
-                    "published_at": "2026-12-12T05:41:00+05:30",
-                    "url": "https://timesofindia.indiatimes.com/city/chandigarh/widespread-rain-lashes-punjab-dense-fog-likely-till-dec-15/articleshow/136665262.cms",
-                    "summary": "Bathinda : Widespread rainfall was recorded across 22 districts of Punjab , with Kapurthala being the only exception, during the 24-hour period ending Friday morning. The state received 4.3mm of rainfall against the normal of 0.1mm.",
-                    "image": "https://static.toiimg.com/thumb/msid-136665258,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+                    "id": "b4c86a52d7d5",
+                    "headline": "BRICS Environment Ministers unveil four compendiums on sustainable environmental practices",
+                    "source": "DD News",
+                    "published_at": "2026-12-13T00:08:27+05:30",
+                    "url": "https://ddnews.gov.in/en/brics-environment-ministers-unveil-four-compendiums-on-sustainable-environmental-practices/",
+                    "summary": "Union Minister for Environment, Forest and Climate Change Bhupender Yadav, along with heads of delegations from BRICS member countries, on Tuesday unveiled four knowledge compendiums prepared by the BRICS Environment Working Group at the 12th BRICS Environment Ministers’ Meeting held in New Delhi under India’s BRICS 2026 Chairship.",
+                    "image": ""
                 },
                 {
-                    "id": "1e44fa3a0bd3",
-                    "headline": "A Sustainable Systems Guide For Speeding Up Solutions To Climate Change, Other Global Crises",
-                    "source": "Eurasia Review",
-                    "published_at": "2026-12-12T05:03:24+05:30",
-                    "url": "https://www.eurasiareview.com/12122026-a-sustainable-systems-guide-for-speeding-up-solutions-to-climate-change-other-global-crises/",
-                    "summary": "A Sustainable Systems Guide For Speeding Up Solutions To Climate Change, Other Global Crises Key Takeaways: - University of Michigan researchers, led by Greg Keoleian, publish a framework in Environmental Science & Technology arguing that meeting basic human needs while reaching net-zero emissions within 25 years requires rapid alignment of…",
-                    "image": "https://www.eurasiareview.com/wp-content/uploads/2018/12/b-85-e1688946474645.jpg"
+                    "id": "64b258266017",
+                    "headline": "Explainer: What is regenerative agriculture and why does India need it?",
+                    "source": "DD News",
+                    "published_at": "2026-12-13T00:08:08+05:30",
+                    "url": "https://ddnews.gov.in/en/explainer-what-is-regenerative-agriculture-and-why-does-india-need-it/",
+                    "summary": "This is where regenerative agriculture comes in. What is regenerative agriculture? The approach seeks to rebuild soil fertility, improve water retention, support biodiversity and strengthen the natural systems on which agriculture depends. Why does India need regenerative agriculture?",
+                    "image": ""
                 },
                 {
-                    "id": "3b7f098b87af",
-                    "headline": "GEF Grants Colombia US$13.7M for the BioSur Conservation Corridor",
-                    "source": "ColombiaOne.com",
-                    "published_at": "2026-12-12T03:35:00+05:30",
-                    "url": "https://colombiaone.com/2026/12/11/colombia-biosur-biodiversity-conservation-project/",
-                    "summary": "The GEF–BioSur project, backed by a US$13.7 million grant from the Global Environment Facility (GEF), seeks to strengthen biodiversity protection, climate resilience, and sustainable economic development in Nariño and Alto Putumayo. A conservation corridor connecting three ecosystems The BioSur corridor seeks to strengthen ecological and cultural connections across southwestern Colombia.",
-                    "image": "https://colombiaone.com/wp-content/uploads/2026/12/La-Cocha-Lake-By-Gersonparra11-CC-BY-SA-3.0.jpg"
-                },
-                {
-                    "id": "72d1b1b303d7",
-                    "headline": "World Mountain Day: Protecting Peaks",
-                    "source": "The Kashmir Horizon",
-                    "published_at": "2026-12-12T02:42:27+05:30",
-                    "url": "https://thekashmirhorizon.com/2026/12/12/world-mountain-day-protecting-peaks/",
-                    "summary": "Every year, World Mountain Day is observed on 11 December to highlight the importance of mountains, create awareness about the challenges faced by mountain communities and encourage collective efforts for the conservation and sustainable development of mountain ecosystems.",
-                    "image": "https://thekashmirhorizon.com/wp-content/uploads/Guest.jpg"
+                    "id": "a2c835e8de41",
+                    "headline": "Connecting the Himalayas and the Bay of Bengal: Reimagining the Bangladesh-Bhutan strategic partnership",
+                    "source": "The Daily Star",
+                    "published_at": "2026-12-12T23:40:45+05:30",
+                    "url": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/connecting-the-himalayas-and-the-bay-bengal-reimagining-the-bangladesh-bhutan-strategic-partnership-4359121",
+                    "summary": "Connecting the Himalayas and the Bay of Bengal: Reimagining the Bangladesh-Bhutan strategic partnership A country's geopolitical importance does not necessarily depend on its territorial expanse, population, military might or economic power. The occasion holds particular significance for Bangladesh, as we celebrated the 55th anniversary of Bhutan's recognition of our independence…",
+                    "image": ""
                 }
             ]
         },
@@ -682,94 +682,94 @@
             "name": "Society",
             "stories": [
                 {
-                    "id": "a7baf188fff5",
-                    "headline": "Modi in Canada: India's Economic Rise | Jeevan Utsah News",
-                    "source": "jeevanutsahnews.in",
-                    "published_at": "2026-12-12T13:04:30+05:30",
-                    "url": "https://jeevanutsahnews.in/en/news/modi-canada-economic-rise/?language_id=1",
-                    "summary": "",
-                    "image": "https://backend.jeevanutsahnews.in/storage/news/upDmog65LojkpktgMuR8bDFmKt4PCRtyhQwx6uLC.jpg"
+                    "id": "7c28fd4cc28f",
+                    "headline": "NMC doubles medical teachers’ training programme to one year; mandates institutional projects",
+                    "source": "The Times of India",
+                    "published_at": "2026-12-13T11:22:00+05:30",
+                    "url": "https://timesofindia.indiatimes.com/india/nmc-doubles-medical-teachers-training-programme-to-one-year-mandates-institutional-projects/articleshow/136694812.cms",
+                    "summary": "NEW DELHI: In a move aimed at improving the quality of medical education, the National Medical Commission (NMC) has doubled the duration of its Advance Course in Medical Education (ACME) from six months to one year, making institutional projects and continuous academic participation mandatory for medical college faculty.The revised programme…",
+                    "image": "https://static.toiimg.com/thumb/msid-136694941,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
                 },
                 {
-                    "id": "287ffc318966",
-                    "headline": "Jamini Bala Lahkar - A tribute - The Sentinel",
-                    "source": "The Sentinel - of this Land, for its People",
-                    "published_at": "2026-12-12T12:07:59+05:30",
-                    "url": "https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/jamini-bala-lahkar-a-tribute",
-                    "summary": "",
-                    "image": ""
+                    "id": "70e50288a6b4",
+                    "headline": "India Is Producing Global Talent, but Is It Preparing Global Communicators?",
+                    "source": "Countercurrents",
+                    "published_at": "2026-12-13T11:10:21+05:30",
+                    "url": "https://countercurrents.org/2026/12/india-is-producing-global-talent-but-is-it-preparing-global-communicators/",
+                    "summary": "Preparing Indian workers to access those opportunities is another. As many as 43.9 per cent of surveyed employers (https://www.mhlw.go.jp/stf/newpage_73019.html) identified communication difficulties associated with Japanese language proficiency and related factors as a challenge in employing foreign workers. Japan’s Specified Skilled Worker programme (https://www.ssw.go.jp/en/about/step/) also demonstrates the institutional recognition of linguistic…",
+                    "image": "https://countercurrents.org/wp-content/uploads/2026/12/German.jpg"
                 },
                 {
-                    "id": "565fc32ee80d",
-                    "headline": "UN Security Council: Concern Over Terrorist Groups and Taliban Interference in Humanitarian Aid Operations",
-                    "source": "8AM Media",
-                    "published_at": "2026-12-12T11:12:08+05:30",
-                    "url": "https://8am.media/eng/security-council-terrorist-groups-taliban-interference/",
-                    "summary": "Representatives of several countries expressed concern about the Taliban’s continued restrictions on women, the activities of terrorist groups, widespread human rights violations and Taliban interference in staff hiring at organizations and in humanitarian work.",
-                    "image": "https://8am.media/eng/wp-content/uploads/2026/12/security-council-aid-distribution.webp"
+                    "id": "abc76594b06e",
+                    "headline": "Socialism as the Future: Reimagining the Left in India and the World",
+                    "source": "Countercurrents",
+                    "published_at": "2026-12-13T10:41:58+05:30",
+                    "url": "https://countercurrents.org/2026/12/socialism-as-the-future-reimagining-the-left-in-india-and-the-world/",
+                    "summary": "Baby’s recent intervention on socialism in Indian conditions in Countercurrents.org is a significant contribution to the ideological and strategic debates confronting the contemporary Indian Left (M A Baby, Socialism in Indian Conditions, 8 December 2026).Written against the backdrop of serious electoral setbacks suffered by the communist movement, the article refuses…",
+                    "image": "https://countercurrents.org/wp-content/uploads/2026/12/Communism.jpg"
                 },
                 {
-                    "id": "eade379e7e8e",
-                    "headline": "NEO MBBS Students Clinical Boot Camp at GSL Medical Hospital By NEO | RTV #NEOMedical #MBBSStudents #ClinicalBootCamp #GSLMedicalHospital #GSLHospital #MedicalEducation #FutureDoctors #MBBSLife #MedicalTraining #HealthcareNews",
+                    "id": "fd2e36091692",
+                    "headline": "Rasuwa-Bhotekoshi Flood Causes Severe Damage to Infrastructure and Cultural Heritage",
+                    "source": "Ratopati",
+                    "published_at": "2026-12-13T10:41:14+05:30",
+                    "url": "https://english.ratopati.com/story/90708/floods-wash-away-nearly-3000-houses-destroy-28-schools-and-7-health-institutions-reconstruction-will-cost-555-billion",
+                    "summary": "The Rasuwa-Bhotekoshi flood has severely impacted the housing, education, health, and cultural heritage of thousands of citizens. According to the PDNA report, the social sector, including housing, health, nutrition, education, culture, and heritage, has suffered a total loss and damage amounting to NPR 39.86 billion. Housing and settlements have been…",
+                    "image": "https://npcdn.ratopati.com/media/news/rasuwa-bhotekoshi-trishuli-flood_npl-(4)_dqxgrzoifi_hjSXfoLzWu.webp"
+                },
+                {
+                    "id": "0fc54bfc5a50",
+                    "headline": "After decades in darkness, Maoist-hit village in MP's Balaghat gets electricity as 5km power line cuts th",
+                    "source": "The Times of India",
+                    "published_at": "2026-12-13T10:03:00+05:30",
+                    "url": "https://timesofindia.indiatimes.com/city/bhopal/after-decades-in-darkness-remote-maoist-hit-village-in-mps-balaghat-gets-electricity-as-5km-power-line-cuts-through-dense-forest/articleshow/136693864.cms",
+                    "summary": "BHOPAL: Nearly 200 residents of Keradehi, a remote village in Madhya Pradesh’s Balaghat district that remained without electricity for decades, will see their homes lit by electric bulbs for the first time on Sunday.",
+                    "image": "https://static.toiimg.com/thumb/msid-136693945,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+                },
+                {
+                    "id": "b195ec9ea809",
+                    "headline": "Madhya Pradesh launches year-long ‘Mission Muskaan’ to tackle maternal and child deaths in Balaghat",
+                    "source": "The Times of India",
+                    "published_at": "2026-12-13T10:00:00+05:30",
+                    "url": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-launches-year-long-mission-muskaan-to-tackle-maternal-and-child-deaths-in-balaghat/articleshow/136693823.cms",
+                    "summary": "The initiative, launched on November 27, comes against the backdrop of child deaths reported from some areas and concerns over access to basic health and nutrition services in remote settlements. Officers and employees are going door-to-door to identify every child who needs healthcare, nutrition, education or any other support.",
+                    "image": "https://static.toiimg.com/thumb/msid-136693923,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+                },
+                {
+                    "id": "c997c738c178",
+                    "headline": "NMC revises ACME guidelines, extends programme duration to one year from 2027",
+                    "source": "The Times of India",
+                    "published_at": "2026-12-13T08:31:00+05:30",
+                    "url": "https://timesofindia.indiatimes.com/education/news/nmc-revises-acme-guidelines-extends-programme-duration-to-one-year-from-2027/articleshow/136693074.cms",
+                    "summary": "The National Medical Commission (NMC) has revised the guidelines for its Advanced Course in Medical Education (ACME), extending the programme duration from six months to one year from 2027. The revised guidelines have specified the eligibility requirements for faculty members who wish to join the programme.",
+                    "image": "https://static.toiimg.com/thumb/msid-136693156,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+                },
+                {
+                    "id": "835ad95ef610",
+                    "headline": "Repeal Of The Anti-Religious Conversion Law In Karnataka Raises Hopes, But The Road Ahead Is Hard - Analysis",
+                    "source": "Eurasia Review",
+                    "published_at": "2026-12-13T07:56:40+05:30",
+                    "url": "https://www.eurasiareview.com/13122026-repeal-of-the-anti-religious-conversion-law-in-karnataka-raises-hopes-but-the-road-ahead-is-hard-analysis/",
+                    "summary": "Repeal Of The Anti-Religious Conversion Law In Karnataka Raises Hopes, But The Road Ahead Is Hard – Analysis Key Takeaways: - Karnataka’s Congress government has begun repealing the 2022 Protection of Right to Freedom of Religion Act, which critics say was used to target Christians and other minorities under vague…",
+                    "image": "https://www.eurasiareview.com/wp-content/uploads/2026/08/a-213.jpeg"
+                },
+                {
+                    "id": "ebecf9037235",
+                    "headline": "RTV Digital. . AUDISANKARA Deemed To Be University | GUDUR, NELLORE | ANAESTHESIA | RADIOLOGY CARDIO | RTV",
                     "source": "Facebook",
-                    "published_at": "2026-12-12T09:22:07+05:30",
-                    "url": "https://www.facebook.com/RTVTeluguDigital/videos/neo-mbbs-students-clinical-boot-camp-at-gsl-medical-hospital-by-neo-rtv-neomedic/2463877934438519/",
-                    "summary": "",
-                    "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t15.5256-10/961310842_1765089005039143_5942716394177661449_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=t5MHuUFnPvgQ7kNvwG98lw9&_nc_oc=AdqJeT7JhyesRf41EopWYCDic1Tjq9Zf3rX3738jFmk_LfE5mHo0oGVaWyAyQ3xRbw8&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=vTGEeEM0UihvGOAI3QSvqg&_nc_ss=7b30f&oh=00_AQXCSc84dyDTl5V0BVLxSKTpdE0Wh1zY8Ptis0NBlIgyMQ&oe=6B22CA72"
-                },
-                {
-                    "id": "9e009e57f27d",
-                    "headline": "Odisha: CM Mohan Charan Majhi unveils six-point roadmap to achieve $500 billion economy by 2036",
-                    "source": "Dailyhunt",
-                    "published_at": "2026-12-12T09:09:07+05:30",
-                    "url": "https://m.dailyhunt.in/news/india/english/ani+english-epaper-anieng/odisha+cm+mohan+charan+majhi+unveils+sixpoint+roadmap+to+achieve+500+billion+economy+by+2036-newsid-n736540080",
-                    "summary": "Bhubaneswar (Odisha) [India], December 12 (ANI): Odisha Chief Minister Mohan Charan Majhi unveiled a six-point development roadmap targeting a $500 billion economy by 2036 and a $1.5 trillion economy by 2047, while inaugurating the second edition of ' Vikash Manthan 2.0' at Lok Seva Bhawan Convention Centre in Bhubaneswar.",
-                    "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/20/9b/b6/209bb691d8011aa3b0692035e4a5cc7af2db79ca9ee0dfbd89545fbe44a2c5e2.webp"
-                },
-                {
-                    "id": "a8b9b06fadfb",
-                    "headline": "NFL teams begin signing spree ahead of December 26 auction",
-                    "source": "The Kathmandu Post",
-                    "published_at": "2026-12-12T08:54:36+05:30",
-                    "url": "https://kathmandupost.com/sports/2026/12/12/nfl-teams-begin-signing-spree-ahead-of-december-26-auction",
-                    "summary": "Chemjong has been signed as the marquee player by Dharan Bulls FC for the first season of the Nepal Football League (NFL), which kicks off on February 13 next year. And he is currently one of Nepal’s best national team players.",
-                    "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2019/third-party/Untitled1-1797045769.jpg"
-                },
-                {
-                    "id": "ac138b190bcb",
-                    "headline": "Corrective Action Of State For Progress",
-                    "source": "The Rising Nepal",
-                    "published_at": "2026-12-12T07:37:51+05:30",
-                    "url": "https://risingnepaldaily.com/news/89673",
-                    "summary": "Reflection requires broader deliberation about the appropriateness of public policy to cope with the ecological, social, economic and political challenges of Nepali society and build broad–based political consensus to rectify the hitherto policy deficiency of treating the economy as a sphere outside the resilience of the ecological, social and political…",
-                    "image": "https://risingnepaldaily.com/storage/media/113467/Untitled-1.jpg"
-                },
-                {
-                    "id": "65e5075fe8e4",
-                    "headline": "Tech challenges can zero in on global problem solvers: Hala Hanna, MIT Solve",
-                    "source": "The Indian Express",
-                    "published_at": "2026-12-12T07:00:32+05:30",
-                    "url": "https://indianexpress.com/article/technology/tech-news-technology/tech-challenges-can-zero-in-on-global-problem-solvers-hala-hanna-mit-solve-11001741/",
+                    "published_at": "2026-12-13T07:45:12+05:30",
+                    "url": "https://www.facebook.com/RTVTeluguDigital/videos/audisankara-deemed-to-be-university-gudur-nellore-anaesthesia-radiology-cardio-r/1005154735585592/",
                     "summary": "",
                     "image": ""
                 },
                 {
-                    "id": "7e0bfad16b67",
-                    "headline": "Today is International Universal Health Coverage Day",
-                    "source": "The Hans India",
-                    "published_at": "2026-12-12T05:33:24+05:30",
-                    "url": "https://www.thehansindia.com/amp/life-style/today-is-international-universal-health-coverage-day-1150733",
-                    "summary": "Today is International Universal Health Coverage Day Health is an important foundation for education, as students need physical and mental well-being to participate effectively in academic activities. Medical education and access to quality healthcare services are therefore essential for creating healthier learning environments and preparing young people to make informed…",
-                    "image": "https://assets.thehansindia.com/h-upload/2026/12/12/1734311-today.webp"
-                },
-                {
-                    "id": "a41c31493552",
-                    "headline": "Big dreams require bigger efforts: Lok Sabha Speaker Om Birla",
-                    "source": "Social News XYZ",
-                    "published_at": "2026-12-12T04:56:08+05:30",
-                    "url": "https://www.socialnews.xyz/2026/12/11/big-dreams-require-bigger-efforts-lok-sabha-speaker-om-birla/",
-                    "summary": "Birla said projects worth nearly Rs 500 crore were being undertaken to connect Bundi with modern civic amenities while preserving its historical identity. Development projects worth more than Rs 1,200 crore are currently underway across the district.",
-                    "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/12/11/202612114043880.jpg"
+                    "id": "da9520fddc16",
+                    "headline": "Digital Journalism Today: The Importance of Truth, Speed and Strong Local Voices",
+                    "source": "Mangalorean.com",
+                    "published_at": "2026-12-13T07:42:01+05:30",
+                    "url": "https://www.mangalorean.com/digital-journalism-today-the-importance-of-truth-speed-and-strong-local-voices/",
+                    "summary": "Digital Journalism Today: The Importance of Truth, Speed and Strong Local Voices Digital media has become an integral part of modern society, transforming the way people read newspapers and follow current affairs. A credible digital news organisation must maintain a balance between speed, objectivity and editorial responsibility.",
+                    "image": "https://www.mangalorean.com/wp-content/uploads/2026/12/images-3.jpg"
                 }
             ]
         }
