@@ -1,8 +1,8 @@
 name: DAILY BRIEF - Fetch News
 
 on:
-  schedule:
-    - cron: "15 16 * * *"
+ # schedule:
+ #   - cron: "15 16 * * *"
   workflow_dispatch:
 
 permissions:
